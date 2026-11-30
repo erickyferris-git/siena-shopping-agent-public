@@ -32,14 +32,14 @@ export function buildAttention(r) {
   const tooThin = [];
   const skip = (name, n, min) => { if (n < min / 3) { tooThin.push(`${name} (${n} so far, ${min} needed)`); return true; } return false; };
 
-  // 1. Siena-only recognition: the Shopping bet's kill metric.
+  // 1. Siena-only recognition: the shared record bet's main metric (Product OS).
   const so = r.recognition.sienaOnlyPct;
   if (so != null) {
     const basis = `${n0(sessions)} chats`;
     if (so < 15) add({ id: 'recognition', level: so < 5 || !thin(sessions, MIN.sessions) ? 'act' : 'watch',
       finding: `Only ${so}% of shoppers were recognized through Siena alone, under the 15% target${so < 5 ? ' and the 5% stop point' : ''}.`,
-      why: 'This shows how many shoppers the store knows only because of Siena, which Shopify and Klaviyo can\'t match. Under 5% after 90 days, the paid Shopping Agent stops.',
-      action: 'Send more DM links, and send them after a product question, not on first contact.', owner: OWNER.channels, see: 'known', basis, line: '15%, stop under 5% (product plan)' });
+      why: 'This shows how many shoppers the store knows only because of Siena, which Shopify and Klaviyo can\'t match. Under 5% after 90 days, we stop adding data sources and the Shopping Agent sells as a basic add-on.',
+      action: 'Send more DM links, and send them after a product question, not on first contact.', owner: OWNER.record, see: 'known', basis, line: '15%, stop under 5% (product plan)' });
     else onTrack.push(`Known only through Siena: ${so}%`);
   }
 
@@ -99,7 +99,7 @@ export function buildAttention(r) {
   const ks = r.cards.keptSuggestedPct;
   if (ks != null && ks >= 70) onTrack.push(`Shoppers kept the suggested size ${ks}% of the time`);
 
-  // 7. Does knowing the shopper help? The Shopping bet's thesis.
+  // 7. Does knowing the shopper help? The proof for the shared record bet.
   const f = r.funnel;
   const h = f?.historyEffect;
   if (h?.used?.chats && h?.notUsed?.chats && !skip('Orders when history is used', h.notUsed.chats, 50)) {

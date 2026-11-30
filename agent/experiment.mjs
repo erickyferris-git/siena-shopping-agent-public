@@ -186,7 +186,7 @@ export function buildAsking({ turns = [], events = [], starts = [] }) {
       klaviyoNotConfigured: ev('klaviyo_subscribe_failed').filter((e) => e.skipped === 'not_configured').length,
     },
     // Recognition Siena earned in the chat itself. Kept apart from Siena-only recognition (DM token, linked IG,
-    // verified in a DM), which is the Shopping bet's kill metric.
+    // verified in a DM), which is the shared record bet's main metric.
     recognition: {
       device: starts.filter((s) => s.tier === 'anonymous' && s.device === 'remembered').length,
       chatEmail: stitches.length,

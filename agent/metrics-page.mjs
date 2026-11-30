@@ -153,7 +153,7 @@ function holdoutBlock(h) {
 const WHO = { known: 'Known in that chat', linked: 'Anonymous then, known now', anonymous: 'Still anonymous' };
 const qrow = (q) => `<tr><td class="nowrap faint">${esc(new Date(q.at).toLocaleString('en-US', { month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York' }))}</td><td><span class="topic t-${esc(q.topic)}">${esc(name(q.topic))}</span></td><td class="q">${esc(q.text)}${q.answer ? `<div class="ans">${esc(q.answer)}</div>` : ''}</td><td class="faint">${esc(tierName(q.tier))}${q.who && q.who !== 'known' ? `<div class="who who-${esc(q.who)}">${esc(WHO[q.who])}</div>` : ''}</td></tr>`;
 
-// Shopping bet kill rule (Product OS): Siena-only recognition under 5% at day 90.
+// Shared record bet kill rule (Product OS): Siena-only recognition under 5% at day 90.
 const KILL_LINE = 5;
 const TARGET_LINE = 15; // Product OS target for Siena-only recognition at day 90
 const soPill = (v) => (v == null ? '' : v >= TARGET_LINE ? `<span class="pill ok">At ${TARGET_LINE}% target</span>` : v >= KILL_LINE ? `<span class="pill warn">Under ${TARGET_LINE}% target</span>` : `<span class="pill bad">Under ${KILL_LINE}% stop line</span>`);
