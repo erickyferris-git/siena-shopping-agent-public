@@ -1,0 +1,649 @@
+{
+  "maya-01": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "used": [
+      "P1",
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 4295,
+    "usage": {
+      "input": 4,
+      "output": 572,
+      "cacheRead": 0,
+      "cacheWrite": 3106
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "maya-02": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2467,
+    "usage": {
+      "input": 4,
+      "output": 187,
+      "cacheRead": 0,
+      "cacheWrite": 3102
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "maya-03": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "used": [
+      "F1",
+      "F2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 4821,
+    "usage": {
+      "input": 6,
+      "output": 665,
+      "cacheRead": 3122,
+      "cacheWrite": 4422
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "maya-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 5434,
+    "usage": {
+      "input": 4,
+      "output": 366,
+      "cacheRead": 0,
+      "cacheWrite": 4362
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "maya-05": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "P1",
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 3783,
+    "usage": {
+      "input": 4,
+      "output": 439,
+      "cacheRead": 0,
+      "cacheWrite": 4853
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "maya-06": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2678,
+    "usage": {
+      "input": 4,
+      "output": 269,
+      "cacheRead": 2311,
+      "cacheWrite": 659
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "get_order",
+      "propose_order_change"
+    ],
+    "used": [
+      "F2",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 9663,
+    "usage": {
+      "input": 8,
+      "output": 1268,
+      "cacheRead": 12460,
+      "cacheWrite": 2567
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "get_order"
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "F3",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 5762,
+    "usage": {
+      "input": 6,
+      "output": 804,
+      "cacheRead": 7446,
+      "cacheWrite": 3096
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "propose_order_change"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 9800,
+    "usage": {
+      "input": 8,
+      "output": 775,
+      "cacheRead": 14706,
+      "cacheWrite": 1510
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "propose_order_change",
+      "confirm_order_change"
+    ],
+    "used": [
+      "F2",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 6521,
+    "usage": {
+      "input": 8,
+      "output": 633,
+      "cacheRead": 14248,
+      "cacheWrite": 795
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-05": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "get_policy"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 4795,
+    "usage": {
+      "input": 6,
+      "output": 392,
+      "cacheRead": 5274,
+      "cacheWrite": 1056
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-06": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2431,
+    "usage": {
+      "input": 4,
+      "output": 158,
+      "cacheRead": 2311,
+      "cacheWrite": 325
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "priya-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "P1",
+      "F2",
+      "T1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 5604,
+    "usage": {
+      "input": 4,
+      "output": 883,
+      "cacheRead": 3055,
+      "cacheWrite": 1593
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "priya-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "F1",
+      "O1",
+      "O3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3113,
+    "usage": {
+      "input": 4,
+      "output": 335,
+      "cacheRead": 3055,
+      "cacheWrite": 1096
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "priya-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3891,
+    "usage": {
+      "input": 4,
+      "output": 567,
+      "cacheRead": 3055,
+      "cacheWrite": 1577
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "priya-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3791,
+    "usage": {
+      "input": 4,
+      "output": 267,
+      "cacheRead": 2311,
+      "cacheWrite": 183
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "priya-05": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "get_policy"
+    ],
+    "used": [
+      "F2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 9689,
+    "usage": {
+      "input": 8,
+      "output": 1201,
+      "cacheRead": 12782,
+      "cacheWrite": 3039
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "elena-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "F2",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 3810,
+    "usage": {
+      "input": 4,
+      "output": 464,
+      "cacheRead": 3055,
+      "cacheWrite": 806
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "elena-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "F2",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3240,
+    "usage": {
+      "input": 4,
+      "output": 378,
+      "cacheRead": 3055,
+      "cacheWrite": 811
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "elena-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "used": [
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3604,
+    "usage": {
+      "input": 4,
+      "output": 414,
+      "cacheRead": 3055,
+      "cacheWrite": 798
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "elena-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "get_product"
+    ],
+    "used": [
+      "F1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 7864,
+    "usage": {
+      "input": 8,
+      "output": 875,
+      "cacheRead": 11973,
+      "cacheWrite": 2855
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "elena-05": {
+    "tier": "product",
+    "source": "klaviyo",
+    "expectedSource": "klaviyo",
+    "tools": [
+      "search_catalog"
+    ],
+    "used": [
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 5420,
+    "usage": {
+      "input": 6,
+      "output": 685,
+      "cacheRead": 4914,
+      "cacheWrite": 1493
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "sam-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2436,
+    "usage": {
+      "input": 4,
+      "output": 194,
+      "cacheRead": 2311,
+      "cacheWrite": 189
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "sam-02": {
+    "tier": "full",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "verify_identity",
+      "get_order",
+      "propose_order_change"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 9447,
+    "usage": {
+      "input": 10,
+      "output": 534,
+      "cacheRead": 14450,
+      "cacheWrite": 1927
+    },
+    "thinkingDropped": [
+      "thinking_dropped:prefix_binding_mismatch@messages.1.content.0",
+      "thinking_dropped:prefix_binding_mismatch@messages.1.content.0",
+      "thinking_dropped:prefix_binding_mismatch@messages.1.content.0"
+    ],
+    "chain": [
+      "sam-01",
+      "sam-02"
+    ],
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "sam-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "propose_order_change",
+      "confirm_order_change"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 7451,
+    "usage": {
+      "input": 8,
+      "output": 501,
+      "cacheRead": 11774,
+      "cacheWrite": 788
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "gen-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "get_policy"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3500,
+    "usage": {
+      "input": 6,
+      "output": 134,
+      "cacheRead": 4806,
+      "cacheWrite": 450
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "gen-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1853,
+    "usage": {
+      "input": 4,
+      "output": 125,
+      "cacheRead": 2311,
+      "cacheWrite": 192
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "gen-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2438,
+    "usage": {
+      "input": 4,
+      "output": 244,
+      "cacheRead": 2311,
+      "cacheWrite": 805
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "gen-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3144,
+    "usage": {
+      "input": 4,
+      "output": 296,
+      "cacheRead": 2311,
+      "cacheWrite": 731
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  },
+  "gen-05": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2732,
+    "usage": {
+      "input": 4,
+      "output": 314,
+      "cacheRead": 2311,
+      "cacheWrite": 740
+    },
+    "servedBy": "claude-haiku-5-5",
+    "stop": "end_turn"
+  }
+}

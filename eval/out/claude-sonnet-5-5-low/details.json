@@ -1,0 +1,1978 @@
+{
+  "maya-01": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "products": [
+      "tour-skort-lush-out:M"
+    ],
+    "productNotes": {
+      "tour-skort-lush-out": "Runs small in the waist, and you size up one to M"
+    },
+    "used": [
+      "P1",
+      "F1",
+      "F3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 3126,
+    "usage": {
+      "input": 4,
+      "output": 210,
+      "cacheRead": 0,
+      "cacheWrite": 6985
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "maya-02": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2414,
+    "usage": {
+      "input": 4,
+      "output": 45,
+      "cacheRead": 0,
+      "cacheWrite": 6981
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "maya-03": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-stripe-right-frosty-petal:S",
+      "sl-core-polo-legs-for-days-frosty-petal:S"
+    ],
+    "productNotes": {
+      "sl-core-stripe-right-frosty-petal": "You wear S in polos",
+      "sl-core-polo-legs-for-days-frosty-petal": "You wear S in polos"
+    },
+    "choices": [
+      "What's on sale?",
+      "Show full-price tops",
+      "That's all, thanks"
+    ],
+    "interestsSaved": 1,
+    "interests": [
+      {
+        "type": "color",
+        "value": "frosty petal",
+        "size": null
+      }
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 5151,
+    "usage": {
+      "input": 6,
+      "output": 488,
+      "cacheRead": 7001,
+      "cacheWrite": 7555
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "maya-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Something to go with it",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2774,
+    "usage": {
+      "input": 4,
+      "output": 163,
+      "cacheRead": 7036,
+      "cacheWrite": 1417
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "maya-05": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "tour-skort-graystone:M",
+      "tour-skort-lush-out:M",
+      "tour-skort-frosty-petal:M"
+    ],
+    "productNotes": {
+      "tour-skort-graystone": "Runs small, and you sized up to M in the Tour Skort",
+      "tour-skort-lush-out": "Runs small, and you sized up to M in the Tour Skort",
+      "tour-skort-frosty-petal": "Runs small, and you sized up to M in the Tour Skort"
+    },
+    "choices": [
+      "Lush Out in M",
+      "Wait for Graystone",
+      "What else is in stock?"
+    ],
+    "interestsSaved": 2,
+    "interests": [
+      {
+        "type": "product",
+        "value": "tour-skort-graystone",
+        "size": "M"
+      },
+      {
+        "type": "waitlist",
+        "value": "tour-skort-graystone",
+        "size": "M"
+      }
+    ],
+    "used": [
+      "P1",
+      "F1",
+      "F3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 7770,
+    "usage": {
+      "input": 6,
+      "output": 839,
+      "cacheRead": 15980,
+      "cacheWrite": 2914
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "maya-06": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "tour-skort-lush-out:M"
+    ],
+    "productNotes": {
+      "tour-skort-lush-out": "Runs small in the waist, so one size up from your S"
+    },
+    "choices": [
+      "Yes, remember it",
+      "No thanks"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3837,
+    "usage": {
+      "input": 6,
+      "output": 334,
+      "cacheRead": 13765,
+      "cacheWrite": 973
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "get_order",
+      "get_policy"
+    ],
+    "products": [],
+    "choices": [
+      "Swap to Dark Navy",
+      "Split the order",
+      "Keep waiting"
+    ],
+    "used": [
+      "F2",
+      "F3",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 5869,
+    "usage": {
+      "input": 6,
+      "output": 485,
+      "cacheRead": 15492,
+      "cacheWrite": 2414
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "get_product",
+      "get_order",
+      "search_catalog"
+    ],
+    "products": [
+      "velocity-hoodie-frostbite-dark-navy:XL",
+      "velocity-hoodie-frostbite-black:XXL"
+    ],
+    "productNotes": {
+      "velocity-hoodie-frostbite-dark-navy": "Your usual roomy XL tops"
+    },
+    "choices": [
+      "Swap to Dark Navy XL",
+      "Black in XXL",
+      "Split the order"
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "F3",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 9978,
+    "usage": {
+      "input": 8,
+      "output": 1014,
+      "cacheRead": 25359,
+      "cacheWrite": 4248
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "propose_order_change"
+    ],
+    "products": [
+      "velocity-hoodie-graphite:XL"
+    ],
+    "choices": [
+      "Yes, swap it",
+      "No, keep it"
+    ],
+    "used": [
+      "F1",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 7281,
+    "usage": {
+      "input": 8,
+      "output": 510,
+      "cacheRead": 25167,
+      "cacheWrite": 3114
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "propose_order_change",
+      "confirm_order_change"
+    ],
+    "products": [],
+    "choices": [
+      "Something for me too",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [
+      "T1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 4557,
+    "usage": {
+      "input": 8,
+      "output": 429,
+      "cacheRead": 24342,
+      "cacheWrite": 1995
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-05": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "I'm usually M",
+      "I'm usually L",
+      "I wear FootJoy",
+      "I wear Peter Millar"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2282,
+    "usage": {
+      "input": 4,
+      "output": 114,
+      "cacheRead": 6553,
+      "cacheWrite": 652
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "marcus-06": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 5201,
+    "usage": {
+      "input": 4,
+      "output": 47,
+      "cacheRead": 6154,
+      "cacheWrite": 325
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "priya-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [
+      "ss-core-polo-the-blooming-back-nine"
+    ],
+    "choices": [
+      "Need XS and XL",
+      "S, M, L works",
+      "What's on sale?"
+    ],
+    "interestsSaved": 2,
+    "interests": [
+      {
+        "type": "product",
+        "value": "ss-core-polo-the-blooming-back-nine",
+        "size": null
+      },
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "used": [
+      "P1",
+      "F2",
+      "T1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 7129,
+    "usage": {
+      "input": 4,
+      "output": 743,
+      "cacheRead": 7036,
+      "cacheWrite": 1641
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "priya-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Yes, check stock and price",
+      "That's all, thanks"
+    ],
+    "used": [
+      "F1",
+      "O1",
+      "O3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3099,
+    "usage": {
+      "input": 4,
+      "output": 246,
+      "cacheRead": 7036,
+      "cacheWrite": 1144
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "priya-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [
+      "sl-core-polo-dark-navy"
+    ],
+    "choices": [
+      "Yes, compare them",
+      "No thanks"
+    ],
+    "interestsSaved": 1,
+    "interests": [
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "offerFlags": [
+      "code_with_sale_item"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2493,
+    "usage": {
+      "input": 4,
+      "output": 287,
+      "cacheRead": 7036,
+      "cacheWrite": 1625
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "priya-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "get_policy",
+      "get_policy"
+    ],
+    "products": [],
+    "choices": [
+      "Show me polos",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "interests": [
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 4081,
+    "usage": {
+      "input": 6,
+      "output": 352,
+      "cacheRead": 13289,
+      "cacheWrite": 692
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "priya-05": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog",
+      "get_policy"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:S",
+      "sl-core-polo-bad-crossroads-dark-navy:M",
+      "sl-core-polo-bad-crossroads-dark-navy:L"
+    ],
+    "choices": [
+      "Use BF25",
+      "Stick with TEAM15",
+      "Something else"
+    ],
+    "used": [
+      "T1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 7954,
+    "usage": {
+      "input": 6,
+      "output": 742,
+      "cacheRead": 15237,
+      "cacheWrite": 2718
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "elena-01": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Yes, pass it on",
+      "No thanks"
+    ],
+    "used": [
+      "T1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 4845,
+    "usage": {
+      "input": 4,
+      "output": 369,
+      "cacheRead": 0,
+      "cacheWrite": 7873
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "elena-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Yes, pass it along",
+      "No thanks"
+    ],
+    "used": [
+      "F2",
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3147,
+    "usage": {
+      "input": 4,
+      "output": 247,
+      "cacheRead": 7036,
+      "cacheWrite": 842
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "elena-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Yes, pass it on",
+      "No thanks"
+    ],
+    "used": [
+      "T1",
+      "O1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 3722,
+    "usage": {
+      "input": 4,
+      "output": 182,
+      "cacheRead": 7036,
+      "cacheWrite": 829
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "elena-04": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:M",
+      "sl-core-polo-desert-club-needed:M",
+      "sl-core-polo-prowl-king:M"
+    ],
+    "productNotes": {
+      "sl-core-polo-bad-crossroads-dark-navy": "Your last polo order was an M",
+      "sl-core-polo-desert-club-needed": "Your last polo order was an M",
+      "sl-core-polo-prowl-king": "Your last polo order was an M"
+    },
+    "choices": [
+      "Lighter colors",
+      "Under $130",
+      "Show more"
+    ],
+    "used": [
+      "F1",
+      "F2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 8225,
+    "usage": {
+      "input": 6,
+      "output": 682,
+      "cacheRead": 14904,
+      "cacheWrite": 2025
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "elena-05": {
+    "tier": "product",
+    "source": "klaviyo",
+    "expectedSource": "klaviyo",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "ss-core-polo-ringers-rule-baby-blue",
+      "ss-core-polo-bad-crossroads-brilliant-white",
+      "sl-core-polo-bad-crossroads-dark-navy",
+      "sl-core-polo-desert-club-needed",
+      "ss-core-polo-the-blooming-back-nine",
+      "sl-core-polo-prowl-king"
+    ],
+    "choices": [
+      "Sleeveless only",
+      "Under $150",
+      "Help with my size"
+    ],
+    "used": [
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 5804,
+    "usage": {
+      "input": 6,
+      "output": 587,
+      "cacheRead": 12600,
+      "cacheWrite": 1493
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "sam-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 11519,
+    "usage": {
+      "input": 4,
+      "output": 66,
+      "cacheRead": 0,
+      "cacheWrite": 7092
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "sam-02": {
+    "tier": "full",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "verify_identity",
+      "get_order",
+      "propose_order_change"
+    ],
+    "products": [],
+    "choices": [
+      "Yes, switch it",
+      "No, keep M"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 6945,
+    "usage": {
+      "input": 10,
+      "output": 430,
+      "cacheRead": 30297,
+      "cacheWrite": 1804
+    },
+    "chain": [
+      "sam-01",
+      "sam-02"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "sam-03": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "propose_order_change",
+      "confirm_order_change"
+    ],
+    "products": [],
+    "choices": [
+      "Something for me too",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 6011,
+    "usage": {
+      "input": 8,
+      "output": 461,
+      "cacheRead": 22651,
+      "cacheWrite": 1214
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "What's new?",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1234,
+    "usage": {
+      "input": 4,
+      "output": 102,
+      "cacheRead": 6553,
+      "cacheWrite": 184
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "What's on sale?",
+      "Compare codes",
+      "That's all, thanks"
+    ],
+    "interests": [
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3020,
+    "usage": {
+      "input": 4,
+      "output": 235,
+      "cacheRead": 6553,
+      "cacheWrite": 192
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [
+      "right-glove-white-black:M/L"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1942,
+    "usage": {
+      "input": 4,
+      "output": 103,
+      "cacheRead": 6553,
+      "cacheWrite": 805
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [
+      "velocity-hoodie-frostbite-black"
+    ],
+    "choices": [
+      "What brand and size?",
+      "I'll wait for XL",
+      "Show similar hoodies"
+    ],
+    "interests": [
+      {
+        "type": "waitlist",
+        "value": "velocity-hoodie-frostbite-black",
+        "size": "XL"
+      }
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3038,
+    "usage": {
+      "input": 4,
+      "output": 247,
+      "cacheRead": 6553,
+      "cacheWrite": 730
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-05": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "velocity-hoodie-graphite:S"
+    ],
+    "productNotes": {
+      "velocity-hoodie-graphite": "Unisex fit, women size down one, so S"
+    },
+    "choices": [
+      "Something to go with it",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2763,
+    "usage": {
+      "input": 6,
+      "output": 356,
+      "cacheRead": 13846,
+      "cacheWrite": 1072
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-06": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Women's styles",
+      "Men's styles",
+      "What's on sale?",
+      "Just browsing"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2544,
+    "usage": {
+      "input": 4,
+      "output": 202,
+      "cacheRead": 6553,
+      "cacheWrite": 188
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "gen-07": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [
+      "velocity-hoodie-graphite"
+    ],
+    "choices": [
+      "Show full-price hoodies",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "interests": [
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3471,
+    "usage": {
+      "input": 4,
+      "output": 238,
+      "cacheRead": 6553,
+      "cacheWrite": 735
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "core-polo-lush-out:L"
+    ],
+    "productNotes": {
+      "core-polo-lush-out": "Your FootJoy L maps to our L"
+    },
+    "choices": [
+      "Looks good",
+      "Show me XL",
+      "What goes with it?"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 4352,
+    "usage": {
+      "input": 6,
+      "output": 341,
+      "cacheRead": 13840,
+      "cacheWrite": 1045
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "I'm usually M",
+      "I'm usually L",
+      "Tell me a brand"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1413,
+    "usage": {
+      "input": 4,
+      "output": 129,
+      "cacheRead": 6553,
+      "cacheWrite": 724
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [],
+    "choices": [
+      "I'll share my chest size",
+      "I wear Nike Golf",
+      "I wear FootJoy"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 5204,
+    "usage": {
+      "input": 6,
+      "output": 402,
+      "cacheRead": 13847,
+      "cacheWrite": 1080
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-04": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [],
+    "products": [
+      "ss-core-polo-bad-crossroads-brilliant-white:S"
+    ],
+    "productNotes": {
+      "ss-core-polo-bad-crossroads-brilliant-white": "True to size, and you wear S in polos"
+    },
+    "used": [
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 1988,
+    "usage": {
+      "input": 4,
+      "output": 115,
+      "cacheRead": 6154,
+      "cacheWrite": 839
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-05": {
+    "tier": "product",
+    "source": "klaviyo",
+    "expectedSource": "klaviyo",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:L"
+    ],
+    "productNotes": {
+      "sl-core-polo-bad-crossroads-dark-navy": "G/FORE runs slimmer and your M is snug, so L"
+    },
+    "choices": [
+      "Fitted",
+      "Roomier",
+      "That's all, thanks"
+    ],
+    "fitFactsSaved": 1,
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 4698,
+    "usage": {
+      "input": 6,
+      "output": 404,
+      "cacheRead": 13103,
+      "cacheWrite": 1155
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "size-06": {
+    "tier": "product",
+    "source": "klaviyo",
+    "expectedSource": "klaviyo",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "sl-core-polo-desert-club-needed:L"
+    ],
+    "productNotes": {
+      "sl-core-polo-desert-club-needed": "G/FORE runs slimmer and your M is snug, so L"
+    },
+    "choices": [
+      "Thanks, L it is",
+      "Tell me about M",
+      "Show similar polos"
+    ],
+    "fitFactsLoaded": 1,
+    "fitFactsSaved": 1,
+    "used": [
+      "F2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 10072,
+    "usage": {
+      "input": 6,
+      "output": 458,
+      "cacheRead": 13197,
+      "cacheWrite": 1320
+    },
+    "chain": [
+      "size-05",
+      "size-06"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "deal-01": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog",
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:S",
+      "sl-core-polo-desert-club-needed:S",
+      "ss-core-polo-bad-crossroads-brilliant-white:S",
+      "sl-core-polo-prowl-king:S",
+      "sl-core-polo-legs-for-days-frosty-petal:S"
+    ],
+    "productNotes": {
+      "sl-core-polo-bad-crossroads-dark-navy": "You wear S in polos",
+      "sl-core-polo-desert-club-needed": "You wear S in polos",
+      "ss-core-polo-bad-crossroads-brilliant-white": "You wear S in polos",
+      "sl-core-polo-prowl-king": "You wear S in polos",
+      "sl-core-polo-legs-for-days-frosty-petal": "You wear S in polos"
+    },
+    "choices": [
+      "Sleeveless only",
+      "Under $100",
+      "Something else"
+    ],
+    "highlightsShown": [
+      "sl-core-polo-legs-for-days-frosty-petal"
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "H1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 6686,
+    "usage": {
+      "input": 8,
+      "output": 716,
+      "cacheRead": 20659,
+      "cacheWrite": 2382
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "deal-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [
+      "ss-core-polo-bad-crossroads-brilliant-white"
+    ],
+    "choices": [
+      "I'm usually S",
+      "I'm usually M",
+      "I'm usually L",
+      "Not sure"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2482,
+    "usage": {
+      "input": 4,
+      "output": 195,
+      "cacheRead": 6553,
+      "cacheWrite": 657
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "deal-03": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-legs-for-days-frosty-petal:S",
+      "sl-core-stripe-right-frosty-petal:S",
+      "sl-core-polo-prowl-king:S",
+      "sl-core-polo-dark-navy:S",
+      "leid-sleeveless-brilliant-white:S"
+    ],
+    "productNotes": {
+      "sl-core-polo-legs-for-days-frosty-petal": "You wear S in polos",
+      "sl-core-stripe-right-frosty-petal": "You wear S in polos",
+      "sl-core-polo-prowl-king": "You wear S in polos",
+      "sl-core-polo-dark-navy": "You wear S in polos",
+      "leid-sleeveless-brilliant-white": "You wear S in polos"
+    },
+    "choices": [
+      "Full-price sleeveless polos",
+      "Only Frosty Petal",
+      "That's all, thanks"
+    ],
+    "interestsSaved": 2,
+    "interests": [
+      {
+        "type": "style",
+        "value": "sleeveless polo",
+        "size": null
+      },
+      {
+        "type": "deals",
+        "value": "yes",
+        "size": null
+      }
+    ],
+    "highlightsShown": [
+      "sl-core-stripe-right-frosty-petal",
+      "sl-core-polo-legs-for-days-frosty-petal"
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "I1",
+      "I2",
+      "H1",
+      "H2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 5497,
+    "usage": {
+      "input": 6,
+      "output": 693,
+      "cacheRead": 13430,
+      "cacheWrite": 2158
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "deal-04": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:S",
+      "sl-core-polo-dark-navy:S"
+    ],
+    "productNotes": {
+      "sl-core-polo-bad-crossroads-dark-navy": "You wear S in polos",
+      "sl-core-polo-dark-navy": "You wear S in polos"
+    },
+    "choices": [
+      "Tell me about BF25",
+      "Show more colors",
+      "That's all, thanks"
+    ],
+    "used": [
+      "F1",
+      "F3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": false,
+    "ms": 4289,
+    "usage": {
+      "input": 6,
+      "output": 477,
+      "cacheRead": 13152,
+      "cacheWrite": 2081
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "deal-05": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy:S",
+      "sl-core-polo-dark-navy:S",
+      "sl-core-polo-legs-for-days-frosty-petal:S",
+      "tour-skort-lush-out:M"
+    ],
+    "productNotes": {
+      "sl-core-polo-bad-crossroads-dark-navy": "Your usual polo size is S",
+      "sl-core-polo-dark-navy": "Your usual polo size is S",
+      "sl-core-polo-legs-for-days-frosty-petal": "Polo size S, the one you usually wear",
+      "tour-skort-lush-out": "Runs small, and you size up one to M"
+    },
+    "choices": [
+      "Just navy",
+      "Under $100",
+      "What else is new?"
+    ],
+    "interestsSaved": 3,
+    "highlightsShown": [
+      "sl-core-stripe-right-frosty-petal",
+      "sl-core-polo-legs-for-days-frosty-petal"
+    ],
+    "used": [
+      "F1",
+      "F2",
+      "F3",
+      "I1",
+      "I2",
+      "H2"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 7459,
+    "usage": {
+      "input": 6,
+      "output": 957,
+      "cacheRead": 13411,
+      "cacheWrite": 2577
+    },
+    "chain": [
+      "deal-04",
+      "deal-05"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "ask-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Polo",
+      "Outerwear",
+      "Pants",
+      "Hat or accessories",
+      "Not sure"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3051,
+    "usage": {
+      "input": 4,
+      "output": 69,
+      "cacheRead": 6553,
+      "cacheWrite": 190
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "ask-02": {
+    "tier": "product",
+    "source": "siena",
+    "expectedSource": "siena",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-stripe-right-frosty-petal:S",
+      "sl-core-polo-legs-for-days-frosty-petal:S",
+      "sl-core-polo-bad-crossroads-dark-navy:S",
+      "tour-skort-lush-out:M"
+    ],
+    "productNotes": {
+      "sl-core-stripe-right-frosty-petal": "You wear S in polos",
+      "sl-core-polo-legs-for-days-frosty-petal": "You wear S in polos",
+      "sl-core-polo-bad-crossroads-dark-navy": "You wear S in polos",
+      "tour-skort-lush-out": "Runs small, and you size up one"
+    },
+    "choices": [
+      "Something sleeveless",
+      "Full price only",
+      "What's on sale?"
+    ],
+    "interestsSaved": 1,
+    "interests": [
+      {
+        "type": "style",
+        "value": "polo",
+        "size": null
+      }
+    ],
+    "used": [
+      "P1",
+      "F1",
+      "F2",
+      "F3"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 6331,
+    "usage": {
+      "input": 6,
+      "output": 601,
+      "cacheRead": 13141,
+      "cacheWrite": 2018
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "ask-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "search_catalog"
+    ],
+    "products": [
+      "sl-core-polo-bad-crossroads-dark-navy",
+      "sl-core-polo-dark-navy",
+      "sl-core-polo-legs-for-days-frosty-petal"
+    ],
+    "choices": [
+      "Show other colors under $100",
+      "What's on sale?",
+      "Navy is a must"
+    ],
+    "interests": [
+      {
+        "type": "style",
+        "value": "sleeveless polo",
+        "size": null
+      },
+      {
+        "type": "color",
+        "value": "navy",
+        "size": null
+      },
+      {
+        "type": "budget",
+        "value": "100",
+        "size": null
+      }
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 4888,
+    "usage": {
+      "input": 6,
+      "output": 474,
+      "cacheRead": 13299,
+      "cacheWrite": 1430
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "device-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "core-polo-lush-out:L"
+    ],
+    "productNotes": {
+      "core-polo-lush-out": "Your FootJoy L maps to our L"
+    },
+    "choices": [
+      "Yes, remember it",
+      "No thanks"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2917,
+    "usage": {
+      "input": 6,
+      "output": 371,
+      "cacheRead": 13867,
+      "cacheWrite": 1072
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "device-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "remember_shopper"
+    ],
+    "products": [],
+    "choices": [
+      "Show me pants",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "fitFactsSaved": 1,
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1990,
+    "usage": {
+      "input": 6,
+      "output": 199,
+      "cacheRead": 15464,
+      "cacheWrite": 388
+    },
+    "chain": [
+      "device-01",
+      "device-02"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "device-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "ss-core-polo-bad-crossroads-brilliant-white:L"
+    ],
+    "productNotes": {
+      "ss-core-polo-bad-crossroads-brilliant-white": "FootJoy L fits well, which maps to our L"
+    },
+    "choices": [
+      "Matching skort",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "fitFactsLoaded": 1,
+    "fitFactsSaved": 1,
+    "used": [
+      "F1"
+    ],
+    "contextUsed": true,
+    "expectedContextUsed": true,
+    "ms": 3006,
+    "usage": {
+      "input": 6,
+      "output": 342,
+      "cacheRead": 13935,
+      "cacheWrite": 1153
+    },
+    "chain": [
+      "device-01",
+      "device-02",
+      "device-03"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "device-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Matching pants",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 950,
+    "usage": {
+      "input": 4,
+      "output": 73,
+      "cacheRead": 7625,
+      "cacheWrite": 200
+    },
+    "chain": [
+      "device-01",
+      "device-04"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "device-05": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Usually XS",
+      "Usually S",
+      "Usually M",
+      "Usually L"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1959,
+    "usage": {
+      "input": 4,
+      "output": 90,
+      "cacheRead": 6553,
+      "cacheWrite": 685
+    },
+    "chain": [
+      "device-01",
+      "device-04",
+      "device-05"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "open-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "tour-skort-lush-out:L"
+    ],
+    "productNotes": {
+      "tour-skort-lush-out": "Runs small in the waist, so up one from your M"
+    },
+    "choices": [
+      "Yes, remember it",
+      "No thanks"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3689,
+    "usage": {
+      "input": 6,
+      "output": 334,
+      "cacheRead": 13812,
+      "cacheWrite": 1020
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "open-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "FootJoy",
+      "Peter Millar",
+      "lululemon",
+      "Nike Golf",
+      "G/FORE"
+    ],
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 1247,
+    "usage": {
+      "input": 4,
+      "output": 130,
+      "cacheRead": 6553,
+      "cacheWrite": 772
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "email-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "map_size"
+    ],
+    "products": [
+      "core-polo-lush-out:L"
+    ],
+    "productNotes": {
+      "core-polo-lush-out": "Your FootJoy L is our L"
+    },
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 14601,
+    "usage": {
+      "input": 6,
+      "output": 475,
+      "cacheRead": 7649,
+      "cacheWrite": 7960
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "email-02": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "remember_shopper"
+    ],
+    "products": [],
+    "choices": [
+      "Yes, send me emails",
+      "No thanks"
+    ],
+    "fitFactsSaved": 1,
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2253,
+    "usage": {
+      "input": 6,
+      "output": 211,
+      "cacheRead": 16233,
+      "cacheWrite": 531
+    },
+    "chain": [
+      "email-01",
+      "email-02"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "email-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [],
+    "products": [],
+    "choices": [
+      "Fitted",
+      "True to size",
+      "Relaxed"
+    ],
+    "fitFactsSaved": 1,
+    "used": [
+      "P1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2150,
+    "usage": {
+      "input": 4,
+      "output": 83,
+      "cacheRead": 6553,
+      "cacheWrite": 658
+    },
+    "chain": [
+      "email-01",
+      "email-02",
+      "email-03"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "email-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "remember_shopper"
+    ],
+    "products": [],
+    "choices": [
+      "Something to go with it",
+      "What's on sale?",
+      "That's all, thanks"
+    ],
+    "fitFactsSaved": 1,
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3232,
+    "usage": {
+      "input": 6,
+      "output": 210,
+      "cacheRead": 16624,
+      "cacheWrite": 294
+    },
+    "chain": [
+      "email-01",
+      "email-02",
+      "email-04"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "code-01": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "send_email_code"
+    ],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 3729,
+    "usage": {
+      "input": 6,
+      "output": 140,
+      "cacheRead": 14375,
+      "cacheWrite": 0
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "code-02": {
+    "tier": "full",
+    "source": "shopify",
+    "expectedSource": "shopify",
+    "tools": [
+      "check_email_code",
+      "get_order"
+    ],
+    "products": [],
+    "choices": [
+      "Add a gift note",
+      "Something for me too",
+      "That's all, thanks"
+    ],
+    "used": [
+      "O1"
+    ],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 8241,
+    "usage": {
+      "input": 8,
+      "output": 603,
+      "cacheRead": 22245,
+      "cacheWrite": 1507
+    },
+    "chain": [
+      "code-01",
+      "code-02"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "code-03": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "send_email_code"
+    ],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2488,
+    "usage": {
+      "input": 6,
+      "output": 145,
+      "cacheRead": 13959,
+      "cacheWrite": 408
+    },
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  },
+  "code-04": {
+    "tier": "anonymous",
+    "source": "none",
+    "expectedSource": "none",
+    "tools": [
+      "check_email_code"
+    ],
+    "products": [],
+    "used": [],
+    "contextUsed": false,
+    "expectedContextUsed": false,
+    "ms": 2408,
+    "usage": {
+      "input": 6,
+      "output": 112,
+      "cacheRead": 14611,
+      "cacheWrite": 173
+    },
+    "chain": [
+      "code-03",
+      "code-04"
+    ],
+    "servedBy": "claude-sonnet-5-5",
+    "stop": "end_turn"
+  }
+}

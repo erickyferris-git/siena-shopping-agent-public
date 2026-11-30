@@ -1,0 +1,2409 @@
+[
+  {
+    "ref": "maya",
+    "firstName": "Maya",
+    "lastName": "Okafor",
+    "email": "maya@ferrisworks.dev",
+    "address": {
+      "address1": "4120 Mission Blvd",
+      "city": "San Diego",
+      "provinceCode": "CA",
+      "zip": "92109"
+    },
+    "dept": "women",
+    "sizes": {
+      "top": "S",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [
+      "ig-linked"
+    ],
+    "acceptsMarketing": true,
+    "hero": true
+  },
+  {
+    "ref": "marcus",
+    "firstName": "Marcus",
+    "lastName": "Bell",
+    "email": "marcus@ferrisworks.dev",
+    "address": {
+      "address1": "9800 E Desert Highlands Dr",
+      "city": "Scottsdale",
+      "provinceCode": "AZ",
+      "zip": "85255"
+    },
+    "dept": "men",
+    "sizes": {
+      "top": "XL",
+      "pant": [
+        "32\"",
+        "34"
+      ],
+      "glove": "L"
+    },
+    "tags": [
+      "VIP"
+    ],
+    "acceptsMarketing": true,
+    "hero": true
+  },
+  {
+    "ref": "priya",
+    "firstName": "Priya",
+    "lastName": "Raman",
+    "email": "priya@ferrisworks.dev",
+    "address": {
+      "address1": "7710 Ballantyne Commons Pkwy",
+      "city": "Charlotte",
+      "provinceCode": "NC",
+      "zip": "28277"
+    },
+    "dept": "women",
+    "sizes": {
+      "top": "S",
+      "skort": "S"
+    },
+    "tags": [
+      "team-captain",
+      "team:queen-city-swingers"
+    ],
+    "acceptsMarketing": true,
+    "note": "Captain, Queen City Swingers women's league. Registered team account, TEAM15 approved.",
+    "hero": true
+  },
+  {
+    "ref": "elena",
+    "firstName": "Elena",
+    "lastName": "Vasquez",
+    "email": "elena@ferrisworks.dev",
+    "address": {
+      "address1": "1500 S Lamar Blvd",
+      "city": "Austin",
+      "provinceCode": "TX",
+      "zip": "78704"
+    },
+    "dept": "women",
+    "sizes": {
+      "top": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false,
+    "hero": true
+  },
+  {
+    "ref": "sam",
+    "firstName": "Sam",
+    "lastName": "Whitaker",
+    "email": "sam@ferrisworks.dev",
+    "address": {
+      "address1": "2850 E 3rd Ave",
+      "city": "Denver",
+      "provinceCode": "CO",
+      "zip": "80206"
+    },
+    "dept": "men",
+    "sizes": {
+      "top": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false,
+    "hero": true
+  },
+  {
+    "ref": "c006",
+    "firstName": "Reid",
+    "lastName": "Young",
+    "email": "reid.young@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7531 Pine Ln",
+      "city": "Scottsdale",
+      "provinceCode": "AZ",
+      "zip": "85251"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c007",
+    "firstName": "Sophia",
+    "lastName": "Murphy",
+    "email": "sophia.murphy@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7491 Birch Ct",
+      "city": "Myrtle Beach",
+      "provinceCode": "SC",
+      "zip": "29577"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "29\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c008",
+    "firstName": "Liam",
+    "lastName": "Sato",
+    "email": "liam.sato@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7616 Elm St",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "38",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c009",
+    "firstName": "Andre",
+    "lastName": "Dawson",
+    "email": "andre.dawson@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7905 Cedar Ave",
+      "city": "Nashville",
+      "provinceCode": "TN",
+      "zip": "37215"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "32",
+      "inseam": "30\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c010",
+    "firstName": "Jared",
+    "lastName": "Gordon",
+    "email": "jared.gordon@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6974 Lakeview Dr",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "32",
+      "inseam": "30\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c011",
+    "firstName": "Molly",
+    "lastName": "Nash",
+    "email": "molly.nash@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "2356 Club House Rd",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c012",
+    "firstName": "Morgan",
+    "lastName": "Stone",
+    "email": "morgan.stone@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4001 Augusta Way",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c013",
+    "firstName": "Jared",
+    "lastName": "Kaplan",
+    "email": "jared.kaplan@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9545 Cedar Ave",
+      "city": "Philadelphia",
+      "provinceCode": "PA",
+      "zip": "19103"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "32",
+      "inseam": "34\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c014",
+    "firstName": "Colin",
+    "lastName": "Xu",
+    "email": "colin.xu@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9000 Lakeview Dr",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "30",
+      "inseam": "34\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c015",
+    "firstName": "Hector",
+    "lastName": "Murphy",
+    "email": "hector.murphy@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1246 Pine Ln",
+      "city": "Palm Desert",
+      "provinceCode": "CA",
+      "zip": "92260"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "36",
+      "inseam": "30\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c016",
+    "firstName": "Lucas",
+    "lastName": "Tran",
+    "email": "lucas.tran@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "2291 Lakeview Dr",
+      "city": "Philadelphia",
+      "provinceCode": "PA",
+      "zip": "19103"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "30\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c017",
+    "firstName": "Omar",
+    "lastName": "Gordon",
+    "email": "omar.gordon@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9758 Highland Rd",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "36",
+      "inseam": "30\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c018",
+    "firstName": "Harper",
+    "lastName": "Murphy",
+    "email": "harper.murphy@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "1806 Club House Rd",
+      "city": "Atlanta",
+      "provinceCode": "GA",
+      "zip": "30305"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "29\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c019",
+    "firstName": "Mason",
+    "lastName": "Garcia",
+    "email": "mason.garcia@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4281 Cedar Ave",
+      "city": "Raleigh",
+      "provinceCode": "NC",
+      "zip": "27608"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "34",
+      "inseam": "34\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c020",
+    "firstName": "Jordan",
+    "lastName": "Reyes",
+    "email": "jordan.reyes@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "8155 Oak St",
+      "city": "Nashville",
+      "provinceCode": "TN",
+      "zip": "37215"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c021",
+    "firstName": "Leah",
+    "lastName": "Walsh",
+    "email": "leah.walsh@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3481 Lakeview Dr",
+      "city": "Scottsdale",
+      "provinceCode": "AZ",
+      "zip": "85251"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "27\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c022",
+    "firstName": "Simone",
+    "lastName": "Ingram",
+    "email": "simone.ingram@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "2356 Maple Ave",
+      "city": "Hoboken",
+      "provinceCode": "NJ",
+      "zip": "07030"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "27\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c023",
+    "firstName": "Leah",
+    "lastName": "Hayes",
+    "email": "leah.hayes@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4579 Lakeview Dr",
+      "city": "Tampa",
+      "provinceCode": "FL",
+      "zip": "33606"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c024",
+    "firstName": "Jared",
+    "lastName": "Anderson",
+    "email": "jared.anderson@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4336 Links Blvd",
+      "city": "Portland",
+      "provinceCode": "OR",
+      "zip": "97210"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "32",
+      "inseam": "34\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c025",
+    "firstName": "Ryan",
+    "lastName": "Sato",
+    "email": "ryan.sato@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8452 Lakeview Dr",
+      "city": "Columbus",
+      "provinceCode": "OH",
+      "zip": "43215"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c026",
+    "firstName": "Paige",
+    "lastName": "Zimmerman",
+    "email": "paige.zimmerman@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "6554 Lakeview Dr",
+      "city": "Salt Lake City",
+      "provinceCode": "UT",
+      "zip": "84105"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c027",
+    "firstName": "Caleb",
+    "lastName": "Barrett",
+    "email": "caleb.barrett@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "2524 Maple Ave",
+      "city": "Dallas",
+      "provinceCode": "TX",
+      "zip": "75205"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c028",
+    "firstName": "Brett",
+    "lastName": "Iverson",
+    "email": "brett.iverson@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1751 Pine Ln",
+      "city": "Denver",
+      "provinceCode": "CO",
+      "zip": "80209"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "32",
+      "inseam": "34\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c029",
+    "firstName": "Brett",
+    "lastName": "Quinn",
+    "email": "brett.quinn@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5178 Elm St",
+      "city": "Austin",
+      "provinceCode": "TX",
+      "zip": "78731"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "30",
+      "inseam": "34\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c030",
+    "firstName": "Grant",
+    "lastName": "Kim",
+    "email": "grant.kim@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7130 Lakeview Dr",
+      "city": "Miami",
+      "provinceCode": "FL",
+      "zip": "33133"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c031",
+    "firstName": "Nate",
+    "lastName": "Stone",
+    "email": "nate.stone@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9024 Oak St",
+      "city": "Orlando",
+      "provinceCode": "FL",
+      "zip": "32803"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c032",
+    "firstName": "Lucas",
+    "lastName": "Walsh",
+    "email": "lucas.walsh@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5222 Maple Ave",
+      "city": "Scottsdale",
+      "provinceCode": "AZ",
+      "zip": "85251"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "34",
+      "inseam": "30\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c033",
+    "firstName": "Tessa",
+    "lastName": "Iverson",
+    "email": "tessa.iverson@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7825 Pine Ln",
+      "city": "Austin",
+      "provinceCode": "TX",
+      "zip": "78731"
+    },
+    "sizes": {
+      "top": "XL",
+      "skort": "XL",
+      "pant": [
+        "29\"",
+        "XL"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c034",
+    "firstName": "Kenji",
+    "lastName": "Patel",
+    "email": "kenji.patel@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6241 Club House Rd",
+      "city": "Dallas",
+      "provinceCode": "TX",
+      "zip": "75205"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c035",
+    "firstName": "Brooke",
+    "lastName": "Nash",
+    "email": "brooke.nash@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "5855 Elm St",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c036",
+    "firstName": "Jared",
+    "lastName": "Dawson",
+    "email": "jared.dawson@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8301 Pine Ln",
+      "city": "Seattle",
+      "provinceCode": "WA",
+      "zip": "98109"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "38",
+      "inseam": "30\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c037",
+    "firstName": "Ryan",
+    "lastName": "Reyes",
+    "email": "ryan.reyes@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7792 Oak St",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "32",
+      "inseam": "30\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c038",
+    "firstName": "Sophia",
+    "lastName": "Tran",
+    "email": "sophia.tran@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "9420 Elm St",
+      "city": "Charlotte",
+      "provinceCode": "NC",
+      "zip": "28207"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c039",
+    "firstName": "Garrett",
+    "lastName": "Zimmerman",
+    "email": "garrett.zimmerman@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1746 Links Blvd",
+      "city": "Raleigh",
+      "provinceCode": "NC",
+      "zip": "27608"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "38",
+      "inseam": "30\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c040",
+    "firstName": "Nina",
+    "lastName": "Ingram",
+    "email": "nina.ingram@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "9825 Maple Ave",
+      "city": "Boston",
+      "provinceCode": "MA",
+      "zip": "02116"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "29\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c041",
+    "firstName": "Erin",
+    "lastName": "Foster",
+    "email": "erin.foster@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "6342 Pine Ln",
+      "city": "Houston",
+      "provinceCode": "TX",
+      "zip": "77005"
+    },
+    "sizes": {
+      "top": "XL",
+      "skort": "XL",
+      "pant": [
+        "29\"",
+        "XL"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c042",
+    "firstName": "Kayla",
+    "lastName": "Young",
+    "email": "kayla.young@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "8336 Highland Rd",
+      "city": "Seattle",
+      "provinceCode": "WA",
+      "zip": "98109"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "29\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c043",
+    "firstName": "Derek",
+    "lastName": "Underwood",
+    "email": "derek.underwood@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8037 Oak St",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c044",
+    "firstName": "Blake",
+    "lastName": "Vance",
+    "email": "blake.vance@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "3514 Links Blvd",
+      "city": "Houston",
+      "provinceCode": "TX",
+      "zip": "77005"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c045",
+    "firstName": "Darius",
+    "lastName": "Barrett",
+    "email": "darius.barrett@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8204 Elm St",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "34",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c046",
+    "firstName": "Andre",
+    "lastName": "Turner",
+    "email": "andre.turner@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4534 Links Blvd",
+      "city": "Miami",
+      "provinceCode": "FL",
+      "zip": "33133"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "30\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c047",
+    "firstName": "Noah",
+    "lastName": "Nguyen",
+    "email": "noah.nguyen@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4987 Fairway Dr",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c048",
+    "firstName": "Jared",
+    "lastName": "Ortiz",
+    "email": "jared.ortiz@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6868 Birch Ct",
+      "city": "Las Vegas",
+      "provinceCode": "NV",
+      "zip": "89135"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "34\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c049",
+    "firstName": "Chase",
+    "lastName": "Nguyen",
+    "email": "chase.nguyen@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6929 Highland Rd",
+      "city": "Jacksonville",
+      "provinceCode": "FL",
+      "zip": "32207"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "36",
+      "inseam": "30\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c050",
+    "firstName": "Brooke",
+    "lastName": "Young",
+    "email": "brooke.young@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4870 Augusta Way",
+      "city": "Houston",
+      "provinceCode": "TX",
+      "zip": "77005"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c051",
+    "firstName": "Megan",
+    "lastName": "Patel",
+    "email": "megan.patel@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7207 Fairway Dr",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "27\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c052",
+    "firstName": "Morgan",
+    "lastName": "Jensen",
+    "email": "morgan.jensen@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3635 Club House Rd",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c053",
+    "firstName": "Olivia",
+    "lastName": "Holt",
+    "email": "olivia.holt@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "1350 Augusta Way",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c054",
+    "firstName": "Rachel",
+    "lastName": "Jensen",
+    "email": "rachel.jensen@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "2568 Fairway Dr",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c055",
+    "firstName": "Brett",
+    "lastName": "Baker",
+    "email": "brett.baker@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8102 Elm St",
+      "city": "Atlanta",
+      "provinceCode": "GA",
+      "zip": "30305"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c056",
+    "firstName": "Hannah",
+    "lastName": "Dawson",
+    "email": "hannah.dawson@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7569 Maple Ave",
+      "city": "Philadelphia",
+      "provinceCode": "PA",
+      "zip": "19103"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "29\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c057",
+    "firstName": "Noah",
+    "lastName": "Morales",
+    "email": "noah.morales@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5296 Club House Rd",
+      "city": "Kansas City",
+      "provinceCode": "MO",
+      "zip": "64113"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "38",
+      "inseam": "34\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c058",
+    "firstName": "Reid",
+    "lastName": "Mendez",
+    "email": "reid.mendez@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5947 Birch Ct",
+      "city": "Philadelphia",
+      "provinceCode": "PA",
+      "zip": "19103"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c059",
+    "firstName": "Jordan",
+    "lastName": "Hayes",
+    "email": "jordan.hayes@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4525 Oak St",
+      "city": "Louisville",
+      "provinceCode": "KY",
+      "zip": "40205"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "29\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c060",
+    "firstName": "Carmen",
+    "lastName": "Diaz",
+    "email": "carmen.diaz@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "8941 Birch Ct",
+      "city": "Louisville",
+      "provinceCode": "KY",
+      "zip": "40205"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "27\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c061",
+    "firstName": "Grant",
+    "lastName": "Morales",
+    "email": "grant.morales@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "2122 Pine Ln",
+      "city": "Orlando",
+      "provinceCode": "FL",
+      "zip": "32803"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c062",
+    "firstName": "Mason",
+    "lastName": "Turner",
+    "email": "mason.turner@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "3132 Links Blvd",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c063",
+    "firstName": "Colin",
+    "lastName": "Walsh",
+    "email": "colin.walsh@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1963 Cedar Ave",
+      "city": "San Francisco",
+      "provinceCode": "CA",
+      "zip": "94123"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "38",
+      "inseam": "30\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c064",
+    "firstName": "Carmen",
+    "lastName": "Dawson",
+    "email": "carmen.dawson@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3963 Maple Ave",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c065",
+    "firstName": "Austin",
+    "lastName": "Tran",
+    "email": "austin.tran@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6667 Lakeview Dr",
+      "city": "Boston",
+      "provinceCode": "MA",
+      "zip": "02116"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "36",
+      "inseam": "34\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c066",
+    "firstName": "Miles",
+    "lastName": "Walsh",
+    "email": "miles.walsh@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "3594 Maple Ave",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "S",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c067",
+    "firstName": "Mason",
+    "lastName": "Murphy",
+    "email": "mason.murphy@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5181 Augusta Way",
+      "city": "Louisville",
+      "provinceCode": "KY",
+      "zip": "40205"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c068",
+    "firstName": "Connor",
+    "lastName": "Turner",
+    "email": "connor.turner@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "2267 Lakeview Dr",
+      "city": "San Diego",
+      "provinceCode": "CA",
+      "zip": "92037"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "36",
+      "inseam": "34\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c069",
+    "firstName": "Jenna",
+    "lastName": "Ellis",
+    "email": "jenna.ellis@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "500 Elm St",
+      "city": "Boston",
+      "provinceCode": "MA",
+      "zip": "02116"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c070",
+    "firstName": "Wes",
+    "lastName": "Lambert",
+    "email": "wes.lambert@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8438 Club House Rd",
+      "city": "Tampa",
+      "provinceCode": "FL",
+      "zip": "33606"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "38",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c071",
+    "firstName": "Brett",
+    "lastName": "Kim",
+    "email": "brett.kim@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6957 Birch Ct",
+      "city": "Palm Desert",
+      "provinceCode": "CA",
+      "zip": "92260"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c072",
+    "firstName": "Nina",
+    "lastName": "Jensen",
+    "email": "nina.jensen@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "2834 Fairway Dr",
+      "city": "Louisville",
+      "provinceCode": "KY",
+      "zip": "40205"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c073",
+    "firstName": "Owen",
+    "lastName": "Morales",
+    "email": "owen.morales@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9688 Pine Ln",
+      "city": "Hoboken",
+      "provinceCode": "NJ",
+      "zip": "07030"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "32",
+      "inseam": "34\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c074",
+    "firstName": "Lauren",
+    "lastName": "Sato",
+    "email": "lauren.sato@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4638 Augusta Way",
+      "city": "Jacksonville",
+      "provinceCode": "FL",
+      "zip": "32207"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "27\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c075",
+    "firstName": "Dana",
+    "lastName": "Shah",
+    "email": "dana.shah@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7935 Oak St",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "XL",
+      "skort": "XL",
+      "pant": [
+        "27\"",
+        "XL"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c076",
+    "firstName": "Wes",
+    "lastName": "Jensen",
+    "email": "wes.jensen@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4675 Oak St",
+      "city": "Philadelphia",
+      "provinceCode": "PA",
+      "zip": "19103"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "30",
+      "inseam": "30\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c077",
+    "firstName": "Darius",
+    "lastName": "Lambert",
+    "email": "darius.lambert@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "290 Fairway Dr",
+      "city": "San Francisco",
+      "provinceCode": "CA",
+      "zip": "94123"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "30",
+      "inseam": "34\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c078",
+    "firstName": "Ryan",
+    "lastName": "Owens",
+    "email": "ryan.owens@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4597 Fairway Dr",
+      "city": "Las Vegas",
+      "provinceCode": "NV",
+      "zip": "89135"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c079",
+    "firstName": "Evan",
+    "lastName": "Kaplan",
+    "email": "evan.kaplan@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "350 Birch Ct",
+      "city": "Boston",
+      "provinceCode": "MA",
+      "zip": "02116"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "30",
+      "inseam": "34\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c080",
+    "firstName": "James",
+    "lastName": "Owens",
+    "email": "james.owens@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "7971 Augusta Way",
+      "city": "Orlando",
+      "provinceCode": "FL",
+      "zip": "32803"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "38",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c081",
+    "firstName": "Rosa",
+    "lastName": "Garcia",
+    "email": "rosa.garcia@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "6455 Links Blvd",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "27\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c082",
+    "firstName": "Lauren",
+    "lastName": "Holt",
+    "email": "lauren.holt@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7438 Fairway Dr",
+      "city": "Chicago",
+      "provinceCode": "IL",
+      "zip": "60614"
+    },
+    "sizes": {
+      "top": "XL",
+      "skort": "XL",
+      "pant": [
+        "27\"",
+        "XL"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c083",
+    "firstName": "Hunter",
+    "lastName": "Ingram",
+    "email": "hunter.ingram@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9664 Pine Ln",
+      "city": "Myrtle Beach",
+      "provinceCode": "SC",
+      "zip": "29577"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c084",
+    "firstName": "Miles",
+    "lastName": "Wright",
+    "email": "miles.wright@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5762 Club House Rd",
+      "city": "Nashville",
+      "provinceCode": "TN",
+      "zip": "37215"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c085",
+    "firstName": "Cole",
+    "lastName": "Kim",
+    "email": "cole.kim@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1832 Birch Ct",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "36",
+      "inseam": "34\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c086",
+    "firstName": "Ryan",
+    "lastName": "Fischer",
+    "email": "ryan.fischer@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9176 Elm St",
+      "city": "Myrtle Beach",
+      "provinceCode": "SC",
+      "zip": "29577"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "30",
+      "inseam": "34\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c087",
+    "firstName": "Drew",
+    "lastName": "Lambert",
+    "email": "drew.lambert@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4549 Cedar Ave",
+      "city": "Orlando",
+      "provinceCode": "FL",
+      "zip": "32803"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "36",
+      "inseam": "30\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c088",
+    "firstName": "Imani",
+    "lastName": "Lambert",
+    "email": "imani.lambert@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "2988 Highland Rd",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "29\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c089",
+    "firstName": "Natalie",
+    "lastName": "Brooks",
+    "email": "natalie.brooks@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "6964 Links Blvd",
+      "city": "Charlotte",
+      "provinceCode": "NC",
+      "zip": "28207"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c090",
+    "firstName": "Nate",
+    "lastName": "Ingram",
+    "email": "nate.ingram@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "8874 Oak St",
+      "city": "Tampa",
+      "provinceCode": "FL",
+      "zip": "33606"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "34",
+      "inseam": "34\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c091",
+    "firstName": "Brooke",
+    "lastName": "Kim",
+    "email": "brooke.kim@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "7929 Augusta Way",
+      "city": "Charleston",
+      "provinceCode": "SC",
+      "zip": "29401"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "29\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c092",
+    "firstName": "Paige",
+    "lastName": "Patel",
+    "email": "paige.patel@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "6702 Oak St",
+      "city": "Phoenix",
+      "provinceCode": "AZ",
+      "zip": "85018"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "29\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c093",
+    "firstName": "Evan",
+    "lastName": "Ortiz",
+    "email": "evan.ortiz@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1941 Birch Ct",
+      "city": "Scottsdale",
+      "provinceCode": "AZ",
+      "zip": "85251"
+    },
+    "sizes": {
+      "top": "M",
+      "waist": "38",
+      "inseam": "32\"",
+      "glove": "XL"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c094",
+    "firstName": "Blake",
+    "lastName": "Holt",
+    "email": "blake.holt@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "6145 Oak St",
+      "city": "Naperville",
+      "provinceCode": "IL",
+      "zip": "60540"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "38",
+      "inseam": "32\"",
+      "glove": "M"
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c095",
+    "firstName": "Kendall",
+    "lastName": "Gordon",
+    "email": "kendall.gordon@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "1560 Pine Ln",
+      "city": "Kansas City",
+      "provinceCode": "MO",
+      "zip": "64113"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "29\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c096",
+    "firstName": "Ava",
+    "lastName": "Collins",
+    "email": "ava.collins@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "650 Links Blvd",
+      "city": "Kansas City",
+      "provinceCode": "MO",
+      "zip": "64113"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "27\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c097",
+    "firstName": "Simone",
+    "lastName": "Dawson",
+    "email": "simone.dawson@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "5583 Elm St",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "29\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c098",
+    "firstName": "Carmen",
+    "lastName": "Dawson",
+    "email": "carmen.dawson2@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4124 Fairway Dr",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "29\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c099",
+    "firstName": "Chloe",
+    "lastName": "Sato",
+    "email": "chloe.sato@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3779 Pine Ln",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "29\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c100",
+    "firstName": "Alexis",
+    "lastName": "Sato",
+    "email": "alexis.sato@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "4455 Highland Rd",
+      "city": "Austin",
+      "provinceCode": "TX",
+      "zip": "78731"
+    },
+    "sizes": {
+      "top": "S",
+      "skort": "S",
+      "pant": [
+        "27\"",
+        "S"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c101",
+    "firstName": "Lily",
+    "lastName": "Quinn",
+    "email": "lily.quinn@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "5512 Club House Rd",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "XS",
+      "skort": "XS",
+      "pant": [
+        "27\"",
+        "XS"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c102",
+    "firstName": "Harper",
+    "lastName": "Mendez",
+    "email": "harper.mendez@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "9636 Oak St",
+      "city": "Los Angeles",
+      "provinceCode": "CA",
+      "zip": "90049"
+    },
+    "sizes": {
+      "top": "L",
+      "skort": "L",
+      "pant": [
+        "27\"",
+        "L"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": false
+  },
+  {
+    "ref": "c103",
+    "firstName": "Caleb",
+    "lastName": "Jensen",
+    "email": "caleb.jensen@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1866 Club House Rd",
+      "city": "Portland",
+      "provinceCode": "OR",
+      "zip": "97210"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c104",
+    "firstName": "Jared",
+    "lastName": "Mendez",
+    "email": "jared.mendez@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "1666 Birch Ct",
+      "city": "Minneapolis",
+      "provinceCode": "MN",
+      "zip": "55410"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "30\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c105",
+    "firstName": "Mason",
+    "lastName": "Jensen",
+    "email": "mason.jensen@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "9073 Lakeview Dr",
+      "city": "Nashville",
+      "provinceCode": "TN",
+      "zip": "37215"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "34",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c106",
+    "firstName": "Miles",
+    "lastName": "Hughes",
+    "email": "miles.hughes@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5844 Club House Rd",
+      "city": "Denver",
+      "provinceCode": "CO",
+      "zip": "80209"
+    },
+    "sizes": {
+      "top": "L",
+      "waist": "30",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c107",
+    "firstName": "Owen",
+    "lastName": "Wright",
+    "email": "owen.wright@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "4367 Links Blvd",
+      "city": "Myrtle Beach",
+      "provinceCode": "SC",
+      "zip": "29577"
+    },
+    "sizes": {
+      "top": "XXL",
+      "waist": "32",
+      "inseam": "32\"",
+      "glove": "L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c108",
+    "firstName": "Nina",
+    "lastName": "Fischer",
+    "email": "nina.fischer@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3462 Maple Ave",
+      "city": "Miami",
+      "provinceCode": "FL",
+      "zip": "33133"
+    },
+    "sizes": {
+      "top": "XL",
+      "skort": "XL",
+      "pant": [
+        "27\"",
+        "XL"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c109",
+    "firstName": "Logan",
+    "lastName": "Price",
+    "email": "logan.price@example.com",
+    "dept": "men",
+    "address": {
+      "address1": "5140 Club House Rd",
+      "city": "Palm Desert",
+      "provinceCode": "CA",
+      "zip": "92260"
+    },
+    "sizes": {
+      "top": "XL",
+      "waist": "36",
+      "inseam": "32\"",
+      "glove": "M/L"
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  },
+  {
+    "ref": "c110",
+    "firstName": "Molly",
+    "lastName": "Lambert",
+    "email": "molly.lambert@example.com",
+    "dept": "women",
+    "address": {
+      "address1": "3598 Lakeview Dr",
+      "city": "Myrtle Beach",
+      "provinceCode": "SC",
+      "zip": "29577"
+    },
+    "sizes": {
+      "top": "M",
+      "skort": "M",
+      "pant": [
+        "27\"",
+        "M"
+      ]
+    },
+    "tags": [],
+    "acceptsMarketing": true
+  }
+]

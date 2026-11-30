@@ -1,0 +1,502 @@
+[
+  {
+    "igsid": "17841400000000101",
+    "igHandle": "maya.swings",
+    "customerRef": "maya",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-11-22T02:31:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_7Qp2maya1121 on order maya-3"
+  },
+  {
+    "igsid": "17841400000000202",
+    "igHandle": "mbell_golf",
+    "customerRef": "marcus",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-05-01T18:00:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000000303",
+    "igHandle": "qc.swingers",
+    "customerRef": "priya",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2026-03-10T15:00:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000000505",
+    "igHandle": "samwhit.golf",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001000",
+    "igHandle": "reidgram",
+    "customerRef": "c006",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-09-14T17:56:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_1yi0671001 on order o116"
+  },
+  {
+    "igsid": "17841400000001001",
+    "igHandle": "rosa.golf12",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001002",
+    "igHandle": "austin_tee79",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001003",
+    "igHandle": "andreswings",
+    "customerRef": "c009",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-02-05T20:16:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001004",
+    "igHandle": "jaredswings",
+    "customerRef": "c010",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2026-10-24T19:08:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000001005",
+    "igHandle": "molly_hacker",
+    "customerRef": "c011",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2026-10-23T22:23:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000001006",
+    "igHandle": "lauren_fairway32",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001007",
+    "igHandle": "brett_tee68",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001008",
+    "igHandle": "hector.birdie",
+    "customerRef": "c015",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2025-12-09T16:37:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001009",
+    "igHandle": "omar.putts",
+    "customerRef": "c017",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2026-03-09T16:33:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000001010",
+    "igHandle": "harper_tee",
+    "customerRef": "c018",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2026-08-17T18:54:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000001011",
+    "igHandle": "carmen.club37",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001012",
+    "igHandle": "rosa_club68",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001013",
+    "igHandle": "jordan.swings",
+    "customerRef": "c020",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-03-27T13:16:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_76n38a1014 on order o015"
+  },
+  {
+    "igsid": "17841400000001014",
+    "igHandle": "leah.club",
+    "customerRef": "c021",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-07-31T21:59:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_rxo56h1015 on order o096"
+  },
+  {
+    "igsid": "17841400000001015",
+    "igHandle": "leahlinks",
+    "customerRef": "c023",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-01-10T21:13:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_boz5j61016 on order o018"
+  },
+  {
+    "igsid": "17841400000001016",
+    "igHandle": "mason.club32",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001017",
+    "igHandle": "lily.club23",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001018",
+    "igHandle": "jaredlinks",
+    "customerRef": "c024",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-05-07T22:27:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001019",
+    "igHandle": "paige_tee",
+    "customerRef": "c026",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-09-02T13:09:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001020",
+    "igHandle": "caleb_golf",
+    "customerRef": "c027",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2025-12-11T19:59:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001021",
+    "igHandle": "chase_club68",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001022",
+    "igHandle": "quinn.golf30",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001023",
+    "igHandle": "brettbirdie",
+    "customerRef": "c028",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-03-08T19:35:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_tnx87h1024 on order o023"
+  },
+  {
+    "igsid": "17841400000001024",
+    "igHandle": "grant.birdie",
+    "customerRef": "c030",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-02-04T14:47:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_qq37du1025 on order o025"
+  },
+  {
+    "igsid": "17841400000001025",
+    "igHandle": "lucasswings",
+    "customerRef": "c032",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-11-06T16:52:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001026",
+    "igHandle": "rachel.fairway75",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001027",
+    "igHandle": "tessa_fairway33",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001028",
+    "igHandle": "brooke_putts",
+    "customerRef": "c035",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-08-14T23:35:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_abu5fb1029 on order o148"
+  },
+  {
+    "igsid": "17841400000001029",
+    "igHandle": "jared_fairway",
+    "customerRef": "c036",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-06-01T18:37:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001030",
+    "igHandle": "nina.tee",
+    "customerRef": "c040",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-10-11T19:10:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001031",
+    "igHandle": "colin_swings71",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001032",
+    "igHandle": "ben_fairway37",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001033",
+    "igHandle": "derek.putts",
+    "customerRef": "c043",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-01-18T22:43:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_jjooy01034 on order o038"
+  },
+  {
+    "igsid": "17841400000001034",
+    "igHandle": "darius_tee",
+    "customerRef": "c045",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-04-27T22:19:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001035",
+    "igHandle": "jaredtee",
+    "customerRef": "c048",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-02-16T20:04:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_xijn4a1036 on order o043"
+  },
+  {
+    "igsid": "17841400000001036",
+    "igHandle": "simone_tee20",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001037",
+    "igHandle": "rachel.birdie84",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001038",
+    "igHandle": "chasegram",
+    "customerRef": "c049",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-07-22T16:00:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_8ykr5y1039 on order o044"
+  },
+  {
+    "igsid": "17841400000001039",
+    "igHandle": "meganlinks",
+    "customerRef": "c051",
+    "status": "linked",
+    "method": "support_merge",
+    "linkedAt": "2025-12-14T21:33:00Z",
+    "confidence": 0.9,
+    "evidence": "Agent merged DM thread with email ticket"
+  },
+  {
+    "igsid": "17841400000001040",
+    "igHandle": "olivia_birdie",
+    "customerRef": "c053",
+    "status": "linked",
+    "method": "email_in_dm",
+    "linkedAt": "2026-03-12T17:16:00Z",
+    "confidence": 0.95,
+    "evidence": "Shared order email in DM"
+  },
+  {
+    "igsid": "17841400000001041",
+    "igHandle": "alexis_gram60",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001042",
+    "igHandle": "chloe.club81",
+    "customerRef": null,
+    "status": "unresolved",
+    "method": null,
+    "linkedAt": null,
+    "confidence": null,
+    "evidence": "No token, email or order match yet"
+  },
+  {
+    "igsid": "17841400000001043",
+    "igHandle": "rachel.birdie",
+    "customerRef": "c054",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-09-29T22:16:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_mth9zl1044 on order o049"
+  },
+  {
+    "igsid": "17841400000001044",
+    "igHandle": "bretthacker",
+    "customerRef": "c055",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-11-15T23:52:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_ol2bn41045 on order o119"
+  },
+  {
+    "igsid": "17841400000001045",
+    "igHandle": "reidfairway",
+    "customerRef": "c058",
+    "status": "linked",
+    "method": "dm_token_order",
+    "linkedAt": "2026-04-19T19:44:00Z",
+    "confidence": 1,
+    "evidence": "Token dmt_zzelai1046 on order o053"
+  }
+]

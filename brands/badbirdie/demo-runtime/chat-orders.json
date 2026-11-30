@@ -1,0 +1,464 @@
+[
+ {
+  "name": "#2181",
+  "placedAt": "2026-11-27T18:33:42.317Z",
+  "conv": "9009916680ddab70",
+  "total": 115.5,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-light-clay"
+  ]
+ },
+ {
+  "name": "#2183",
+  "placedAt": "2026-11-27T17:37:45.005Z",
+  "conv": "b4a754460b8fb0a3",
+  "total": 110,
+  "refunded": 0,
+  "handles": [
+   "right-glove-white"
+  ],
+  "code": "BF25"
+ },
+ {
+  "name": "#2185",
+  "placedAt": "2026-11-27T14:52:14.672Z",
+  "conv": "223c7ea25037404d",
+  "total": 96.5,
+  "refunded": 0,
+  "handles": [
+   "golf-pant-graphite"
+  ],
+  "code": "BF25"
+ },
+ {
+  "name": "#2184",
+  "placedAt": "2026-11-27T13:51:02.081Z",
+  "conv": "b0bae14f3938fad6",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-legs-for-days-frosty-petal"
+  ]
+ },
+ {
+  "name": "#2182",
+  "placedAt": "2026-11-27T13:31:00.588Z",
+  "conv": "4927977c9121047e",
+  "total": 160.3,
+  "refunded": 0,
+  "handles": [
+   "ridge-performance-polo-nightcap-fig"
+  ]
+ },
+ {
+  "name": "#2180",
+  "placedAt": "2026-11-26T18:27:26.032Z",
+  "conv": "472574e203bd9a67",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "core-polo-hey-bartender-baby-blue"
+  ]
+ },
+ {
+  "name": "#2179",
+  "placedAt": "2026-11-26T16:09:25.275Z",
+  "conv": "519ad085f104b16a",
+  "total": 97,
+  "refunded": 48.5,
+  "handles": [
+   "jacquard-polo-bloom-me-away-blue-mirage"
+  ]
+ },
+ {
+  "name": "#2177",
+  "placedAt": "2026-11-25T21:16:37.778Z",
+  "conv": "dcb1cea69b6e3202",
+  "total": 115.5,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-graphite"
+  ]
+ },
+ {
+  "name": "#2176",
+  "placedAt": "2026-11-25T16:59:56.155Z",
+  "conv": "9ae12ab9da49a4a3",
+  "total": 70.3,
+  "refunded": 35.15,
+  "handles": [
+   "ridge-performance-polo-dark-navy"
+  ]
+ },
+ {
+  "name": "#2178",
+  "placedAt": "2026-11-25T16:49:41.634Z",
+  "conv": "3fd0a2db59f366d3",
+  "total": 46,
+  "refunded": 0,
+  "handles": [
+   "birdie-rope-hat-bad-habits-never-die-black"
+  ]
+ },
+ {
+  "name": "#2175",
+  "placedAt": "2026-11-24T13:54:38.677Z",
+  "conv": "58426de4a8939c2e",
+  "total": 178,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-bad-crossroads-dark-navy"
+  ]
+ },
+ {
+  "name": "#2174",
+  "placedAt": "2026-11-24T12:02:37.334Z",
+  "conv": "6a2c340d377f7c31",
+  "total": 178,
+  "refunded": 0,
+  "handles": [
+   "ss-core-polo-the-blooming-back-nine"
+  ]
+ },
+ {
+  "name": "#2172",
+  "placedAt": "2026-11-23T20:13:15.612Z",
+  "conv": "61ce584348feb34a",
+  "total": 151.3,
+  "refunded": 0,
+  "handles": [
+   "ridge-performance-polo-dark-navy"
+  ]
+ },
+ {
+  "name": "#2173",
+  "placedAt": "2026-11-23T12:08:56.448Z",
+  "conv": "6b8a63d21390c117",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-legs-for-days-frosty-petal"
+  ]
+ },
+ {
+  "name": "#2171",
+  "placedAt": "2026-11-22T20:49:47.664Z",
+  "conv": "263b5998408c2232",
+  "total": 151.3,
+  "refunded": 0,
+  "handles": [
+   "ridge-performance-polo-dark-navy"
+  ]
+ },
+ {
+  "name": "#2167",
+  "placedAt": "2026-11-21T20:30:22.703Z",
+  "conv": "28cb39eabfcd9e12",
+  "total": 46,
+  "refunded": 0,
+  "handles": [
+   "birdie-rope-hat-bad-habits-never-die-black"
+  ]
+ },
+ {
+  "name": "#2170",
+  "placedAt": "2026-11-21T19:56:30.922Z",
+  "conv": "7eb63f3e126119df",
+  "total": 46,
+  "refunded": 0,
+  "handles": [
+   "birdie-rope-hat-bad-habits-never-die-black"
+  ]
+ },
+ {
+  "name": "#2169",
+  "placedAt": "2026-11-21T16:55:04.633Z",
+  "conv": "d7d4cd605574a863",
+  "total": 117,
+  "refunded": 0,
+  "handles": [
+   "ss-core-polo-the-blooming-back-nine"
+  ]
+ },
+ {
+  "name": "#2168",
+  "placedAt": "2026-11-21T15:18:26.419Z",
+  "conv": "af8bc9ae72fef6ca",
+  "total": 178,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-bad-crossroads-dark-navy"
+  ]
+ },
+ {
+  "name": "#2166",
+  "placedAt": "2026-11-20T18:33:09.229Z",
+  "conv": "9471a198f6a43d87",
+  "total": 151.3,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-dark-navy"
+  ]
+ },
+ {
+  "name": "#2165",
+  "placedAt": "2026-11-20T11:33:50.079Z",
+  "conv": "565c53a32f52ce58",
+  "total": 160.3,
+  "refunded": 0,
+  "handles": [
+   "ridge-performance-polo-nightcap-fig"
+  ]
+ },
+ {
+  "name": "#2164",
+  "placedAt": "2026-11-19T19:25:09.828Z",
+  "conv": "25c02a0857478752",
+  "total": 126,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-lush-out"
+  ]
+ },
+ {
+  "name": "#2163",
+  "placedAt": "2026-11-19T16:41:46.672Z",
+  "conv": "88d4c7856fe462a3",
+  "total": 207,
+  "refunded": 0,
+  "handles": [
+   "golf-pant-graphite"
+  ]
+ },
+ {
+  "name": "#2162",
+  "placedAt": "2026-11-16T17:15:40.582Z",
+  "conv": "801c3da615da61c2",
+  "total": 118,
+  "refunded": 0,
+  "handles": [
+   "golf-pant-graphite"
+  ]
+ },
+ {
+  "name": "#2161",
+  "placedAt": "2026-11-12T19:54:52.447Z",
+  "conv": "e4ddc2b06127b7bf",
+  "total": 190.3,
+  "refunded": 0,
+  "handles": [
+   "ridge-performance-polo-nightcap-fig"
+  ]
+ },
+ {
+  "name": "#2160",
+  "placedAt": "2026-11-12T17:57:06.623Z",
+  "conv": "531aadaf365a6019",
+  "total": 106,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-graystone"
+  ]
+ },
+ {
+  "name": "#2158",
+  "placedAt": "2026-11-11T19:26:40.226Z",
+  "conv": "420a44f7b642347b",
+  "total": 97,
+  "refunded": 0,
+  "handles": [
+   "ss-core-polo-bad-crossroads-brilliant-white"
+  ]
+ },
+ {
+  "name": "#2159",
+  "placedAt": "2026-11-11T14:24:23.336Z",
+  "conv": "5f9ab0526dac89a2",
+  "total": 165,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-frostbite-dark-navy"
+  ]
+ },
+ {
+  "name": "#2156",
+  "placedAt": "2026-11-10T19:59:43.391Z",
+  "conv": "b1598b2cbde99191",
+  "total": 227.3,
+  "refunded": 0,
+  "handles": [
+   "core-polo-hey-bartender-baby-blue"
+  ]
+ },
+ {
+  "name": "#2157",
+  "placedAt": "2026-11-10T19:52:45.020Z",
+  "conv": "de0771678c1a6369",
+  "total": 207,
+  "refunded": 0,
+  "handles": [
+   "players-pant-dark-navy-womens"
+  ]
+ },
+ {
+  "name": "#2155",
+  "placedAt": "2026-11-10T13:51:47.464Z",
+  "conv": "fa60cfc087b16d98",
+  "total": 46,
+  "refunded": 0,
+  "handles": [
+   "birdie-rope-hat-bad-habits-never-die-black"
+  ]
+ },
+ {
+  "name": "#2154",
+  "placedAt": "2026-11-09T16:27:19.025Z",
+  "conv": "467a783710699509",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-legs-for-days-frosty-petal"
+  ]
+ },
+ {
+  "name": "#2153",
+  "placedAt": "2026-11-09T12:25:12.021Z",
+  "conv": "f151580b0628059e",
+  "total": 84,
+  "refunded": 0,
+  "handles": [
+   "birdie-rope-hat-bad-habits-never-die-black"
+  ]
+ },
+ {
+  "name": "#2152",
+  "placedAt": "2026-11-08T20:16:45.263Z",
+  "conv": "a0abc473344fa173",
+  "total": 106,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-graystone"
+  ]
+ },
+ {
+  "name": "#2151",
+  "placedAt": "2026-11-07T22:34:32.691Z",
+  "conv": "31d52b2038daf2c5",
+  "total": 115.5,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-light-clay"
+  ]
+ },
+ {
+  "name": "#2149",
+  "placedAt": "2026-11-06T20:32:44.242Z",
+  "conv": "45f62343fe88ea82",
+  "total": 153.5,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-light-clay"
+  ]
+ },
+ {
+  "name": "#2150",
+  "placedAt": "2026-11-06T17:35:23.165Z",
+  "conv": "b6bfd4b3c549f0f1",
+  "total": 226,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-lush-out"
+  ]
+ },
+ {
+  "name": "#2145",
+  "placedAt": "2026-11-05T22:19:22.649Z",
+  "conv": "9cb1c9aefa2a562e",
+  "total": 106,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-graystone"
+  ]
+ },
+ {
+  "name": "#2148",
+  "placedAt": "2026-11-05T21:08:49.642Z",
+  "conv": "4ae95aebdf8e97c5",
+  "total": 106,
+  "refunded": 0,
+  "handles": [
+   "tour-skort-frosty-petal"
+  ]
+ },
+ {
+  "name": "#2144",
+  "placedAt": "2026-11-05T20:37:51.296Z",
+  "conv": "6ff7d27aaecf897a",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "golf-short-fig"
+  ]
+ },
+ {
+  "name": "#2147",
+  "placedAt": "2026-11-05T19:46:27.703Z",
+  "conv": "0c03be8965351079",
+  "total": 254,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-bad-crossroads-dark-navy"
+  ]
+ },
+ {
+  "name": "#2146",
+  "placedAt": "2026-11-05T19:12:27.747Z",
+  "conv": "3fdb1e0378975033",
+  "total": 36,
+  "refunded": 0,
+  "handles": [
+   "right-glove-white"
+  ]
+ },
+ {
+  "name": "#2143",
+  "placedAt": "2026-11-04T19:05:51.086Z",
+  "conv": "3d5e34b5123d7f96",
+  "total": 254,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-frostbite-dark-navy"
+  ]
+ },
+ {
+  "name": "#2142",
+  "placedAt": "2026-11-03T16:16:41.494Z",
+  "conv": "6e3af0821fa2dce7",
+  "total": 165,
+  "refunded": 0,
+  "handles": [
+   "velocity-hoodie-frostbite-dark-navy"
+  ]
+ },
+ {
+  "name": "#2141",
+  "placedAt": "2026-11-02T21:29:43.874Z",
+  "conv": "95415951dada72cc",
+  "total": 70.3,
+  "refunded": 0,
+  "handles": [
+   "sl-core-polo-dark-navy"
+  ]
+ },
+ {
+  "name": "#2140",
+  "placedAt": "2026-10-31T16:04:47.209Z",
+  "conv": "c53166e56b4527d9",
+  "total": 118,
+  "refunded": 0,
+  "handles": [
+   "players-pant-dark-navy-womens"
+  ]
+ }
+]

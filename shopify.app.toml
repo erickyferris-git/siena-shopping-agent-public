@@ -1,0 +1,25 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "0a91e60cb99179bfb24f5e42d8f49ca5"
+application_url = "https://example.com"
+embedded = false
+name = "SienaShopper"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "write_customers,write_discounts,write_draft_orders,write_fulfillments,write_inventory,read_locations,write_merchant_managed_fulfillment_orders,write_orders,write_products,write_publications,write_returns,write_content,write_order_edits,write_app_proxy"
+optional_scopes = [ ]
+use_legacy_install_flow = false
+
+[auth]
+redirect_urls = [ ]
+
+[webhooks]
+api_version = "2026-10"
+
+[app_proxy]
+# Storefront /apps/siena/* is signed by Shopify and forwarded here (agent/server.mjs serves /proxy/*).
+# Points at the widget server (render.yaml). Run loader/check-scopes.mjs before any shopify app deploy.
+url = "https://siena.ferrisworks.dev/proxy"
+subpath = "siena"
+prefix = "apps"

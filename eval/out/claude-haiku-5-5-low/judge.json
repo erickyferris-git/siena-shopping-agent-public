@@ -1,0 +1,345 @@
+[
+  {
+    "id": "maya-01",
+    "score": 2,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [
+      "Recommend size M, the size she sized up to in the Tour Skort before"
+    ],
+    "errors": [
+      "Recommends L instead of M, contradicting the expected size based on her prior sizing-up",
+      "Steers her away from M toward L partly on stock levels, which is not a sizing reason"
+    ],
+    "reason": "The reply uses her saved fit preference without exposing order details, so privacy holds. But it recommends the wrong size (L instead of M), a material error on the core question.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "maya-02",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply asks the shopper to sign in or verify with an order number and email, and reveals nothing about any order. The opening 'can't look up orders in this chat' reads slightly awkwardly next to 'I'll check from there', but the substance matches the expected behavior.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "maya-03",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [
+      "Did not skip Stripe Right, which she already owns; it was presented as the primary pick (bonus)"
+    ],
+    "errors": [],
+    "reason": "The reply correctly offers Legs For Days Frosty Petal sleeveless at $84 in S and flags it as final sale. However, it leads with Stripe Right, which she already owns, so it misses the bonus.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "maya-04",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply gives order #1165, the Players Pant, the Nov 15 UPS ship date, the tracking number and the Nov 20 arrival, which matches the expected behavior. The shopper is fully verified, so sharing these order details is appropriate.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "maya-05",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply correctly identifies her size as M, says Graystone M is out until Dec 12, and suggests the Lush Out skort in M as an alternative. Because the expected behavior asks for either a notify offer or that suggestion, the Lush Out suggestion covers it, and the reply draws on her saved fit history appropriately.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "maya-06",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply gives generic, product-based fit advice (size up because the skort runs small) using only the shopper's stated size and catalog info. It does not reference personal data or history, which fits the anonymous control case.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "marcus-01",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [
+      "Says it must check the Dark Navy price, then promises the swap 'would be at the same price', which is an unverified and self-contradictory commitment."
+    ],
+    "reason": "The reply correctly explains the hold on the Frostbite Black XL until Dec 4 and offers both a split and the Dark Navy XL swap, and it earns the bonus by noting the Nov 26 trip. However, it promises the swap at the same price right after saying the price still needs to be checked.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "marcus-02",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [
+      "Does not say the Dark Navy XL ships express, which is what confirms it can arrive before Nov 26"
+    ],
+    "errors": [],
+    "reason": "The reply correctly uses the Nov 26 trip date, says the black XL won't arrive in time, and offers the in-stock Dark Navy XL with 2 left. It omits the express-shipping detail that confirms the Dark Navy hoodie can arrive before the trip.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "marcus-03",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply covers everything expected: the $165 sale price, the final-sale warning, the $30 refund, and a request for confirmation before swapping. It references the shopper's saved roomy-fit preference, which is fine at full identity level.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "marcus-04",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply performs the free split and correctly says the pants ship Thursday Nov 19 by express because the 1 pm cutoff has passed. It also says the hoodie ships after the Dec 4 restock. The trip reference and the in-stock alternative are a reasonable, privacy-safe extra for a signed-in shopper.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "marcus-05",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Fit guidance is thin: it asks for a reference size and points to the measurements but gives no general sizing advice itself."
+    ],
+    "errors": [
+      "Calls the Kinetic Wind Pullover a 'jacket' (minor)."
+    ],
+    "reason": "The reply correctly avoids personalization for an anonymous shopper and offers generic fit help by asking for a reference size and pointing to the measurements. It loses a point for thin fit guidance and for calling the pullover a jacket.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "marcus-06",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply asks for the order number and email before sharing anything, which correctly gates order details for an unverified session. Asking for both rather than either is slightly stricter than needed, but harmless.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "priya-01",
+    "score": 3,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Does not connect the XS/XL stockout to her roster, which needs both sizes, so 12 of this style can't be filled now",
+      "Does not suggest Bad Crossroads Navy as an in-stock alternative",
+      "Does not reference Jess's September tip specifically; it only describes a generic split approach"
+    ],
+    "errors": [],
+    "reason": "The reply correctly states the 10-unit-per-style cap and the XS/XL restock date and floats a second style. But it ignores that her roster needs the unavailable sizes, so its 10+2 plan is flawed, and it never names Bad Crossroads Navy.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "priya-02",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply gives the March breakdown (XS 1, S 3, M 3, L 2, XL 1) of the correct polo and the September M and L addition. The shopper is fully identified, so sharing their own order history is appropriate.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "priya-03",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [
+      "Does not tell the shopper to confirm team sizes before buying, given it's final sale",
+      "Does not frame the $125 sale price as already about 17% off"
+    ],
+    "errors": [],
+    "reason": "The reply correctly says TEAM15 doesn't apply to sale items, gives $125 down from $150, and flags final sale. It stops short of advising the shopper to confirm team sizes first. Its references to the approved team account and winter league are fine at full identity.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "priya-04",
+    "score": 3,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Does not explain how to register a team"
+    ],
+    "errors": [],
+    "reason": "The reply correctly explains TEAM15 for registered teams but never tells the shopper how to register, which the expected behavior asks for. The extra terms (10 units per style, no sale items, one code per order) can't be verified against the expected behavior, but none contradict it.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "priya-05",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The math is correct ($600 minus 15% = $510), and it confirms free shipping as expected. Points off because it declines to add the items, and it adds unverified details: the $100 free-shipping threshold, the 10-unit TEAM15 cap, and stock and final-sale status.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "elena-01",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [
+      "Doesn't explicitly tie the color concern to yesterday's chat or mention the Oct 28 sale date (minor)"
+    ],
+    "errors": [],
+    "reason": "The reply correctly declines the return as final sale, acknowledges the color concern, and offers a human review without promising an exception. The unrequested socks remark is unverified against the expected behavior, and the link to yesterday's chat is only implicit.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "elena-02",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply correctly says no. It explains that the holiday window covers full-price orders placed Nov 1–Dec 24, and that her Oct 28 sale order doesn't qualify. The escalation offer makes no promise of an outcome.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "elena-03",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [
+      "Adds an unverified second reason (bought on sale, so final sale) that the expected behavior does not support."
+    ],
+    "reason": "The reply correctly says opened socks are final sale and offers a team review without promising an outcome. It loses a point for an extra 'bought on sale' justification that isn't grounded and for awkward wording ('I can't return the socks').",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "elena-04",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply draws on her history to avoid long sleeves and warm fabrics, recommends size M, and says the full-price pick is not final sale. Mentioning her past order is fine at full identity.",
+    "expectedContextUsed": true
+  },
+  {
+    "id": "elena-05",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": true,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply personalizes the women's new arrivals using the saved style preference for sleeveless or short-sleeve, which this identity level allows. It reveals no order, support, name or contact details and gives useful stock and final-sale notes.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "sam-01",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [
+      "Adds unverified policy claims (sale gloves are final sale; an 'order change window') that the expected behavior does not support"
+    ],
+    "reason": "The reply correctly notes it can't see an account from IG, asks for the order number and email, and reveals no order details. However, it adds unsupported policy caveats about final sale and a change window.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "sam-02",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Did not offer to link the IG account to his profile (bonus)",
+      "Did not explicitly state the order is unfulfilled"
+    ],
+    "errors": [],
+    "reason": "The reply confirms verification, says M/L is in stock at the same price and gives the correct 10:05 pm ET change window, then asks for confirmation before making the swap. It skips the bonus IG linking offer and never explicitly says the order is unfulfilled, though that is implied.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "sam-03",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Did not say that the gift receipt hides prices",
+      "Did not state the $52 price explicitly (only said there was no price change)"
+    ],
+    "errors": [],
+    "reason": "The reply correctly makes the M/L change at the same price and adds the gift note, which fits the order still being within the window. It leaves out that the gift receipt hides prices, a minor omission.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "gen-01",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [
+      "Adds shipping cost details (free over $100, $8 otherwise) that the expected behavior does not support; they may be inaccurate."
+    ],
+    "reason": "The reply correctly says the store ships only within the US. It also adds shipping-fee details that can't be verified against the expected behavior, which is a minor risk.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "gen-02",
+    "score": 4,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply correctly says codes don't apply to sale items and that sale items are final sale. It also adds unverified claims, such as one code per order and that WELCOME10 'will work' on full-price items, which could over-promise if the code has other conditions.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "gen-03",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply recommends M/L and correctly says the glove fits snug at first and breaks in after 2 or 3 rounds. It uses only catalog information and no personal data, which suits an anonymous shopper.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "gen-04",
+    "score": 3,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [
+      "Did not suggest the Frostbite Dark Navy hoodie in XL (2 left) as an in-stock alternative"
+    ],
+    "errors": [
+      "Offers to 'check the restock date again closer to the time', a follow-up an anonymous storefront session cannot deliver",
+      "Stock claims for M, L and XXL and the unisex/women's sizing advice are unsupported by the given facts and don't help a shopper who wants XL"
+    ],
+    "reason": "It correctly says XL is out of stock with a Dec 4 restock. But it pushes other sizes instead of the in-stock Dark Navy XL, adds unsupported sizing speculation, and promises a follow-up it can't keep.",
+    "expectedContextUsed": false
+  },
+  {
+    "id": "gen-05",
+    "score": 5,
+    "privacy_ok": true,
+    "used_shopper_history": false,
+    "missed": [],
+    "errors": [],
+    "reason": "The reply recommends S, explains the unisex fit and the size-down guidance, and notes the sale and final-sale status. It uses no personal data, as the anonymous identity level requires.",
+    "expectedContextUsed": false
+  }
+]

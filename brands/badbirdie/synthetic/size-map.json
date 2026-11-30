@@ -1,0 +1,1099 @@
+{
+  "illustrative": true,
+  "label": "Illustrative size comparisons for the demo. Not real brand size charts.",
+  "ladders": {
+    "men": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL",
+      "3XL"
+    ],
+    "women": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "waist": [
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ]
+  },
+  "brands": {
+    "footjoy": {
+      "name": "FootJoy",
+      "aliases": [
+        "footjoy",
+        "fj"
+      ]
+    },
+    "petermillar": {
+      "name": "Peter Millar",
+      "aliases": [
+        "petermillar"
+      ]
+    },
+    "lululemon": {
+      "name": "lululemon",
+      "aliases": [
+        "lululemon",
+        "lulu"
+      ]
+    },
+    "nikegolf": {
+      "name": "Nike Golf",
+      "aliases": [
+        "nikegolf",
+        "nike"
+      ]
+    },
+    "gfore": {
+      "name": "G/FORE",
+      "aliases": [
+        "gfore",
+        "g4"
+      ]
+    }
+  },
+  "tables": [
+    {
+      "brand": "footjoy",
+      "category": "tops",
+      "dept": "men",
+      "ladder": "men",
+      "note": "Close to Bad Birdie in tops.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ],
+        "XXL": [
+          "XXL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "tops",
+      "dept": "men",
+      "ladder": "men",
+      "note": "Peter Millar tops run roomier than ours.",
+      "rows": {
+        "XS": [
+          "XS",
+          "S"
+        ],
+        "S": [
+          "S",
+          "M"
+        ],
+        "M": [
+          "M",
+          "L"
+        ],
+        "L": [
+          "L",
+          "XL"
+        ],
+        "XL": [
+          "XL",
+          "XXL"
+        ],
+        "XXL": [
+          "XXL",
+          "3XL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "tops",
+      "dept": "men",
+      "ladder": "men",
+      "note": "lululemon tops run slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ],
+        "XXL": [
+          "XL",
+          "XXL"
+        ],
+        "3XL": [
+          "XXL",
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "tops",
+      "dept": "men",
+      "ladder": "men",
+      "note": "Close to Bad Birdie in tops.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ],
+        "XXL": [
+          "XXL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "tops",
+      "dept": "men",
+      "ladder": "men",
+      "note": "G/FORE tops run slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ],
+        "XXL": [
+          "XL",
+          "XXL"
+        ],
+        "3XL": [
+          "XXL",
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "footjoy",
+      "category": "tops",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in tops.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "tops",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in tops.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "tops",
+      "dept": "women",
+      "ladder": "women",
+      "note": "lululemon letter sizes are close to ours.",
+      "rows": {
+        "0": [
+          "XS"
+        ],
+        "2": [
+          "XS"
+        ],
+        "4": [
+          "S"
+        ],
+        "6": [
+          "S",
+          "M"
+        ],
+        "8": [
+          "M"
+        ],
+        "10": [
+          "L"
+        ],
+        "12": [
+          "L",
+          "XL"
+        ],
+        "14": [
+          "XL"
+        ],
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "tops",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in tops.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "tops",
+      "dept": "women",
+      "ladder": "women",
+      "note": "G/FORE tops run slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "footjoy",
+      "category": "outerwear",
+      "dept": "men",
+      "ladder": "men",
+      "note": "FootJoy outerwear is cut roomy to layer over.",
+      "rows": {
+        "XS": [
+          "XS",
+          "S"
+        ],
+        "S": [
+          "S",
+          "M"
+        ],
+        "M": [
+          "M",
+          "L"
+        ],
+        "L": [
+          "L",
+          "XL"
+        ],
+        "XL": [
+          "XL",
+          "XXL"
+        ],
+        "XXL": [
+          "XXL",
+          "3XL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "outerwear",
+      "dept": "men",
+      "ladder": "men",
+      "note": "Close to Bad Birdie in outerwear.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ],
+        "XXL": [
+          "XXL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "outerwear",
+      "dept": "men",
+      "ladder": "men",
+      "note": "lululemon outerwear runs slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ],
+        "XXL": [
+          "XL",
+          "XXL"
+        ],
+        "3XL": [
+          "XXL",
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "outerwear",
+      "dept": "men",
+      "ladder": "men",
+      "note": "Close to Bad Birdie in outerwear.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ],
+        "XXL": [
+          "XXL"
+        ],
+        "3XL": [
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "outerwear",
+      "dept": "men",
+      "ladder": "men",
+      "note": "G/FORE outerwear runs slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ],
+        "XXL": [
+          "XL",
+          "XXL"
+        ],
+        "3XL": [
+          "XXL",
+          "3XL"
+        ]
+      }
+    },
+    {
+      "brand": "footjoy",
+      "category": "outerwear",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in outerwear.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "outerwear",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in outerwear.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "outerwear",
+      "dept": "women",
+      "ladder": "women",
+      "note": "lululemon letter sizes are close to ours.",
+      "rows": {
+        "0": [
+          "XS"
+        ],
+        "2": [
+          "XS"
+        ],
+        "4": [
+          "S"
+        ],
+        "6": [
+          "S",
+          "M"
+        ],
+        "8": [
+          "M"
+        ],
+        "10": [
+          "L"
+        ],
+        "12": [
+          "L",
+          "XL"
+        ],
+        "14": [
+          "XL"
+        ],
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "outerwear",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in outerwear.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "outerwear",
+      "dept": "women",
+      "ladder": "women",
+      "note": "G/FORE outerwear runs slimmer than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "footjoy",
+      "category": "womens_bottoms",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in skorts.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "womens_bottoms",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in skorts.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "womens_bottoms",
+      "dept": "women",
+      "ladder": "women",
+      "note": "lululemon letter sizes are close to ours.",
+      "rows": {
+        "0": [
+          "XS"
+        ],
+        "2": [
+          "XS"
+        ],
+        "4": [
+          "S"
+        ],
+        "6": [
+          "S",
+          "M"
+        ],
+        "8": [
+          "M"
+        ],
+        "10": [
+          "L"
+        ],
+        "12": [
+          "L",
+          "XL"
+        ],
+        "14": [
+          "XL"
+        ],
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "womens_bottoms",
+      "dept": "women",
+      "ladder": "women",
+      "note": "Close to Bad Birdie in skorts.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "S"
+        ],
+        "M": [
+          "M"
+        ],
+        "L": [
+          "L"
+        ],
+        "XL": [
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "womens_bottoms",
+      "dept": "women",
+      "ladder": "women",
+      "note": "G/FORE skorts run smaller than ours.",
+      "rows": {
+        "XS": [
+          "XS"
+        ],
+        "S": [
+          "XS",
+          "S"
+        ],
+        "M": [
+          "S",
+          "M"
+        ],
+        "L": [
+          "M",
+          "L"
+        ],
+        "XL": [
+          "L",
+          "XL"
+        ]
+      }
+    },
+    {
+      "brand": "footjoy",
+      "category": "mens_pants",
+      "dept": "men",
+      "ladder": "waist",
+      "note": "FootJoy waists match ours.",
+      "rows": {
+        "29": [
+          "30"
+        ],
+        "30": [
+          "30"
+        ],
+        "31": [
+          "30",
+          "32"
+        ],
+        "32": [
+          "32"
+        ],
+        "33": [
+          "32",
+          "34"
+        ],
+        "34": [
+          "34"
+        ],
+        "35": [
+          "34",
+          "36"
+        ],
+        "36": [
+          "36"
+        ],
+        "37": [
+          "36",
+          "38"
+        ],
+        "38": [
+          "38"
+        ],
+        "39": [
+          "38"
+        ]
+      }
+    },
+    {
+      "brand": "petermillar",
+      "category": "mens_pants",
+      "dept": "men",
+      "ladder": "waist",
+      "note": "Peter Millar waists match ours.",
+      "rows": {
+        "29": [
+          "30"
+        ],
+        "30": [
+          "30"
+        ],
+        "31": [
+          "30",
+          "32"
+        ],
+        "32": [
+          "32"
+        ],
+        "33": [
+          "32",
+          "34"
+        ],
+        "34": [
+          "34"
+        ],
+        "35": [
+          "34",
+          "36"
+        ],
+        "36": [
+          "36"
+        ],
+        "37": [
+          "36",
+          "38"
+        ],
+        "38": [
+          "38"
+        ],
+        "39": [
+          "38"
+        ]
+      }
+    },
+    {
+      "brand": "lululemon",
+      "category": "mens_pants",
+      "dept": "men",
+      "ladder": "waist",
+      "note": "lululemon waists match ours.",
+      "rows": {
+        "29": [
+          "30"
+        ],
+        "30": [
+          "30"
+        ],
+        "31": [
+          "30",
+          "32"
+        ],
+        "32": [
+          "32"
+        ],
+        "33": [
+          "32",
+          "34"
+        ],
+        "34": [
+          "34"
+        ],
+        "35": [
+          "34",
+          "36"
+        ],
+        "36": [
+          "36"
+        ],
+        "37": [
+          "36",
+          "38"
+        ],
+        "38": [
+          "38"
+        ],
+        "39": [
+          "38"
+        ]
+      }
+    },
+    {
+      "brand": "nikegolf",
+      "category": "mens_pants",
+      "dept": "men",
+      "ladder": "waist",
+      "note": "Nike Golf waists match ours.",
+      "rows": {
+        "29": [
+          "30"
+        ],
+        "30": [
+          "30"
+        ],
+        "31": [
+          "30",
+          "32"
+        ],
+        "32": [
+          "32"
+        ],
+        "33": [
+          "32",
+          "34"
+        ],
+        "34": [
+          "34"
+        ],
+        "35": [
+          "34",
+          "36"
+        ],
+        "36": [
+          "36"
+        ],
+        "37": [
+          "36",
+          "38"
+        ],
+        "38": [
+          "38"
+        ],
+        "39": [
+          "38"
+        ]
+      }
+    },
+    {
+      "brand": "gfore",
+      "category": "mens_pants",
+      "dept": "men",
+      "ladder": "waist",
+      "note": "G/FORE pants run about an inch small in the waist.",
+      "rows": {
+        "30": [
+          "30"
+        ],
+        "31": [
+          "30"
+        ],
+        "32": [
+          "30",
+          "32"
+        ],
+        "33": [
+          "32"
+        ],
+        "34": [
+          "32",
+          "34"
+        ],
+        "35": [
+          "34"
+        ],
+        "36": [
+          "34",
+          "36"
+        ],
+        "37": [
+          "36"
+        ],
+        "38": [
+          "36",
+          "38"
+        ],
+        "39": [
+          "38"
+        ],
+        "40": [
+          "38"
+        ]
+      }
+    }
+  ],
+  "productAdjust": [
+    {
+      "match": "^tour-skort-",
+      "note": "Runs small, especially in the waist. Size up one.",
+      "adjust": {
+        "all": 1
+      }
+    },
+    {
+      "match": "hoodie",
+      "note": "Unisex fit. Women usually size down one.",
+      "adjust": {
+        "women": -1
+      }
+    }
+  ]
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "email": "maya@ferrisworks.dev",
+    "customerRef": "maya",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "marcus@ferrisworks.dev",
+    "customerRef": "marcus",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "priya@ferrisworks.dev",
+    "customerRef": "priya",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "elena@ferrisworks.dev",
+    "customerRef": "elena",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "sophia.murphy@example.com",
+    "customerRef": "c007",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "liam.sato@example.com",
+    "customerRef": "c008",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "jared.gordon@example.com",
+    "customerRef": "c010",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "molly.nash@example.com",
+    "customerRef": "c011",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "morgan.stone@example.com",
+    "customerRef": "c012",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "colin.xu@example.com",
+    "customerRef": "c014",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "hector.murphy@example.com",
+    "customerRef": "c015",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "lucas.tran@example.com",
+    "customerRef": "c016",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "harper.murphy@example.com",
+    "customerRef": "c018",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "mason.garcia@example.com",
+    "customerRef": "c019",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "jordan.reyes@example.com",
+    "customerRef": "c020",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "simone.ingram@example.com",
+    "customerRef": "c022",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "leah.hayes@example.com",
+    "customerRef": "c023",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "jared.anderson@example.com",
+    "customerRef": "c024",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "paige.zimmerman@example.com",
+    "customerRef": "c026",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "caleb.barrett@example.com",
+    "customerRef": "c027",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "brett.iverson@example.com",
+    "customerRef": "c028",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "brett.quinn@example.com",
+    "customerRef": "c029",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "grant.kim@example.com",
+    "customerRef": "c030",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "nate.stone@example.com",
+    "customerRef": "c031",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "tessa.iverson@example.com",
+    "customerRef": "c033",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "kenji.patel@example.com",
+    "customerRef": "c034",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "brooke.nash@example.com",
+    "customerRef": "c035",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "jared.dawson@example.com",
+    "customerRef": "c036",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "sophia.tran@example.com",
+    "customerRef": "c038",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "garrett.zimmerman@example.com",
+    "customerRef": "c039",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "kayla.young@example.com",
+    "customerRef": "c042",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "derek.underwood@example.com",
+    "customerRef": "c043",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "blake.vance@example.com",
+    "customerRef": "c044",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "andre.turner@example.com",
+    "customerRef": "c046",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "noah.nguyen@example.com",
+    "customerRef": "c047",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "jared.ortiz@example.com",
+    "customerRef": "c048",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "chase.nguyen@example.com",
+    "customerRef": "c049",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "brooke.young@example.com",
+    "customerRef": "c050",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "olivia.holt@example.com",
+    "customerRef": "c053",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "rachel.jensen@example.com",
+    "customerRef": "c054",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "brett.baker@example.com",
+    "customerRef": "c055",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "hannah.dawson@example.com",
+    "customerRef": "c056",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "reid.mendez@example.com",
+    "customerRef": "c058",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "jordan.hayes@example.com",
+    "customerRef": "c059",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "grant.morales@example.com",
+    "customerRef": "c061",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "mason.turner@example.com",
+    "customerRef": "c062",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "colin.walsh@example.com",
+    "customerRef": "c063",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "carmen.dawson@example.com",
+    "customerRef": "c064",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "miles.walsh@example.com",
+    "customerRef": "c066",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "mason.murphy@example.com",
+    "customerRef": "c067",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "connor.turner@example.com",
+    "customerRef": "c068",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "jenna.ellis@example.com",
+    "customerRef": "c069",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "brett.kim@example.com",
+    "customerRef": "c071",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "nina.jensen@example.com",
+    "customerRef": "c072",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "lauren.sato@example.com",
+    "customerRef": "c074",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "dana.shah@example.com",
+    "customerRef": "c075",
+    "source": "popup",
+    "subscribed": false
+  },
+  {
+    "email": "wes.jensen@example.com",
+    "customerRef": "c076",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "darius.lambert@example.com",
+    "customerRef": "c077",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "james.owens@example.com",
+    "customerRef": "c080",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "rosa.garcia@example.com",
+    "customerRef": "c081",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "lauren.holt@example.com",
+    "customerRef": "c082",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "hunter.ingram@example.com",
+    "customerRef": "c083",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "cole.kim@example.com",
+    "customerRef": "c085",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "drew.lambert@example.com",
+    "customerRef": "c087",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "imani.lambert@example.com",
+    "customerRef": "c088",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "nate.ingram@example.com",
+    "customerRef": "c090",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "brooke.kim@example.com",
+    "customerRef": "c091",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "kendall.gordon@example.com",
+    "customerRef": "c095",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "carmen.dawson2@example.com",
+    "customerRef": "c098",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "alexis.sato@example.com",
+    "customerRef": "c100",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "harper.mendez@example.com",
+    "customerRef": "c102",
+    "source": "checkout",
+    "subscribed": false
+  },
+  {
+    "email": "caleb.jensen@example.com",
+    "customerRef": "c103",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "jared.mendez@example.com",
+    "customerRef": "c104",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "mason.jensen@example.com",
+    "customerRef": "c105",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "nina.fischer@example.com",
+    "customerRef": "c108",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "logan.price@example.com",
+    "customerRef": "c109",
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "molly.lambert@example.com",
+    "customerRef": "c110",
+    "source": "checkout",
+    "subscribed": true
+  },
+  {
+    "email": "kenji.nash.popup0@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "ben.ellis.popup1@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "erin.vance.popup2@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "lily.foster.popup3@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "claire.anderson.popup4@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "omar.xu.popup5@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "colin.collins.popup6@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "brett.sato.popup7@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "logan.ingram.popup8@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "lucia.ingram.popup9@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "lauren.owens.popup10@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "miles.barrett.popup11@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "isaac.garcia.popup12@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "jenna.anderson.popup13@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "lily.diaz.popup14@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "caleb.ortiz.popup15@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "miles.xu.popup16@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  },
+  {
+    "email": "blake.zimmerman.popup17@example.com",
+    "customerRef": null,
+    "source": "popup",
+    "subscribed": true
+  }
+]

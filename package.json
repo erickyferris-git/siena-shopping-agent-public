@@ -1,0 +1,23 @@
+{
+  "name": "siena_shopper",
+  "version": "1.0.0",
+  "description": "",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "node --env-file-if-exists=.env --test agent/*.test.mjs",
+    "chat": "node --env-file=.env agent/chat.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.12.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.25.10"
+  }
+}

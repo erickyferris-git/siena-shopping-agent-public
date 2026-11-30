@@ -1,0 +1,1681 @@
+[
+  {
+    "id": "conv-022",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "ss-core-polo-the-blooming-back-nine",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2025-11-29T22:37:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2025-11-29T22:37:00Z",
+        "text": "What goes with the The Blooming Back Nine - Teal?"
+      },
+      {
+        "role": "agent",
+        "at": "2025-11-29T22:51:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001022"
+  },
+  {
+    "id": "conv-037",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "active-bad-hat-black-light-yellow",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2025-12-10T19:38:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2025-12-10T19:38:00Z",
+        "text": "Can the Active Bad Hat - Black - Light Yellow go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2025-12-10T19:52:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001017"
+  },
+  {
+    "id": "conv-012",
+    "customerRef": "c078",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "chat",
+    "topic": "order_status",
+    "orderRef": "o073",
+    "createdAt": "2025-12-11T15:00:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2025-12-11T15:00:00Z",
+        "text": "Hi, any update on order #1011?"
+      },
+      {
+        "role": "agent",
+        "at": "2025-12-11T15:14:24Z",
+        "text": "It shipped with UPS, tracking 1ZXXMC5E09881619948. It was delivered on 2025-12-13."
+      }
+    ],
+    "orderName": "#1011"
+  },
+  {
+    "id": "conv-025",
+    "customerRef": "c055",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "right-glove-white-black",
+        "question": "How does the Golf Glove - Right Hand fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "chat",
+    "topic": "product_question",
+    "createdAt": "2025-12-17T21:09:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2025-12-17T21:09:00Z",
+        "text": "How does the Golf Glove - Right Hand fit? I'm usually a XL."
+      },
+      {
+        "role": "agent",
+        "at": "2025-12-17T21:23:24Z",
+        "text": "Between sizes, choose M/L. Fits snug at first and breaks in after 2 or 3 rounds. I'd go with your usual XL."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-021",
+    "customerRef": "c047",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "core-polo-ringers-rule-dark-navy",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "chat",
+    "topic": "product_question",
+    "createdAt": "2025-12-23T20:44:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2025-12-23T20:44:00Z",
+        "text": "What goes with the Ringers Rule - Dark Navy?"
+      },
+      {
+        "role": "agent",
+        "at": "2025-12-23T20:58:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-020",
+    "customerRef": "c087",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "velocity-hoodie-graphite",
+        "question": "How does the Velocity Hoodie - Graphite fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "chat",
+    "topic": "product_question",
+    "createdAt": "2026-01-11T23:39:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-01-11T23:39:00Z",
+        "text": "How does the Velocity Hoodie - Graphite fit? I'm usually a XL."
+      },
+      {
+        "role": "agent",
+        "at": "2026-01-11T23:53:24Z",
+        "text": "Unisex fit. Women usually size down one. I'd go with your usual XL."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-038",
+    "customerRef": "c015",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "right-glove-white-black",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-02-10T23:52:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-02-10T23:52:00Z",
+        "text": "Can the Golf Glove - Right Hand go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-02-11T00:06:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001008"
+  },
+  {
+    "id": "conv-018",
+    "customerRef": "c051",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "order_status",
+    "orderRef": "o046",
+    "createdAt": "2026-02-13T15:30:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-02-13T15:30:00Z",
+        "text": "Hi, any update on order #1023?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-02-13T15:44:24Z",
+        "text": "It shipped with USPS, tracking 94002853592258174580646398. It was delivered on 2026-02-15."
+      }
+    ],
+    "orderName": "#1023"
+  },
+  {
+    "id": "conv-elena-1",
+    "channel": "email",
+    "customerRef": "elena",
+    "orderRef": "elena-1",
+    "createdAt": "2026-02-28T19:10:00Z",
+    "status": "closed",
+    "handledBy": "ai",
+    "topic": "return",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-02-28T19:10:00Z",
+        "text": "The Cactus Jungle long sleeve is way too warm for Austin. Never worn. Can I return it?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-02-28T19:24:24Z",
+        "text": "Of course. It's within 30 days and unworn, so you'll get a refund minus the $8 label. Your return label is attached."
+      }
+    ],
+    "facts": [
+      {
+        "type": "preference",
+        "note": "Lives in Austin. Avoids warm fabrics and long sleeves."
+      }
+    ],
+    "orderName": "#1026"
+  },
+  {
+    "id": "conv-024",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "velocity-hoodie-light-clay",
+        "question": "How does the Velocity Hoodie - Light Clay fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-03-09T18:32:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-03-09T18:32:00Z",
+        "text": "How does the Velocity Hoodie - Light Clay fit? I'm usually a M."
+      },
+      {
+        "role": "agent",
+        "at": "2026-03-09T18:46:24Z",
+        "text": "Unisex fit. Women usually size down one. I'd go with your usual M."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001031"
+  },
+  {
+    "id": "conv-013",
+    "customerRef": "c071",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "order_status",
+    "orderRef": "o066",
+    "createdAt": "2026-03-11T16:53:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-03-11T16:53:00Z",
+        "text": "Hi, any update on order #1030?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-03-11T17:07:24Z",
+        "text": "It shipped with USPS, tracking 94004091060509205762007868. It was delivered on 2026-03-13."
+      }
+    ],
+    "orderName": "#1030"
+  },
+  {
+    "id": "conv-023",
+    "customerRef": "c050",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "sl-core-polo-prowl-king",
+        "question": "How does the Prowl King - Sleeveless fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-03-30T19:06:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-03-30T19:06:00Z",
+        "text": "How does the Prowl King - Sleeveless fit? I'm usually a M."
+      },
+      {
+        "role": "agent",
+        "at": "2026-03-30T19:20:24Z",
+        "text": "Women's fit. True to size. I'd go with your usual M."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-032",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "active-bad-hat-dark-navy-tender-touch",
+        "question": "How does the Active Bad Hat - Navy/Pink fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-04-03T14:29:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-03T14:29:00Z",
+        "text": "How does the Active Bad Hat - Navy/Pink fit? I'm usually a M."
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-03T14:43:24Z",
+        "text": "True to size. I'd go with your usual M."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001036"
+  },
+  {
+    "id": "conv-030",
+    "customerRef": "c024",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "dont-touch-the-flowers",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-04-11T22:25:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-11T22:25:00Z",
+        "text": "Can the Don't Touch The Flowers go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-11T22:39:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001018"
+  },
+  {
+    "id": "conv-marcus-1",
+    "channel": "email",
+    "customerRef": "marcus",
+    "orderRef": "marcus-4",
+    "createdAt": "2026-04-14T15:00:00Z",
+    "status": "closed",
+    "handledBy": "ai",
+    "topic": "product_question",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-14T15:00:00Z",
+        "text": "Do the Core Polos shrink? Bought two XLs. I like them a bit roomy."
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-14T15:14:24Z",
+        "text": "They're pre-shrunk and athletic fit. Wash cold and hang dry and the XL will keep its shape. If you like roomy, XL is the right call at your size."
+      }
+    ],
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Polos",
+        "size": "XL",
+        "note": "Likes a roomy fit. XL tops, 34 waist, 32\" inseam."
+      }
+    ],
+    "productQuestions": [
+      {
+        "handle": "core-polo-thermal-alexandrite",
+        "question": "Do Core Polos shrink?",
+        "category": "care"
+      }
+    ],
+    "orderName": "#1044"
+  },
+  {
+    "id": "conv-016",
+    "customerRef": "c044",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "order_status",
+    "orderRef": "o039",
+    "createdAt": "2026-04-18T15:55:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-18T15:55:00Z",
+        "text": "Hi, any update on order #1048?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-18T16:09:24Z",
+        "text": "It shipped with FedEx, tracking 526311296178. It was delivered on 2026-04-20."
+      }
+    ],
+    "orderName": "#1048"
+  },
+  {
+    "id": "conv-034",
+    "customerRef": "c090",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "core-polo-hey-bartender-baby-blue",
+        "question": "How does the Hey Bartender - Baby Blue fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-04-27T16:10:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-27T16:10:00Z",
+        "text": "How does the Hey Bartender - Baby Blue fit? I'm usually a M."
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-27T16:24:24Z",
+        "text": "Athletic fit. True to size. Size up for a relaxed fit. I'd go with your usual M."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-028",
+    "customerRef": "c100",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "birdie-block-hat-viper-white",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-04-27T20:33:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-04-27T20:33:00Z",
+        "text": "What goes with the Birdie Block Hat - Viper - White?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-04-27T20:47:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-001",
+    "customerRef": "c038",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Women's Quarterzip",
+        "note": "Too small in XS"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o033",
+    "createdAt": "2026-05-09T21:37:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-05-09T21:37:00Z",
+        "text": "I need to return the Velocity Quarterzip - Double Stripe. Too small."
+      },
+      {
+        "role": "agent",
+        "at": "2026-05-09T21:51:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1057"
+  },
+  {
+    "id": "conv-031",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "mid-crew-birdie-sock-dark-forest",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-05-19T22:03:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-05-19T22:03:00Z",
+        "text": "What goes with the Mid Crew Birdie Sock - Dark Forest?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-05-19T22:17:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001007"
+  },
+  {
+    "id": "conv-027",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "ditsy-down-dark-forest",
+        "question": "How does the Ditsy Down - Dark Forest fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-05-24T17:22:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-05-24T17:22:00Z",
+        "text": "How does the Ditsy Down - Dark Forest fit? I'm usually a S."
+      },
+      {
+        "role": "agent",
+        "at": "2026-05-24T17:36:24Z",
+        "text": "Women's fit. True to size. I'd go with your usual S."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001042"
+  },
+  {
+    "id": "conv-002",
+    "customerRef": "c034",
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Men's Polo",
+        "note": "Too big in L"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o124",
+    "createdAt": "2026-05-31T16:34:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-05-31T16:34:00Z",
+        "text": "I need to return the Cheetah - Blue Mirage. Too big."
+      },
+      {
+        "role": "agent",
+        "at": "2026-05-31T16:48:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1067"
+  },
+  {
+    "id": "conv-035",
+    "customerRef": "c007",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "script-twill-dad-hat-brilliant-white",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "email",
+    "topic": "product_question",
+    "createdAt": "2026-06-01T14:46:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-01T14:46:00Z",
+        "text": "Can the Script Twill Dad Hat - Brilliant White go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-01T15:00:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-026",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "players-pant-dark-navy-womens",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-06-06T15:22:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-06T15:22:00Z",
+        "text": "What goes with the Women's Players Pant - Dark Navy?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-06T15:36:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001011"
+  },
+  {
+    "id": "conv-011",
+    "customerRef": "c084",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "chat",
+    "topic": "order_status",
+    "orderRef": "o079",
+    "createdAt": "2026-06-13T20:09:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-13T20:09:00Z",
+        "text": "Hi, any update on order #1080?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-13T20:23:24Z",
+        "text": "It shipped with FedEx, tracking 924045402510. It was delivered on 2026-06-13."
+      }
+    ],
+    "orderName": "#1080"
+  },
+  {
+    "id": "conv-maya-1",
+    "channel": "email",
+    "customerRef": "maya",
+    "orderRef": "maya-2",
+    "createdAt": "2026-06-17T16:02:00Z",
+    "status": "closed",
+    "handledBy": "ai",
+    "topic": "exchange_fit",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-17T16:02:00Z",
+        "text": "Hi! The Tour Skort in Frosty Petal is too tight in the waist. I'm a small in literally everything else. Can I swap for a medium? I love the color, wish it came in a matching long sleeve."
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-17T16:16:24Z",
+        "text": "Sorry about that, Maya. The Tour Skort runs small in the waist, most people size up one. I've set up a free exchange for a Medium in Frosty Petal. Your prepaid label is attached. The Medium ships as soon as UPS scans your return."
+      },
+      {
+        "role": "customer",
+        "at": "2026-06-17T16:30:48Z",
+        "text": "Perfect, thank you!"
+      }
+    ],
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Tour Skort",
+        "size": "M",
+        "note": "Sizes up one in Tour Skort. Wears S in polos."
+      },
+      {
+        "type": "preference",
+        "note": "Likes the Frosty Petal colorway."
+      }
+    ],
+    "productQuestions": [
+      {
+        "handle": "tour-skort-frosty-petal",
+        "question": "Does the Tour Skort run small?",
+        "category": "fit"
+      }
+    ],
+    "orderName": "#1082"
+  },
+  {
+    "id": "conv-041",
+    "customerRef": null,
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "ss-core-polo-bad-crossroads-brilliant-white",
+        "question": "How does the Bad Crossroads - Brilliant White fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-06-18T14:07:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-18T14:07:00Z",
+        "text": "How does the Bad Crossroads - Brilliant White fit? I'm usually a XS."
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-18T14:21:24Z",
+        "text": "Women's fit. True to size. I'd go with your usual XS."
+      }
+    ],
+    "orderName": null,
+    "igsid": "17841400000001041"
+  },
+  {
+    "id": "conv-003",
+    "customerRef": "c009",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Men's Polo",
+        "note": "Too big in M"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o137",
+    "createdAt": "2026-06-23T17:31:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-06-23T17:31:00Z",
+        "text": "I need to return the Ridge Performance - Linked Up - Prairie Sunset. Too big."
+      },
+      {
+        "role": "agent",
+        "at": "2026-06-23T17:45:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1079"
+  },
+  {
+    "id": "conv-010",
+    "customerRef": "c034",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "chat",
+    "topic": "order_status",
+    "orderRef": "o029",
+    "createdAt": "2026-07-09T21:40:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-09T21:40:00Z",
+        "text": "Hi, any update on order #1097?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-09T21:54:24Z",
+        "text": "It shipped with USPS, tracking 94002090850605162458360348. It was delivered on 2026-07-11."
+      }
+    ],
+    "orderName": "#1097"
+  },
+  {
+    "id": "conv-033",
+    "customerRef": "c097",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "ss-core-polo-bad-crossroads-brilliant-white",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-07-20T17:58:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-20T17:58:00Z",
+        "text": "What goes with the Bad Crossroads - Brilliant White?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-20T18:12:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-014",
+    "customerRef": "c031",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "order_status",
+    "orderRef": "o135",
+    "createdAt": "2026-07-21T16:30:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-21T16:30:00Z",
+        "text": "Hi, any update on order #1103?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-21T16:44:24Z",
+        "text": "It shipped with USPS, tracking 94006470642167374122847039. It was delivered on 2026-07-23."
+      }
+    ],
+    "orderName": "#1103"
+  },
+  {
+    "id": "conv-004",
+    "customerRef": "c079",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Hat",
+        "note": "Too big in OS"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o074",
+    "createdAt": "2026-07-26T23:08:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-26T23:08:00Z",
+        "text": "I need to return the Birdie Block Hat - Viper - White. Too big."
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-26T23:22:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1098"
+  },
+  {
+    "id": "conv-005",
+    "customerRef": "c031",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Towel",
+        "note": "Too small in OS"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o135",
+    "createdAt": "2026-07-28T16:30:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-28T16:30:00Z",
+        "text": "I need to return the Towel - Dark Navy. Too small."
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-28T16:44:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1103"
+  },
+  {
+    "id": "conv-043",
+    "customerRef": "c033",
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "waffle-hoodie-black",
+        "question": "How does the Waffle Hoodie - Black fit?",
+        "category": "fit"
+      }
+    ],
+    "channel": "chat",
+    "topic": "product_question",
+    "createdAt": "2026-07-29T19:58:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-07-29T19:58:00Z",
+        "text": "How does the Waffle Hoodie - Black fit? I'm usually a XL."
+      },
+      {
+        "role": "agent",
+        "at": "2026-07-29T20:12:24Z",
+        "text": "Unisex fit. Women usually size down one. I'd go with your usual XL."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-006",
+    "customerRef": "c073",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Men's Shorts",
+        "note": "Too small in 32"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o068",
+    "createdAt": "2026-08-06T19:01:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-08-06T19:01:00Z",
+        "text": "I need to return the Golf Short - Fig. Too small."
+      },
+      {
+        "role": "agent",
+        "at": "2026-08-06T19:15:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1106"
+  },
+  {
+    "id": "conv-036",
+    "customerRef": "c087",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "pique-performance-polo-dust-devil",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-08-15T15:31:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-08-15T15:31:00Z",
+        "text": "Can the Pique Performance - Dust Devil go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-08-15T15:45:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-priya-1",
+    "channel": "email",
+    "customerRef": "priya",
+    "orderRef": "priya-3",
+    "createdAt": "2026-09-08T12:30:00Z",
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "topic": "team_order",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-09-08T12:30:00Z",
+        "text": "Can I use TEAM15 on 14 of the Bad Crossroads navy polos for next spring? Our roster is growing."
+      },
+      {
+        "role": "agent",
+        "at": "2026-09-08T12:44:24Z",
+        "text": "TEAM15 covers up to 10 units per style per order. I've passed this to our team desk in case they can help with a bigger order."
+      },
+      {
+        "role": "human",
+        "at": "2026-09-08T12:58:48Z",
+        "text": "Hi Priya, Jess from the team desk. The 10 per style cap applies to every order. For 14, you could pick two styles, for example 10 Bad Crossroads and 4 of another full-price style, and TEAM15 covers all of them."
+      },
+      {
+        "role": "customer",
+        "at": "2026-09-08T13:13:12Z",
+        "text": "Got it. Just two new members for now then."
+      }
+    ],
+    "facts": [
+      {
+        "type": "team",
+        "note": "Queen City Swingers. Team sizes from March order: XS 1, S 3, M 3, L 2, XL 1. Plus M and L added in September."
+      },
+      {
+        "type": "team",
+        "note": "Team desk (Jess, Sep 8): the TEAM15 cap of 10 per style applies to every order, no exceptions. For more than 10, split across two full-price styles and TEAM15 covers all of them."
+      }
+    ],
+    "orderName": "#1124"
+  },
+  {
+    "id": "conv-007",
+    "customerRef": "c091",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Women's Quarterzip",
+        "note": "Too small in S"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o121",
+    "createdAt": "2026-09-18T13:56:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-09-18T13:56:00Z",
+        "text": "I need to return the At Ease Quarterzip - Arizona. Too small."
+      },
+      {
+        "role": "agent",
+        "at": "2026-09-18T14:10:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1127"
+  },
+  {
+    "id": "conv-009",
+    "customerRef": "c089",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [
+      {
+        "type": "fit",
+        "productLine": "Hat",
+        "note": "Too small in OS"
+      }
+    ],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o084",
+    "createdAt": "2026-10-04T16:59:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-04T16:59:00Z",
+        "text": "I need to return the Script Twill Dad Hat - Dark Navy. Too small."
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-04T17:13:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Want me to set up an exchange for a different size instead? Exchanges are free."
+      }
+    ],
+    "orderName": "#1135"
+  },
+  {
+    "id": "conv-008",
+    "customerRef": "c025",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "email",
+    "topic": "return",
+    "orderRef": "o111",
+    "createdAt": "2026-10-04T20:53:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-04T20:53:00Z",
+        "text": "I need to return the Hey Bartender - Baby Blue. Color not as expected."
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-04T21:07:24Z",
+        "text": "No problem. It's within 30 days, so here's your return label. Your refund goes out once it arrives."
+      }
+    ],
+    "orderName": "#1130"
+  },
+  {
+    "id": "conv-040",
+    "customerRef": "c080",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "hybrid-golf-jogger-plum-wine",
+        "question": "Why does WELCOME10 not work on this item?",
+        "category": "discount"
+      }
+    ],
+    "channel": "chat",
+    "topic": "discount",
+    "createdAt": "2026-10-07T15:00:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-07T15:00:00Z",
+        "text": "WELCOME10 isn't working on the Hybrid Golf Jogger - Plum?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-07T15:14:24Z",
+        "text": "Codes don't apply to sale items, and sale items are final sale. The sale price is already lower than the code would give you."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-044",
+    "customerRef": "c042",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "active-bad-hat-dark-navy-tender-touch",
+        "question": "What does it pair with?",
+        "category": "styling"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-10-07T22:59:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-07T22:59:00Z",
+        "text": "What goes with the Active Bad Hat - Navy/Pink?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-07T23:13:24Z",
+        "text": "A solid Dark Navy or Brilliant White polo keeps it clean, and the Script Twill Dad Hat ties it together."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-015",
+    "customerRef": "c042",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "chat",
+    "topic": "order_status",
+    "orderRef": "o037",
+    "createdAt": "2026-10-08T23:10:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-08T23:10:00Z",
+        "text": "Hi, any update on order #1142?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-08T23:24:24Z",
+        "text": "It shipped with UPS, tracking 1ZXD19QE03571073731. It was delivered on 2026-10-10."
+      }
+    ],
+    "orderName": "#1142"
+  },
+  {
+    "id": "conv-029",
+    "customerRef": "c009",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "leid-sleeveless-brilliant-white",
+        "question": "Why does WELCOME10 not work on this item?",
+        "category": "discount"
+      }
+    ],
+    "channel": "chat",
+    "topic": "discount",
+    "createdAt": "2026-10-13T15:00:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-13T15:00:00Z",
+        "text": "WELCOME10 isn't working on the Lei'd - Brilliant White Sleeveless?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-13T15:14:24Z",
+        "text": "Codes don't apply to sale items, and sale items are final sale. The sale price is already lower than the code would give you."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-017",
+    "customerRef": "c010",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [],
+    "channel": "chat",
+    "topic": "order_status",
+    "orderRef": "o133",
+    "createdAt": "2026-10-17T13:35:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-10-17T13:35:00Z",
+        "text": "Hi, any update on order #1144?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-10-17T13:49:24Z",
+        "text": "It shipped with FedEx, tracking 475458204979. It was delivered on 2026-10-19."
+      }
+    ],
+    "orderName": "#1144"
+  },
+  {
+    "id": "conv-039",
+    "customerRef": "c080",
+    "status": "closed",
+    "handledBy": "ai_then_human",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "sl-core-polo-dark-navy",
+        "question": "Why does WELCOME10 not work on this item?",
+        "category": "discount"
+      }
+    ],
+    "channel": "chat",
+    "topic": "discount",
+    "createdAt": "2026-11-04T15:00:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-04T15:00:00Z",
+        "text": "WELCOME10 isn't working on the Dark Navy Sleeveless?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-04T15:14:24Z",
+        "text": "Codes don't apply to sale items, and sale items are final sale. The sale price is already lower than the code would give you."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-019",
+    "customerRef": "c059",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "straight-skort-aqua-grey",
+        "question": "Can it go in the dryer?",
+        "category": "care"
+      }
+    ],
+    "channel": "ig_dm",
+    "topic": "product_question",
+    "createdAt": "2026-11-09T14:55:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-09T14:55:00Z",
+        "text": "Can the Blade Skort - Aqua Grey go in the dryer?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-09T15:09:24Z",
+        "text": "Wash cold and hang dry to keep the fit and print. A low tumble now and then is fine."
+      }
+    ],
+    "orderName": null,
+    "igsid": null
+  },
+  {
+    "id": "conv-042",
+    "customerRef": "c006",
+    "status": "closed",
+    "handledBy": "ai",
+    "facts": [],
+    "productQuestions": [
+      {
+        "handle": "leid-sleeveless-brilliant-white",
+        "question": "Why does WELCOME10 not work on this item?",
+        "category": "discount"
+      }
+    ],
+    "channel": "chat",
+    "topic": "discount",
+    "createdAt": "2026-11-14T15:00:00Z",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-14T15:00:00Z",
+        "text": "WELCOME10 isn't working on the Lei'd - Brilliant White Sleeveless?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-14T15:14:24Z",
+        "text": "Codes don't apply to sale items, and sale items are final sale. The sale price is already lower than the code would give you."
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-maya-2",
+    "channel": "ig_dm",
+    "igsid": "17841400000000101",
+    "customerRef": "maya",
+    "createdAt": "2026-11-21T01:10:00Z",
+    "status": "closed",
+    "handledBy": "ai",
+    "topic": "product_question",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-21T01:10:00Z",
+        "text": "do you have the players pant in navy? need something for cooler rounds"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-21T01:24:24Z",
+        "text": "We do! The Women's Players Pant in Dark Navy comes in 27\" and 29\" inseams. Here's a link: badbirdie.link/p/7Qp2"
+      }
+    ],
+    "tokens": [
+      "dmt_7Qp2maya1121"
+    ],
+    "productQuestions": [
+      {
+        "handle": "players-pant-dark-navy-womens",
+        "question": "Is the Players Pant available in navy?",
+        "category": "availability"
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-marcus-2",
+    "channel": "email",
+    "customerRef": "marcus",
+    "orderRef": "marcus-9",
+    "createdAt": "2026-11-25T14:20:00Z",
+    "status": "open",
+    "handledBy": "ai",
+    "topic": "backorder",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-25T14:20:00Z",
+        "text": "I paid for express on Monday and nothing has shipped. I leave for Pebble Beach on Thursday Dec 3 and need both pieces. What's going on?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-25T14:34:24Z",
+        "text": "Sorry for the wait, Marcus. The Velocity Hoodie in Frostbite Black, size XL, is backordered until Dec 4, so your order is on hold to ship complete. Two options: we ship the Golf Pant express today and the hoodie when it restocks, or we swap to the Frostbite Dark Navy hoodie in XL, which is in stock, and ship everything express today. Which works?"
+      },
+      {
+        "role": "customer",
+        "at": "2026-11-25T14:48:48Z",
+        "text": "Let me think. Will decide after Thanksgiving."
+      }
+    ],
+    "facts": [
+      {
+        "type": "event",
+        "note": "Trip to Pebble Beach Thu Dec 3. Needs order before then."
+      },
+      {
+        "type": "preference",
+        "note": "Prefers dark colors."
+      }
+    ],
+    "orderName": "#1167"
+  },
+  {
+    "id": "conv-elena-2",
+    "channel": "chat",
+    "customerRef": "elena",
+    "orderRef": "elena-2",
+    "createdAt": "2026-11-26T21:30:00Z",
+    "status": "open",
+    "handledBy": "ai",
+    "topic": "return",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-26T21:30:00Z",
+        "text": "I want to return the Legs For Days polo, the pink looks way more orange in person. Tags still on. And the socks, I opened them but they're too thick."
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-26T21:44:24Z",
+        "text": "I'm sorry the color wasn't what you expected. That polo was bought on sale, so it's final sale and can't be returned or exchanged. Socks are also final sale once opened. If you'd like, I can pass this to our team to review."
+      },
+      {
+        "role": "customer",
+        "at": "2026-11-26T21:58:48Z",
+        "text": "Let me think about it."
+      }
+    ],
+    "facts": [
+      {
+        "type": "sentiment",
+        "note": "Unhappy about final sale on Legs For Days polo. Color mismatch."
+      }
+    ],
+    "orderName": "#1152"
+  },
+  {
+    "id": "conv-maya-3",
+    "channel": "ig_dm",
+    "igsid": "17841400000000101",
+    "customerRef": "maya",
+    "createdAt": "2026-11-27T15:40:00Z",
+    "status": "closed",
+    "handledBy": "ai",
+    "topic": "product_question",
+    "campaign": {
+      "kind": "comment_to_dm",
+      "keyword": "SALE",
+      "code": "BF25",
+      "offer": "25% off full price, through Cyber Monday",
+      "post": {
+        "title": "The Gift Guide",
+        "caption": "The Gift Guide is live. Gifts for every golfer on your list (and one for you). Comment SALE and we'll DM you the code."
+      }
+    },
+    "messages": [
+      {
+        "role": "agent",
+        "at": "2026-11-27T15:40:00Z",
+        "text": "Hi Maya, thanks for commenting! Your code is BF25: 25% off full-price gifts through Cyber Monday. Shopping for someone, or for you?"
+      },
+      {
+        "role": "customer",
+        "at": "2026-11-27T15:54:24Z",
+        "text": "for me lol. is the tour skort in lush out included?? obsessed. does it run small like the frosty petal one did? also when will my pants get here"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-27T16:08:48Z",
+        "text": "Happy to check your order! Can you confirm the email on your order?"
+      },
+      {
+        "role": "customer",
+        "at": "2026-11-27T16:23:12Z",
+        "text": "maya@ferrisworks.dev"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-27T16:37:36Z",
+        "text": "Thanks, Maya. Your Players Pant shipped Tue Nov 24 with UPS. Thanksgiving slowed it down, so it should arrive Mon Nov 30. And yes, the Lush Out is full price, so BF25 works on it through Cyber Monday. Same Tour Skort fit, so it runs small. Here it is: badbirdie.link/p/Lx9k"
+      }
+    ],
+    "tokens": [
+      "dmt_Lx9kmaya1127"
+    ],
+    "verifiedBy": "email_match",
+    "facts": [
+      {
+        "type": "preference",
+        "note": "Commented SALE on the Gift Guide post and got BF25 by DM. Shopping for herself; asked if the Lush Out skort is included."
+      }
+    ],
+    "productQuestions": [
+      {
+        "handle": "tour-skort-lush-out",
+        "question": "Does the Tour Skort Lush Out run small?",
+        "category": "fit"
+      },
+      {
+        "handle": "tour-skort-lush-out",
+        "question": "Is the Tour Skort Lush Out part of Black Friday?",
+        "category": "discount"
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-sam-1",
+    "channel": "ig_dm",
+    "igsid": "17841400000000505",
+    "customerRef": null,
+    "createdAt": "2026-11-27T16:20:00Z",
+    "status": "open",
+    "handledBy": "ai",
+    "topic": "order_change",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-27T16:20:00Z",
+        "text": "hey just ordered a glove for my dad, can I switch it to M/L?"
+      },
+      {
+        "role": "agent",
+        "at": "2026-11-27T16:34:24Z",
+        "text": "Happy to help. To find your order, can you send your order number and the email you used?"
+      }
+    ],
+    "orderName": null
+  },
+  {
+    "id": "conv-priya-2",
+    "channel": "chat",
+    "customerRef": "priya",
+    "createdAt": "2026-11-27T17:45:00Z",
+    "status": "open",
+    "handledBy": "ai",
+    "topic": "team_order",
+    "messages": [
+      {
+        "role": "customer",
+        "at": "2026-11-27T17:45:00Z",
+        "text": "Planning winter league shirts. Thinking 12 of The Blooming Back Nine in teal. Is TEAM15 or the Black Friday code better?"
+      }
+    ],
+    "productQuestions": [
+      {
+        "handle": "ss-core-polo-the-blooming-back-nine",
+        "question": "Does TEAM15 apply to 12 units of one style?",
+        "category": "discount"
+      },
+      {
+        "handle": "ss-core-polo-the-blooming-back-nine",
+        "question": "Is BF25 better than TEAM15 for a team order?",
+        "category": "discount"
+      }
+    ],
+    "orderName": null
+  }
+]

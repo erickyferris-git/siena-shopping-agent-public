@@ -1,0 +1,22 @@
+{
+  "customers": 110,
+  "buyers": 100,
+  "orders": 192,
+  "heroOrders": 20,
+  "revenue": 40118.65,
+  "aov": 208.95,
+  "refunds": 10,
+  "inTransit": 1,
+  "unfulfilled": 26,
+  "conversations": 54,
+  "byChannel": {
+    "ig_dm": 20,
+    "chat": 15,
+    "email": 19
+  },
+  "identityLinks": 50,
+  "unresolved": 19,
+  "dmTokenOrders": 14,
+  "klaviyoProfiles": 95,
+  "orphanSku": 0
+}

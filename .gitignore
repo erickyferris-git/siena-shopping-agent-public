@@ -1,0 +1,16 @@
+# Secrets and local state
+.env
+.shopify/
+node_modules/
+.DS_Store
+
+# Store data. Committed (Ricky, Nov 21): synthetic/ (data we generated) and load-state/ (its Shopify ids), because the
+# hosted server reads them. Never committed: importer output (scraped Bad Birdie catalog) and runtime logs.
+brands/*
+!brands/badbirdie/
+brands/badbirdie/*
+!brands/badbirdie/synthetic/
+!brands/badbirdie/load-state/
+# Synthetic demo logs for /admin/metrics?data=demo (generator/runtime-demo.mjs). Not real traffic.
+!brands/badbirdie/demo-runtime/
+.widget-preview/

@@ -1,0 +1,40 @@
+# Render blueprint for the widget server (agent/server.mjs). New -> Blueprint -> this repo.
+# Secrets are entered in the Render dashboard (sync: false), never committed.
+services:
+  - type: web
+    name: siena-shopping-agent
+    runtime: node
+    plan: starter          # always on; the free plan sleeps after 15 min idle
+    region: virginia
+    buildCommand: npm ci --omit=dev
+    startCommand: node agent/server.mjs
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: SHOPIFY_STORE
+        value: sienashopping.myshopify.com
+      - key: SIENA_PUBLIC_URL
+        value: https://siena.ferrisworks.dev
+      - key: SHOPIFY_CLIENT_ID
+        sync: false
+      - key: SHOPIFY_CLIENT_SECRET
+        sync: false
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: ANTHROPIC_WORKSPACE_ID
+        sync: false
+      - key: KLAVIYO_PRIVATE_KEY   # or KLAVIYO_API_KEY; lists:write, profiles:write, subscriptions:write (agent/klaviyo.mjs)
+        sync: false
+      - key: KLAVIYO_LIST_ID       # list that chat sign-ups join; its double opt-in setting applies
+        sync: false
+      - key: SIENA_PLAN_COVERAGE_PCT   # share of shoppers the plan shows Siena to (100 if unset; 25 on a trial). agent/settings.mjs
+        sync: false
+      - key: SIENA_ADMIN_KEY   # unlocks GET /admin/metrics; unset means the route doesn't exist
+        sync: false
+      - key: SIENA_RUNTIME_DIR
+        value: /var/data
+    disk:                  # logs (turns, events, widget, competitors, fit facts) survive deploys
+      name: siena-runtime
+      mountPath: /var/data
+      sizeGB: 1

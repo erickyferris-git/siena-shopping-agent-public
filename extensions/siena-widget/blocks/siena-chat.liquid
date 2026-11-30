@@ -1,0 +1,37 @@
+{% comment %}
+  Siena chat widget, app embed. Turn on in the theme editor under App embeds.
+  Talks to the widget server through the app proxy (/apps/siena/*). The customer id is never set here:
+  Shopify adds logged_in_customer_id to the signed proxy request.
+  siena-chat.js is only a loader: it pulls the widget's JS and CSS from data-host/widget/ (agent/widget-assets.mjs).
+{% endcomment %}
+<div
+  id="siena-chat-root"
+  data-host="https://siena.ferrisworks.dev"
+  data-proxy="{{ routes.root_url | append: '/apps/siena' | replace: '//', '/' }}"
+  data-cart="{{ routes.cart_update_url }}"
+  data-page="{% if product %}{{ product.handle }}{% endif %}"
+  data-title="{{ block.settings.title | escape }}"
+  data-greeting="{{ block.settings.greeting | escape }}"
+  data-transport="{{ block.settings.transport }}"
+  data-color="{{ block.settings.color }}"
+></div>
+
+{% schema %}
+{
+  "name": "Siena chat",
+  "target": "body",
+  "javascript": "siena-chat.js",
+  "settings": [
+    { "type": "text", "id": "title", "label": "Title", "default": "Bad Birdie assistant" },
+    { "type": "text", "id": "greeting", "label": "Greeting", "default": "Hi! Ask me about sizing, stock, shipping or your order." },
+    { "type": "color", "id": "color", "label": "Accent color", "default": "#0b2545" },
+    {
+      "type": "select", "id": "transport", "label": "Reply delivery", "default": "sse",
+      "options": [
+        { "value": "sse", "label": "Stream (SSE, falls back to polling)" },
+        { "value": "poll", "label": "Poll" }
+      ]
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,62 @@
+[
+  {
+    "ref": "maya",
+    "name": "Maya Okafor",
+    "email": "maya@ferrisworks.dev",
+    "story": "Black Friday DM asks if the Lush Out skort is in the sale. DM token to storefront recognition. Sized up to M in the Tour Skort after a June exchange. Players Pant in transit, slowed by Thanksgiving. Support thread leads to a sale.",
+    "orders": [
+      "#1053 (maya-1)",
+      "#1082 (maya-2)",
+      "#1087 (maya-2x)",
+      "#1166 (maya-3)"
+    ]
+  },
+  {
+    "ref": "marcus",
+    "name": "Marcus Bell",
+    "email": "marcus@ferrisworks.dev",
+    "story": "VIP. Express order held by a backordered hoodie. Needs it before a Dec 3 trip. On Black Friday afternoon a split ships Monday and lands Dec 2. Split or swap.",
+    "orders": [
+      "#1007 (marcus-1)",
+      "#1019 (marcus-2)",
+      "#1027 (marcus-3)",
+      "#1044 (marcus-4)",
+      "#1068 (marcus-5)",
+      "#1096 (marcus-6)",
+      "#1119 (marcus-7)",
+      "#1143 (marcus-8)",
+      "#1167 (marcus-9)"
+    ]
+  },
+  {
+    "ref": "priya",
+    "name": "Priya Raman",
+    "email": "priya@ferrisworks.dev",
+    "story": "League team reorder. TEAM15 caps at 10 units per style, not valid on sale. New style is out in XS and XL.",
+    "orders": [
+      "#1028 (priya-1)",
+      "#1065 (priya-2)",
+      "#1124 (priya-3)"
+    ]
+  },
+  {
+    "ref": "elena",
+    "name": "Elena Vasquez",
+    "email": "elena@ferrisworks.dev",
+    "story": "Wants to return a final-sale polo and opened socks. Returned a full-price item in March.",
+    "orders": [
+      "#1026 (elena-1)",
+      "#1152 (elena-2)"
+    ]
+  },
+  {
+    "ref": "sam",
+    "name": "Sam Whitaker",
+    "email": "sam@ferrisworks.dev",
+    "story": "Black Friday morning Christmas gift for his dad, inside the 12-hour change window. His Instagram is not linked to his customer record.",
+    "orders": [
+      "#1085 (sam-1)",
+      "#1188 (sam-2)"
+    ]
+  }
+]

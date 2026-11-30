@@ -1,0 +1,181 @@
+{"at":"2026-11-02T18:06:33.749Z","key":"customer:c177","sessionId":"ses_fe66a8b1f7a4947c","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"players-pant-dark-navy-womens","size":"27/S","restockDate":null,"title":"Players Pant - Dark Navy - Women's"}
+{"at":"2026-11-02T20:50:15.936Z","key":"customer:c188","sessionId":"ses_299ad1124913955e","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"ss-core-polo-the-blooming-back-nine","size":"XL","restockDate":"2027-01-15","title":"SS Core Polo - The Blooming Back Nine"}
+{"at":"2026-11-03T11:14:25.062Z","key":"customer:c239","sessionId":"ses_bda728d87d3e37ef","turn":1,"tier":"product","source":"klaviyo","type":"waitlist","value":"players-pant-dark-navy-womens","size":"27/S","restockDate":null,"title":"Players Pant - Dark Navy - Women's"}
+{"at":"2026-11-03T11:15:16.062Z","key":"customer:c239","sessionId":"ses_bda728d87d3e37ef","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"velocity-hoodie-frostbite-black","size":"XL","restockDate":"2026-12-04","title":"Velocity Hoodie - Frostbite - Black"}
+{"at":"2026-11-03T13:44:12.555Z","key":"customer:c276","sessionId":"ses_f5bdb1c9bc1a943e","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-03T13:54:36.112Z","key":"customer:c197","sessionId":"ses_e6545c10096d8aaa","turn":1,"tier":"product","source":"siena","type":"color","value":"blue","size":null}
+{"at":"2026-11-04T13:25:44.204Z","key":"customer:c104","sessionId":"ses_8e5d1501f95c870c","turn":2,"tier":"product","source":"siena","type":"style","value":"hat","size":null}
+{"at":"2026-11-04T15:45:18.820Z","key":"customer:c217","sessionId":"ses_448d4dbbdfb08155","turn":1,"tier":"product","source":"siena","type":"color","value":"white","size":null}
+{"at":"2026-11-04T15:47:02.820Z","key":"customer:c217","sessionId":"ses_448d4dbbdfb08155","turn":2,"tier":"product","source":"siena","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-04T16:03:57.047Z","key":"customer:c209","sessionId":"ses_298a9240c84d7503","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-04T16:04:57.047Z","key":"customer:c209","sessionId":"ses_298a9240c84d7503","type":"carted","value":"ridge-performance-polo-nightcap-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-04T17:29:31.174Z","key":"customer:c248","sessionId":"ses_1983f847c98c09ba","turn":3,"tier":"full","source":"shopify","type":"style","value":"skort","size":null}
+{"at":"2026-11-04T20:17:27.214Z","key":"customer:c375","sessionId":"ses_9f3ad62566d92334","type":"carted","value":"velocity-hoodie-graphite","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-05T15:04:19.925Z","key":"customer:c122","sessionId":"ses_60e943e43bcabccf","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-05T15:05:50.925Z","key":"customer:c122","sessionId":"ses_60e943e43bcabccf","turn":2,"tier":"full","source":"shopify","type":"style","value":"polo","size":null}
+{"at":"2026-11-05T15:07:43.925Z","key":"customer:c122","sessionId":"ses_60e943e43bcabccf","turn":3,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-05T19:08:27.747Z","key":"customer:c129","sessionId":"ses_f52f84872ae1ca2d","type":"carted","value":"right-glove-white","size":null,"priceThen":28,"onSaleThen":false}
+{"at":"2026-11-05T19:58:51.296Z","key":"customer:c370","sessionId":"ses_0a88e1c98ef50244","type":"carted","value":"golf-short-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-06T14:26:20.766Z","key":"customer:c323","sessionId":"ses_a43b1da34dbfb07c","turn":1,"tier":"product","source":"klaviyo","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-06T16:28:56.011Z","key":"customer:c408","sessionId":"ses_c863d4a3af15d24b","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-06T17:20:23.165Z","key":"customer:c385","sessionId":"ses_90246c3835f3d196","type":"carted","value":"tour-skort-lush-out","size":"XL","priceThen":98,"onSaleThen":false}
+{"at":"2026-11-06T18:26:37.875Z","key":"customer:c112","sessionId":"ses_5028f65901a727cc","turn":3,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-06T18:28:00.875Z","key":"customer:c112","sessionId":"ses_5028f65901a727cc","turn":4,"tier":"product","source":"klaviyo","type":"waitlist","value":"players-pant-dark-navy-womens","size":"27/S","restockDate":null,"title":"Players Pant - Dark Navy - Women's"}
+{"at":"2026-11-06T18:32:09.875Z","key":"customer:c112","sessionId":"ses_5028f65901a727cc","type":"carted","value":"golf-pant-graphite","size":null,"priceThen":118,"onSaleThen":false}
+{"at":"2026-11-06T19:56:44.242Z","key":"customer:c005","sessionId":"ses_52dfd83834699959","turn":2,"tier":"product","source":"klaviyo","type":"color","value":"black","size":null}
+{"at":"2026-11-06T19:56:48.969Z","key":"customer:c090","sessionId":"ses_d6bc12f8e3e46717","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-06T19:57:44.242Z","key":"customer:c005","sessionId":"ses_52dfd83834699959","type":"carted","value":"velocity-hoodie-light-clay","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-06T20:05:55.630Z","key":"customer:c137","sessionId":"ses_693bbad41329cdab","turn":2,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-06T20:06:50.630Z","key":"customer:c137","sessionId":"ses_693bbad41329cdab","turn":3,"tier":"full","source":"shopify","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-06T20:08:38.630Z","key":"customer:c137","sessionId":"ses_693bbad41329cdab","turn":4,"tier":"full","source":"shopify","type":"style","value":"skort","size":null}
+{"at":"2026-11-07T13:52:33.246Z","key":"customer:c073","sessionId":"ses_3495ce433b9b6679","turn":1,"tier":"product","source":"klaviyo","type":"waitlist","value":"velocity-hoodie-frostbite-black","size":"XL","restockDate":"2026-12-04","title":"Velocity Hoodie - Frostbite - Black"}
+{"at":"2026-11-07T13:54:07.246Z","key":"customer:c073","sessionId":"ses_3495ce433b9b6679","type":"carted","value":"golf-pant-graphite","size":"L","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-07T15:52:20.343Z","key":"customer:c159","sessionId":"ses_641515bfdc58d186","turn":2,"tier":"product","source":"klaviyo","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-08T16:18:59.414Z","key":"customer:c023","sessionId":"ses_56647822efe98627","turn":1,"tier":"product","source":"klaviyo","type":"style","value":"polo","size":null}
+{"at":"2026-11-08T16:18:59.414Z","key":"customer:c023","sessionId":"ses_56647822efe98627","turn":1,"tier":"product","source":"klaviyo","type":"color","value":"black","size":null}
+{"at":"2026-11-08T18:17:13.232Z","key":"customer:c409","sessionId":"ses_6a248d936f18b112","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-08T19:27:45.263Z","key":"customer:c289","sessionId":"ses_bbcb4426e611eb55","type":"carted","value":"tour-skort-graystone","size":null,"priceThen":98,"onSaleThen":false}
+{"at":"2026-11-08T20:27:40.815Z","key":"customer:c237","sessionId":"ses_da8df6f9ade7a5ac","turn":1,"tier":"full","source":"shopify","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-09T16:18:19.025Z","key":"customer:c384","sessionId":"ses_bb78a36cb275f412","type":"carted","value":"sl-core-polo-legs-for-days-frosty-petal","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-10T13:04:19.038Z","key":"customer:c107","sessionId":"ses_5bc5cbb7c8c82862","type":"carted","value":"kinetic-wind-pullover-baby-blue","size":null,"priceThen":128,"onSaleThen":false}
+{"at":"2026-11-10T13:21:47.464Z","key":"customer:c351","sessionId":"ses_675c6529b48e48e9","type":"carted","value":"birdie-rope-hat-bad-habits-never-die-black","size":null,"priceThen":38,"onSaleThen":false}
+{"at":"2026-11-10T15:32:46.756Z","key":"customer:c153","sessionId":"ses_05b66daf1863afab","type":"carted","value":"sl-core-polo-legs-for-days-frosty-petal","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-10T19:15:45.020Z","key":"customer:c229","sessionId":"ses_feeba74af806fff8","type":"carted","value":"players-pant-dark-navy-womens","size":"M","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-10T19:55:43.391Z","key":"customer:c057","sessionId":"ses_65196ac9dbb51ab1","type":"carted","value":"core-polo-hey-bartender-baby-blue","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-10T19:58:17.715Z","key":"customer:c316","sessionId":"ses_7fcc2a9aa8177717","turn":1,"tier":"full","source":"shopify","type":"avoid","value":"pink","size":null}
+{"at":"2026-11-11T14:09:23.336Z","key":"customer:c213","sessionId":"ses_90383f04945342af","type":"carted","value":"velocity-hoodie-frostbite-dark-navy","size":"L","priceThen":165,"onSaleThen":false}
+{"at":"2026-11-11T15:18:20.116Z","key":"customer:c093","sessionId":"ses_fccbd18cbc33125a","turn":1,"tier":"full","source":"shopify","type":"color","value":"pink","size":null}
+{"at":"2026-11-11T15:40:18.490Z","key":"customer:c403","sessionId":"ses_7526512d59375e2e","type":"carted","value":"golf-pant-graphite","size":"L","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-11T20:31:51.676Z","key":"customer:c080","sessionId":"ses_d13742769f350459","turn":2,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"L","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-11T20:33:49.676Z","key":"customer:c080","sessionId":"ses_d13742769f350459","turn":3,"tier":"full","source":"shopify","type":"color","value":"navy","size":null}
+{"at":"2026-11-12T15:45:12.124Z","key":"customer:c014","sessionId":"ses_5ff4cdc65215ff99","turn":2,"tier":"full","source":"shopify","type":"color","value":"blue","size":null}
+{"at":"2026-11-12T15:47:58.124Z","key":"customer:c014","sessionId":"ses_5ff4cdc65215ff99","turn":4,"tier":"full","source":"shopify","type":"avoid","value":"navy","size":null}
+{"at":"2026-11-12T16:26:27.141Z","key":"customer:c310","sessionId":"ses_c137061bbb6cca51","turn":2,"tier":"product","source":"siena","type":"avoid","value":"white","size":null}
+{"at":"2026-11-12T16:27:27.141Z","key":"customer:c310","sessionId":"ses_c137061bbb6cca51","type":"carted","value":"jacquard-polo-bloom-me-away-blue-mirage","size":null,"priceThen":89,"onSaleThen":false}
+{"at":"2026-11-12T19:05:31.300Z","key":"customer:c181","sessionId":"ses_799b8b124b7fe08a","type":"carted","value":"velocity-hoodie-graphite","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-12T19:07:25.965Z","key":"customer:c141","sessionId":"ses_a65df15baa341d59","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-13T14:06:44.115Z","key":"customer:c105","sessionId":"ses_f2202dfb378f1315","turn":1,"tier":"product","source":"siena","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-13T18:27:31.330Z","key":"customer:c408","sessionId":"ses_90bd879e85696853","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-13T18:28:14.330Z","key":"customer:c408","sessionId":"ses_90bd879e85696853","turn":3,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-13T19:22:30.259Z","key":"customer:c344","sessionId":"ses_cc458c2dd6dde49e","type":"carted","value":"ridge-performance-polo-nightcap-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-15T12:25:07.790Z","key":"customer:c039","sessionId":"ses_47212b307a623d49","turn":3,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-15T19:24:17.799Z","key":"customer:c338","sessionId":"ses_f4a3c838c895d87a","type":"carted","value":"sl-core-polo-bad-crossroads-dark-navy","size":"L","priceThen":89,"onSaleThen":false}
+{"at":"2026-11-15T20:44:58.718Z","key":"customer:c177","sessionId":"ses_d8b5fbb9aa16a565","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"velocity-hoodie-frostbite-black","size":"XL","restockDate":"2026-12-04","title":"Velocity Hoodie - Frostbite - Black"}
+{"at":"2026-11-16T18:01:37.235Z","key":"customer:c272","sessionId":"ses_b657f44ad9798312","turn":3,"tier":"full","source":"shopify","type":"color","value":"navy","size":null}
+{"at":"2026-11-16T18:02:37.235Z","key":"customer:c272","sessionId":"ses_b657f44ad9798312","type":"carted","value":"kinetic-wind-pullover-baby-blue","size":null,"priceThen":128,"onSaleThen":false}
+{"at":"2026-11-16T21:43:13.364Z","key":"customer:c364","sessionId":"ses_a492bc39f0a64cb5","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-17T11:48:34.483Z","key":"customer:c131","sessionId":"ses_77638bb90f5e8b04","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-17T15:45:22.264Z","key":"customer:c249","sessionId":"ses_ff60ba73192b7a0d","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"L","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-17T15:48:14.264Z","key":"customer:c249","sessionId":"ses_ff60ba73192b7a0d","turn":4,"tier":"full","source":"shopify","type":"style","value":"pant","size":null}
+{"at":"2026-11-18T12:13:23.867Z","key":"customer:c094","sessionId":"ses_10f01717b48211dc","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-18T15:54:12.897Z","key":"customer:c068","sessionId":"ses_494ff8225cbceb81","turn":3,"tier":"full","source":"shopify","type":"style","value":"skort","size":null}
+{"at":"2026-11-19T15:40:45.726Z","key":"customer:c100","sessionId":"ses_db0c9f44c8262105","turn":2,"tier":"product","source":"siena","type":"style","value":"pant","size":null}
+{"at":"2026-11-19T16:23:18.378Z","key":"customer:c304","sessionId":"ses_6b172fa2415112ed","type":"carted","value":"ridge-performance-polo-dark-navy","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-19T16:26:46.672Z","key":"customer:c332","sessionId":"ses_d1e8b8db54d099ee","turn":2,"tier":"full","source":"shopify","type":"style","value":"hat","size":null}
+{"at":"2026-11-19T16:27:46.672Z","key":"customer:c332","sessionId":"ses_d1e8b8db54d099ee","type":"carted","value":"golf-pant-graphite","size":"M","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-19T20:11:26.714Z","key":"customer:c311","sessionId":"ses_9ac2ab6fdb715719","type":"carted","value":"jacquard-polo-bloom-me-away-blue-mirage","size":null,"priceThen":89,"onSaleThen":false}
+{"at":"2026-11-19T20:13:15.784Z","key":"customer:c400","sessionId":"ses_679391292b969505","turn":4,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-19T21:11:59.116Z","key":"customer:c291","sessionId":"ses_bae36221d24ae4ac","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-19T21:52:40.478Z","key":"customer:c068","sessionId":"ses_eb8a5e76405a7eec","turn":3,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-19T21:55:14.478Z","key":"customer:c068","sessionId":"ses_eb8a5e76405a7eec","turn":5,"tier":"product","source":"siena","type":"style","value":"quarter zip","size":null}
+{"at":"2026-11-20T11:12:51.079Z","key":"customer:c115","sessionId":"ses_f7076a686599bc65","turn":1,"tier":"product","source":"siena","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-20T11:20:50.079Z","key":"customer:c115","sessionId":"ses_f7076a686599bc65","type":"carted","value":"ridge-performance-polo-nightcap-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-20T11:50:40.329Z","key":"customer:c405","sessionId":"ses_44d614b1bd079b95","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"tour-skort-graystone","size":"L","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-20T13:29:56.188Z","key":"customer:c340","sessionId":"ses_721c9166e6e70294","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"ss-core-polo-the-blooming-back-nine","size":"XL","restockDate":"2027-01-15","title":"SS Core Polo - The Blooming Back Nine"}
+{"at":"2026-11-20T13:31:40.188Z","key":"customer:c340","sessionId":"ses_721c9166e6e70294","turn":3,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-20T15:42:33.456Z","key":"customer:c250","sessionId":"ses_2d795298a40a5cb2","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-20T18:01:58.229Z","key":"customer:c038","sessionId":"ses_87bc257eb89ac4df","turn":1,"tier":"full","source":"shopify","type":"style","value":"quarter zip","size":null}
+{"at":"2026-11-20T18:08:09.229Z","key":"customer:c038","sessionId":"ses_87bc257eb89ac4df","type":"carted","value":"sl-core-polo-dark-navy","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-20T19:58:13.973Z","key":"customer:c069","sessionId":"ses_2afc85b089b56afd","type":"carted","value":"jacquard-polo-bloom-me-away-blue-mirage","size":null,"priceThen":89,"onSaleThen":false}
+{"at":"2026-11-20T20:30:26.728Z","key":"customer:c103","sessionId":"ses_ac248a3377d5c0fc","turn":1,"tier":"full","source":"shopify","type":"style","value":"skort","size":null}
+{"at":"2026-11-21T14:30:26.419Z","key":"customer:c331","sessionId":"ses_31f441fffeb64f88","type":"carted","value":"sl-core-polo-bad-crossroads-dark-navy","size":"M","priceThen":89,"onSaleThen":false}
+{"at":"2026-11-21T15:32:03.215Z","key":"customer:c289","sessionId":"ses_90e02bbe976d733f","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T16:33:50.633Z","key":"customer:c090","sessionId":"ses_bce87263c051c4c8","turn":3,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T16:37:04.633Z","key":"customer:c090","sessionId":"ses_bce87263c051c4c8","type":"carted","value":"ss-core-polo-the-blooming-back-nine","size":null,"priceThen":89,"onSaleThen":false}
+{"at":"2026-11-21T17:53:42.779Z","key":"customer:c023","sessionId":"ses_fab034d8a385b3a1","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T19:30:09.352Z","key":"customer:c133","sessionId":"ses_2643527ba94cbea5","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T19:31:32.352Z","key":"customer:c133","sessionId":"ses_2643527ba94cbea5","turn":2,"tier":"full","source":"shopify","type":"waitlist","value":"velocity-hoodie-frostbite-black","size":"XL","restockDate":"2026-12-04","title":"Velocity Hoodie - Frostbite - Black"}
+{"at":"2026-11-21T20:03:43.703Z","key":"customer:c374","sessionId":"ses_e9574901960d181b","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T20:06:11.703Z","key":"customer:c374","sessionId":"ses_e9574901960d181b","turn":3,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-21T20:09:22.703Z","key":"customer:c374","sessionId":"ses_e9574901960d181b","type":"carted","value":"birdie-rope-hat-bad-habits-never-die-black","size":null,"priceThen":38,"onSaleThen":false}
+{"at":"2026-11-21T20:38:36.779Z","key":"customer:c095","sessionId":"ses_3c487ae75c738841","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-22T13:48:00.896Z","key":"customer:c257","sessionId":"ses_882c40f50924c17d","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-22T16:16:51.890Z","key":"customer:c152","sessionId":"ses_2f3338b4c11d9ccd","turn":1,"tier":"product","source":"klaviyo","type":"waitlist","value":"ss-core-polo-the-blooming-back-nine","size":"XS","restockDate":"2027-01-15","title":"SS Core Polo - The Blooming Back Nine"}
+{"at":"2026-11-22T17:41:12.436Z","key":"customer:c321","sessionId":"ses_3c1ac5f20386c8bf","turn":3,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-22T17:46:23.436Z","key":"customer:c321","sessionId":"ses_3c1ac5f20386c8bf","type":"carted","value":"velocity-hoodie-frostbite-dark-navy","size":"S","priceThen":165,"onSaleThen":false}
+{"at":"2026-11-23T15:17:21.545Z","key":"customer:c305","sessionId":"ses_f6a2927b46c81f98","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-23T15:33:58.158Z","key":"customer:c134","sessionId":"ses_3f2069f539421386","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-23T16:06:46.861Z","key":"customer:c193","sessionId":"ses_8d4b9fea981b44b9","turn":3,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-23T16:07:46.861Z","key":"customer:c193","sessionId":"ses_8d4b9fea981b44b9","type":"carted","value":"velocity-hoodie-graphite","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-24T13:10:30.446Z","key":"customer:c077","sessionId":"ses_579d970ea420bac9","turn":1,"tier":"product","source":"siena","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-24T13:10:30.446Z","key":"customer:c077","sessionId":"ses_579d970ea420bac9","turn":1,"tier":"product","source":"siena","type":"color","value":"navy","size":null}
+{"at":"2026-11-24T13:11:57.446Z","key":"customer:c077","sessionId":"ses_579d970ea420bac9","turn":2,"tier":"product","source":"siena","type":"style","value":"hat","size":null}
+{"at":"2026-11-24T13:12:57.446Z","key":"customer:c077","sessionId":"ses_579d970ea420bac9","type":"carted","value":"velocity-hoodie-light-clay","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-24T14:21:52.501Z","key":"customer:c097","sessionId":"ses_a019fde5c682868b","turn":3,"tier":"product","source":"siena","type":"style","value":"hat","size":null}
+{"at":"2026-11-24T14:25:31.501Z","key":"customer:c097","sessionId":"ses_a019fde5c682868b","turn":5,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-24T18:21:41.688Z","key":"customer:c027","sessionId":"ses_06c7604df611cc48","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-24T18:23:27.688Z","key":"customer:c027","sessionId":"ses_06c7604df611cc48","turn":4,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-24T20:41:03.819Z","key":"customer:c096","sessionId":"ses_5ff8567043e9a67a","turn":4,"tier":"product","source":"klaviyo","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-24T21:02:04.172Z","key":"customer:c314","sessionId":"ses_d34215ad35643f5c","turn":1,"tier":"full","source":"shopify","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-24T21:04:39.172Z","key":"customer:c314","sessionId":"ses_d34215ad35643f5c","turn":3,"tier":"full","source":"shopify","type":"waitlist","value":"ss-core-polo-the-blooming-back-nine","size":"XL","restockDate":"2027-01-15","title":"SS Core Polo - The Blooming Back Nine"}
+{"at":"2026-11-24T21:21:58.582Z","key":"customer:c282","sessionId":"ses_825413db1a6b2a12","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T14:00:15.396Z","key":"customer:c373","sessionId":"ses_1040c84d37f1e3f0","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-25T15:26:28.740Z","key":"customer:c045","sessionId":"ses_73a26e9f71137a13","turn":3,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T16:15:56.155Z","key":"customer:c247","sessionId":"ses_9cc68bc33d46723d","type":"carted","value":"ridge-performance-polo-dark-navy","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-25T16:19:24.414Z","key":"customer:c225","sessionId":"ses_589761ec4bc78a5c","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T16:20:12.414Z","key":"customer:c225","sessionId":"ses_589761ec4bc78a5c","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T16:21:33.414Z","key":"customer:c225","sessionId":"ses_589761ec4bc78a5c","turn":3,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T16:24:38.414Z","key":"customer:c225","sessionId":"ses_589761ec4bc78a5c","type":"carted","value":"ridge-performance-polo-nightcap-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-25T17:56:02.036Z","key":"customer:c298","sessionId":"ses_1c124ee50addd440","turn":1,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T18:03:06.705Z","key":"customer:c331","sessionId":"ses_8f2e19c89f8ad014","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T18:04:07.705Z","key":"customer:c331","sessionId":"ses_8f2e19c89f8ad014","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T18:13:19.739Z","key":"customer:c058","sessionId":"ses_1ae0a93f0d389c5b","turn":2,"tier":"full","source":"shopify","type":"style","value":"sleeveless polo","size":null}
+{"at":"2026-11-25T19:37:51.853Z","key":"customer:c172","sessionId":"ses_77ea156727730c58","turn":2,"tier":"product","source":"siena","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-25T19:58:04.022Z","key":"customer:c193","sessionId":"ses_11f4229ad3f5e710","turn":1,"tier":"product","source":"klaviyo","type":"style","value":"quarter zip","size":null}
+{"at":"2026-11-25T19:58:54.022Z","key":"customer:c193","sessionId":"ses_11f4229ad3f5e710","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T20:31:49.778Z","key":"customer:c311","sessionId":"ses_6098a22aa9c28f70","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T20:34:37.778Z","key":"customer:c311","sessionId":"ses_6098a22aa9c28f70","type":"carted","value":"velocity-hoodie-graphite","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-25T21:36:57.541Z","key":"customer:c328","sessionId":"ses_5b8f6b420ae52a0b","type":"carted","value":"right-glove-white","size":null,"priceThen":28,"onSaleThen":false}
+{"at":"2026-11-25T21:46:52.651Z","key":"customer:c319","sessionId":"ses_22d01ac5aeb825f2","turn":4,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-25T21:48:52.651Z","key":"customer:c319","sessionId":"ses_22d01ac5aeb825f2","turn":5,"tier":"full","source":"shopify","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-25T21:48:52.651Z","key":"customer:c319","sessionId":"ses_22d01ac5aeb825f2","turn":5,"tier":"full","source":"shopify","type":"avoid","value":"navy","size":null}
+{"at":"2026-11-26T13:30:06.482Z","key":"customer:c407","sessionId":"ses_19614d52a42983ef","turn":1,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-26T13:37:24.202Z","key":"customer:c272","sessionId":"ses_d2f7a511a2ea8106","type":"carted","value":"birdie-rope-hat-bad-habits-never-die-black","size":null,"priceThen":38,"onSaleThen":false}
+{"at":"2026-11-26T15:29:29.275Z","key":"customer:c045","sessionId":"ses_d8604078cb576622","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-26T15:33:25.275Z","key":"customer:c045","sessionId":"ses_d8604078cb576622","turn":4,"tier":"full","source":"shopify","type":"style","value":"pant","size":null}
+{"at":"2026-11-26T15:34:25.275Z","key":"customer:c045","sessionId":"ses_d8604078cb576622","type":"carted","value":"jacquard-polo-bloom-me-away-blue-mirage","size":null,"priceThen":89,"onSaleThen":false}
+{"at":"2026-11-26T15:55:15.497Z","key":"customer:c270","sessionId":"ses_2206b78d84b5bf83","turn":2,"tier":"product","source":"siena","type":"avoid","value":"sage","size":null}
+{"at":"2026-11-26T15:58:25.497Z","key":"customer:c270","sessionId":"ses_2206b78d84b5bf83","type":"carted","value":"right-glove-white","size":null,"priceThen":28,"onSaleThen":false}
+{"at":"2026-11-26T16:07:11.245Z","key":"customer:c049","sessionId":"ses_6d370d5a07bbdb5f","turn":2,"tier":"product","source":"klaviyo","type":"waitlist","value":"tour-skort-graystone","size":"M","restockDate":"2026-12-12","title":"Tour Skort - Graystone"}
+{"at":"2026-11-26T18:14:26.032Z","key":"customer:c178","sessionId":"ses_d1ae0c0f89fd76fe","type":"carted","value":"core-polo-hey-bartender-baby-blue","size":"L","priceThen":89,"onSaleThen":true}
+{"at":"2026-11-26T19:32:10.583Z","key":"customer:c390","sessionId":"ses_853b0f773880336f","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-26T19:33:16.583Z","key":"customer:c390","sessionId":"ses_853b0f773880336f","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-26T19:34:16.583Z","key":"customer:c390","sessionId":"ses_853b0f773880336f","type":"carted","value":"velocity-hoodie-graphite","size":null,"priceThen":165,"onSaleThen":true}
+{"at":"2026-11-26T19:55:22.532Z","key":"customer:c405","sessionId":"ses_f3ccc4c4a8429a06","turn":4,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T11:21:56.815Z","key":"customer:c045","sessionId":"ses_f417363524d5f423","turn":1,"tier":"full","source":"shopify","type":"color","value":"black","size":null}
+{"at":"2026-11-27T11:23:28.815Z","key":"customer:c045","sessionId":"ses_f417363524d5f423","turn":2,"tier":"full","source":"shopify","type":"waitlist","value":"sl-core-polo-legs-for-days-frosty-petal","size":"M","restockDate":null,"title":"SL Core Polo - Legs For Days - Frosty Petal"}
+{"at":"2026-11-27T11:26:07.815Z","key":"customer:c045","sessionId":"ses_f417363524d5f423","turn":4,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T11:26:36.815Z","key":"customer:c045","sessionId":"ses_f417363524d5f423","turn":5,"tier":"full","source":"shopify","type":"style","value":"hoodie","size":null}
+{"at":"2026-11-27T11:27:21.289Z","key":"customer:c295","sessionId":"ses_8ace6f321af3b5ec","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T11:41:03.120Z","key":"customer:c089","sessionId":"ses_973bf45e0066b255","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T11:52:51.632Z","key":"customer:c313","sessionId":"ses_bf068b1254518e0d","turn":2,"tier":"product","source":"klaviyo","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T11:55:29.579Z","key":"customer:c149","sessionId":"ses_f840cfb608d98bfc","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T12:41:00.588Z","key":"customer:c201","sessionId":"ses_7c2c24bdd016926e","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T12:42:00.588Z","key":"customer:c201","sessionId":"ses_7c2c24bdd016926e","type":"carted","value":"ridge-performance-polo-nightcap-fig","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-27T13:15:02.081Z","key":"customer:c361","sessionId":"ses_0524e7dfb303031c","turn":5,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T13:16:02.081Z","key":"customer:c361","sessionId":"ses_0524e7dfb303031c","type":"carted","value":"sl-core-polo-legs-for-days-frosty-petal","size":null,"priceThen":89,"onSaleThen":true}
+{"at":"2026-11-27T13:22:22.322Z","key":"customer:c178","sessionId":"ses_13cbde56467e1802","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T13:25:24.322Z","key":"customer:c178","sessionId":"ses_13cbde56467e1802","turn":3,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T13:40:36.501Z","key":"customer:c384","sessionId":"ses_f93318cf95c7cc4e","turn":1,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T14:13:25.247Z","key":"customer:c360","sessionId":"ses_09b71b5232b387ef","type":"carted","value":"golf-pant-graphite","size":"M","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-27T14:36:32.330Z","key":"customer:c338","sessionId":"ses_5ebf8d1e5f0dcf04","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T14:39:32.672Z","key":"customer:c381","sessionId":"ses_4f9e313f9a07f221","turn":1,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T14:41:14.672Z","key":"customer:c381","sessionId":"ses_4f9e313f9a07f221","type":"carted","value":"golf-pant-graphite","size":"L","priceThen":118,"onSaleThen":false}
+{"at":"2026-11-27T14:41:41.837Z","key":"customer:c420","sessionId":"ses_63200697e9cacbd1","turn":2,"tier":"full","source":"shopify","type":"style","value":"skort","size":null}
+{"at":"2026-11-27T14:41:41.837Z","key":"customer:c420","sessionId":"ses_63200697e9cacbd1","turn":2,"tier":"full","source":"shopify","type":"color","value":"navy","size":null}
+{"at":"2026-11-27T14:53:02.319Z","key":"customer:c010","sessionId":"ses_2067202f8cb604ce","turn":1,"tier":"product","source":"siena","type":"style","value":"hat","size":null}
+{"at":"2026-11-27T14:55:21.319Z","key":"customer:c010","sessionId":"ses_2067202f8cb604ce","turn":2,"tier":"product","source":"siena","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T16:12:15.520Z","key":"customer:c149","sessionId":"ses_6924794beb3fb113","turn":2,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T16:14:16.520Z","key":"customer:c149","sessionId":"ses_6924794beb3fb113","turn":3,"tier":"full","source":"shopify","type":"deals","value":"yes","size":null}
+{"at":"2026-11-27T18:02:01.318Z","key":"customer:c255","sessionId":"ses_b69ad0eb550e0a13","type":"carted","value":"tour-skort-graystone","size":null,"priceThen":98,"onSaleThen":false}
+{"at":"2026-11-27T18:07:19.789Z","key":"customer:c125","sessionId":"ses_d11f80398e60872e","type":"carted","value":"tour-skort-lush-out","size":null,"priceThen":98,"onSaleThen":false}

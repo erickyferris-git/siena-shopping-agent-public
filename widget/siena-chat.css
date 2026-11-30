@@ -1,0 +1,362 @@
+/* Siena chat. Glass panel, floating controls, plain-text agent replies (pattern: Siena's own shopping agent).
+   The accent (data-color) drives the send button, Add to cart and the chosen size. */
+#siena-chat-root {
+  --siena-accent: #0b2545;
+  --siena-tint: color-mix(in srgb, var(--siena-accent) 8%, #fff);
+  --siena-fg: #1d1d1f;
+  --siena-soft: #6e6e73;
+  --siena-faint: #a1a1a6;
+  --siena-line: rgba(0, 0, 0, .07);
+  --siena-fill: rgba(118, 118, 128, .11);      /* user bubble, starter pills, sizes */
+  --siena-glass: rgba(255, 255, 255, .72);      /* floating buttons, pills */
+  --siena-glass-edge: rgba(255, 255, 255, .9);
+  --siena-lift: 0 1px 2px rgba(0, 0, 0, .05), 0 6px 18px rgba(0, 0, 0, .07);
+  --siena-pad: 24px;
+  --siena-ease: cubic-bezier(.2, .8, .2, 1);
+  position: fixed; right: 20px; bottom: 20px; z-index: 2147483000;
+  font-family: inherit; font-size: 15px; line-height: 1.55; color: var(--siena-fg); letter-spacing: -.005em;
+  -webkit-font-smoothing: antialiased;
+}
+#siena-chat-root * { box-sizing: border-box; }
+#siena-chat-root button { font: inherit; color: inherit; }
+#siena-chat-root [hidden] { display: none !important; }
+
+/* The mark: four dots. Still in the launcher, turning while the agent works. */
+.siena-mark { position: relative; flex: none; width: 18px; height: 18px; display: inline-block; color: var(--siena-fg); }
+.siena-mark i { position: absolute; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.siena-mark i:nth-child(1) { left: 6px; top: 0; }
+.siena-mark i:nth-child(2) { right: 0; top: 6px; }
+.siena-mark i:nth-child(3) { left: 6px; bottom: 0; }
+.siena-mark i:nth-child(4) { left: 0; top: 6px; }
+
+/* Glass surfaces */
+.siena-ic, .siena-launcher, .siena-teaser, .siena-chip, .siena-down {
+  background: var(--siena-glass); border: 1px solid var(--siena-glass-edge);
+  -webkit-backdrop-filter: blur(20px) saturate(180%); backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: var(--siena-lift);
+}
+
+/* Launcher */
+.siena-launcher {
+  display: flex; align-items: center; gap: 10px; margin-left: auto;
+  height: 52px; padding: 0 22px 0 18px; border-radius: 999px; cursor: pointer;
+  font-weight: 600; font-size: 15px; letter-spacing: -.01em;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 10px 30px rgba(0, 0, 0, .12);
+  transition: transform .2s var(--siena-ease), box-shadow .2s var(--siena-ease);
+}
+.siena-launcher:hover { transform: translateY(-2px); box-shadow: 0 1px 2px rgba(0, 0, 0, .06), 0 14px 36px rgba(0, 0, 0, .16); }
+.siena-launcher:hover .siena-mark { animation: siena-turn 1.2s var(--siena-ease); }
+.siena-launcher[aria-expanded="true"] { display: none; }
+
+/* Panel */
+.siena-panel {
+  position: absolute; right: 0; bottom: 0;
+  width: 412px; height: 680px; max-width: calc(100vw - 40px); max-height: calc(100vh - 40px);
+  overflow: hidden; border-radius: 32px;
+  background: rgba(251, 251, 253, .86);
+  -webkit-backdrop-filter: blur(40px) saturate(180%); backdrop-filter: blur(40px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, .7);
+  box-shadow: 0 0 0 .5px rgba(0, 0, 0, .06), 0 30px 80px rgba(0, 0, 0, .18), 0 8px 24px rgba(0, 0, 0, .08);
+  transform-origin: bottom right; animation: siena-in .32s var(--siena-ease);
+}
+@keyframes siena-in { from { opacity: 0; transform: translateY(16px) scale(.97); } }
+
+/* Floating controls over a glass edge; content scrolls underneath */
+.siena-panel header {
+  position: absolute; z-index: 3; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; gap: 8px; padding: 16px 16px 0;
+  pointer-events: none;
+}
+.siena-panel header > * { pointer-events: auto; }
+.siena-sp { flex: 1; }
+.siena-ic {
+  position: relative; flex: none; width: 40px; height: 40px; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; color: var(--siena-fg); text-decoration: none;
+  transition: transform .15s var(--siena-ease), background .15s ease;
+}
+.siena-ic:hover:not(:disabled) { background: #fff; transform: translateY(-1px); }
+.siena-ic:active:not(:disabled) { transform: scale(.94); }
+.siena-ic:disabled { opacity: .4; cursor: default; }
+.siena-hist[aria-pressed="true"] { background: var(--siena-fg); color: #fff; border-color: transparent; }
+.siena-cartbtn b {
+  position: absolute; top: -3px; right: -3px; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px;
+  background: var(--siena-fg); color: #fff; font-size: 10.5px; font-weight: 700; line-height: 18px; text-align: center;
+  box-shadow: 0 0 0 2px #fff;
+}
+.siena-expand svg + svg, .siena-expanded .siena-expand svg:first-child { display: none; }
+.siena-expanded .siena-expand svg + svg { display: block; }
+.siena-expanded { width: min(760px, calc(100vw - 40px)) !important; height: calc(100vh - 40px) !important; }
+.siena-expanded .siena-grip { display: none; }
+
+.siena-glass { position: absolute; z-index: 2; left: 0; right: 0; pointer-events: none; -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.siena-glass-top {
+  top: 0; height: 84px;
+  background: linear-gradient(rgba(251, 251, 253, .9), rgba(251, 251, 253, 0));
+  -webkit-mask-image: linear-gradient(#000 55%, transparent); mask-image: linear-gradient(#000 55%, transparent);
+}
+.siena-glass-bottom {
+  bottom: 0; height: 132px;
+  background: linear-gradient(rgba(251, 251, 253, 0), rgba(251, 251, 253, .92) 55%);
+  -webkit-mask-image: linear-gradient(transparent, #000 45%); mask-image: linear-gradient(transparent, #000 45%);
+}
+
+/* Conversation */
+.siena-log, .siena-list {
+  position: absolute; inset: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none;
+  padding: 76px var(--siena-pad) 138px; display: flex; flex-direction: column; gap: 14px;
+}
+.siena-log::-webkit-scrollbar, .siena-list::-webkit-scrollbar { display: none; }
+.siena-hero { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 18px 0 22px; text-align: center; }
+.siena-brand { font-size: 22px; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; line-height: 1.1; }
+.siena-status { display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px; color: var(--siena-soft); letter-spacing: 0; }
+.siena-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #30d158; box-shadow: 0 0 0 3px rgba(48, 209, 88, .18); }
+.siena-status-team::before { background: #ff9f0a; box-shadow: 0 0 0 3px rgba(255, 159, 10, .18); }
+
+.siena-msg { white-space: pre-wrap; overflow-wrap: anywhere; animation: siena-rise .35s var(--siena-ease) both; }
+.siena-agent { align-self: stretch; padding-right: 4px; font-size: 15.5px; }
+.siena-user {
+  align-self: flex-end; max-width: 82%; padding: 11px 18px; border-radius: 22px;
+  background: var(--siena-fill); margin-top: 4px;
+}
+.siena-user + .siena-agent { margin-top: 4px; }
+.siena-msg strong { font-weight: 650; }
+@keyframes siena-rise { from { opacity: 0; transform: translateY(8px); } }
+
+/* Thinking: the mark turns; the label says what the agent is doing and changes as it works */
+.siena-pending:empty { display: none; }
+.siena-think { display: flex; align-items: center; gap: 12px; min-height: 24px; font-size: 14.5px; animation: siena-rise .3s var(--siena-ease) both; }
+.siena-think .siena-mark { animation: siena-think 1.6s var(--siena-ease) infinite; }
+.siena-think-t {
+  min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-weight: 500; letter-spacing: -.005em;
+  background: linear-gradient(90deg, var(--siena-soft) 0%, var(--siena-soft) 35%, var(--siena-fg) 50%, var(--siena-soft) 65%, var(--siena-soft) 100%) 0 0 / 250% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: siena-shimmer 2.2s linear infinite;
+  transition: opacity .2s ease, transform .2s var(--siena-ease), filter .2s ease;
+}
+.siena-think-t.siena-out { opacity: 0; transform: translateY(-5px); filter: blur(2px); }
+@keyframes siena-think { 0% { transform: rotate(0) scale(1); } 50% { transform: rotate(90deg) scale(.78); } 100% { transform: rotate(180deg) scale(1); } }
+@keyframes siena-shimmer { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+@keyframes siena-turn { to { transform: rotate(180deg); } }
+
+/* Suggested questions (stacked) and quick replies (her answers, aligned right) */
+.siena-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; animation: siena-rise .4s var(--siena-ease) both; }
+.siena-chip {
+  padding: 10px 18px; border-radius: 999px; cursor: pointer;
+  font-size: 14.5px; font-weight: 600; letter-spacing: -.01em; text-align: left;
+  transition: transform .15s var(--siena-ease), background .15s ease, box-shadow .15s ease;
+}
+.siena-chip:hover { background: #fff; transform: translateY(-1px); box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 10px 24px rgba(0, 0, 0, .09); }
+.siena-chip:active { transform: scale(.97); }
+.siena-chips-start { flex-direction: column; align-items: flex-start; justify-content: flex-start; gap: 10px; margin-top: 6px; }
+.siena-chips-start .siena-chip { background: var(--siena-fill); border-color: transparent; box-shadow: none; font-weight: 550; -webkit-backdrop-filter: none; backdrop-filter: none; }
+.siena-chips-start .siena-chip:hover { background: rgba(118, 118, 128, .17); box-shadow: none; }
+
+/* Composer: a floating pill on the bottom glass */
+.siena-bottom { position: absolute; z-index: 3; left: 0; right: 0; bottom: 0; padding: 0 16px 12px; }
+.siena-form {
+  display: flex; align-items: flex-end; gap: 8px; padding: 7px 7px 7px 22px;
+  border-radius: 30px; background: rgba(255, 255, 255, .92); border: 1px solid rgba(0, 0, 0, .06);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 12px 32px rgba(0, 0, 0, .09);
+  transition: box-shadow .2s ease, border-color .2s ease;
+}
+.siena-form:focus-within { border-color: rgba(0, 0, 0, .12); box-shadow: 0 1px 2px rgba(0, 0, 0, .04), 0 14px 36px rgba(0, 0, 0, .12); }
+.siena-form textarea {
+  flex: 1; resize: none; max-height: 120px; padding: 10px 0; border: 0; outline: 0;
+  font: inherit; font-size: 15.5px; color: inherit; background: transparent;
+}
+.siena-form textarea::placeholder { color: var(--siena-faint); }
+.siena-send {
+  flex: none; width: 40px; height: 40px; border: 0; border-radius: 50%; cursor: pointer;
+  display: grid; place-items: center; background: var(--siena-accent); color: #fff !important;
+  transition: transform .15s var(--siena-ease), opacity .15s ease;
+}
+.siena-send:hover:not(:disabled) { transform: scale(1.06); }
+.siena-send:disabled { opacity: .3; cursor: default; }
+.siena-foot { text-align: center; font-size: 11.5px; color: var(--siena-faint); padding-top: 9px; letter-spacing: .01em; }
+
+.siena-down { position: absolute; z-index: 3; left: 50%; bottom: 112px; width: 40px; height: 40px; margin-left: -20px; border-radius: 50%; cursor: pointer; display: grid; place-items: center; animation: siena-rise .25s var(--siena-ease); }
+
+/* Past conversations */
+.siena-list { gap: 8px; padding-top: 80px; }
+.siena-new, .siena-item {
+  display: flex; flex-direction: column; gap: 3px; padding: 14px 18px; border-radius: 20px; cursor: pointer; text-align: left;
+  background: rgba(255, 255, 255, .8); border: 1px solid var(--siena-line); box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+  transition: transform .15s var(--siena-ease), box-shadow .15s ease;
+}
+.siena-new { font-weight: 650; background: var(--siena-fg); color: #fff !important; border-color: transparent; }
+.siena-item:hover { transform: translateY(-1px); box-shadow: var(--siena-lift); }
+.siena-item-t { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.siena-item-d { font-size: 12.5px; color: var(--siena-soft); }
+.siena-empty { color: var(--siena-soft); font-size: 14px; text-align: center; margin: 32px 0; }
+.siena-past {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 7px 7px 7px 20px;
+  border-radius: 30px; background: rgba(255, 255, 255, .92); border: 1px solid rgba(0, 0, 0, .06);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, .09); font-size: 13.5px; color: var(--siena-soft);
+}
+.siena-back { padding: 10px 16px; border: 0; border-radius: 999px; cursor: pointer; background: var(--siena-fg); color: #fff !important; font-size: 13.5px; font-weight: 600; }
+
+/* Resize grips (top edge, left edge, top-left corner) */
+.siena-grip { position: absolute; z-index: 4; touch-action: none; }
+.siena-grip-n { top: -3px; left: 32px; right: 32px; height: 8px; cursor: ns-resize; }
+.siena-grip-w { left: -3px; top: 32px; bottom: 32px; width: 8px; cursor: ew-resize; }
+.siena-grip-nw { left: -3px; top: -3px; width: 24px; height: 24px; cursor: nwse-resize; }
+.siena-resizing { animation: none; user-select: none; }
+.siena-resizing * { pointer-events: none; }
+
+/* Product cards */
+.siena-cards {
+  display: flex; gap: 12px; overflow-x: auto; flex: none; scrollbar-width: none;
+  margin: 0 calc(-1 * var(--siena-pad)); padding: 4px var(--siena-pad) 10px; scroll-padding-left: var(--siena-pad); scroll-snap-type: x mandatory;
+  animation: siena-rise .45s var(--siena-ease) both;
+}
+.siena-cards::-webkit-scrollbar { display: none; }
+.siena-cards::after { content: ""; flex: 0 0 8px; }
+.siena-card {
+  flex: 0 0 188px; scroll-snap-align: start; display: flex; flex-direction: column;
+  border-radius: 22px; overflow: hidden; background: #fff;
+  box-shadow: 0 0 0 .5px rgba(0, 0, 0, .06), 0 2px 4px rgba(0, 0, 0, .03), 0 12px 28px rgba(0, 0, 0, .07);
+}
+.siena-card-link { color: inherit; text-decoration: none; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.siena-card-link:hover img { transform: scale(1.03); }
+.siena-card img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; background: #f2f2f4; display: block; transition: transform .5s var(--siena-ease); }
+.siena-badge {
+  position: absolute; top: 10px; left: 10px; padding: 5px 10px; border-radius: 999px;
+  background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: blur(12px) saturate(180%); backdrop-filter: blur(12px) saturate(180%);
+  font-size: 11.5px; font-weight: 700; letter-spacing: .01em; color: var(--siena-fg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .08);
+}
+.siena-card-title { font-size: 14px; font-weight: 650; line-height: 1.3; padding: 14px 16px 0; letter-spacing: -.01em; }
+.siena-card-body { display: flex; flex-direction: column; gap: 10px; padding: 4px 16px 16px; flex: 1; }
+.siena-card-price { font-size: 14px; color: var(--siena-soft); }
+.siena-card-price s { color: var(--siena-faint); margin-left: 4px; }
+.siena-card-why { display: flex; gap: 7px; font-size: 12.5px; line-height: 1.4; color: var(--siena-fg); margin-top: -2px; }
+.siena-card-why::before { content: ""; flex: none; width: 6px; height: 6px; margin-top: 6px; border-radius: 50%; background: #30d158; }
+.siena-card-foot.siena-card-foot-plain { background: var(--siena-fill); border-top-color: var(--siena-line); }
+.siena-card-foot.siena-card-foot-plain .siena-card-foot-t { font-weight: 600; color: var(--siena-soft); }
+.siena-card-foot.siena-card-foot-plain .siena-card-foot-t::before { content: none; }
+.siena-card-change { font-size: 13px; color: var(--siena-soft); }
+.siena-card-change s { color: var(--siena-faint); }
+.siena-card-change b { color: var(--siena-fg); font-weight: 650; }
+.siena-card-tag { font-size: 12px; color: #d70015; font-weight: 600; margin-top: -4px; }
+.siena-sizes { display: flex; gap: 5px; margin-top: auto; overflow-x: auto; scrollbar-width: none; padding: 2px; margin-left: -2px; margin-right: -2px; }
+.siena-sizes::-webkit-scrollbar { display: none; }
+.siena-sz {
+  flex: none; min-width: 34px; height: 34px; padding: 0 7px; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--siena-fill); font-size: 13px; font-weight: 600; text-align: center;
+  transition: background .15s ease;
+}
+.siena-sz:hover { background: rgba(118, 118, 128, .2); }
+.siena-sz[aria-pressed="true"] { background: var(--siena-accent); color: #fff !important; }
+.siena-add {
+  width: 100%; height: 42px; padding: 0 14px; border: 0; border-radius: 999px; cursor: pointer;
+  background: var(--siena-accent); color: #fff !important; font-size: 14px; font-weight: 650; letter-spacing: -.005em;
+  transition: transform .15s var(--siena-ease), opacity .15s ease;
+}
+.siena-add:hover:not(:disabled) { transform: translateY(-1px); }
+.siena-add:active:not(:disabled) { transform: scale(.98); }
+.siena-card-body > .siena-add:first-of-type { margin-top: auto; }
+.siena-add:disabled { opacity: .55; cursor: default; }
+/* A single product fills the row: photo left, details right */
+.siena-cards-one { margin: 0; padding: 4px 0 10px; overflow: visible; }
+.siena-cards-one::after { display: none; }
+.siena-cards-one .siena-card { flex: 1 1 auto; display: grid; grid-template-columns: 34% 1fr; grid-template-rows: auto 1fr; }
+.siena-cards-one .siena-card-link { display: contents; }
+.siena-cards-one .siena-card img { grid-row: 1 / 3; grid-column: 1; height: 100%; min-height: 210px; aspect-ratio: auto; }
+.siena-cards-one .siena-card-link > .siena-badge { grid-row: 1; grid-column: 1; position: relative; align-self: start; justify-self: start; top: 10px; left: 10px; }
+.siena-cards-one .siena-card-title { grid-column: 2; padding: 16px 16px 0; }
+.siena-cards-one .siena-card-body { grid-column: 2; padding: 4px 16px 16px; min-width: 0; }
+.siena-cards-one .siena-card { grid-template-rows: auto 1fr auto; }
+/* Added to cart: the card pops, gets a green ring, and a footer slides open under it */
+.siena-card { transition: box-shadow .4s var(--siena-ease); }
+.siena-card-added { box-shadow: 0 0 0 1px rgba(48, 209, 88, .55), 0 2px 4px rgba(0, 0, 0, .03), 0 12px 28px rgba(48, 209, 88, .14); }
+/* The ring lands thick, then settles to 1px */
+.siena-pop.siena-card-added { animation: siena-pop .5s var(--siena-ease), siena-ring 1.1s var(--siena-ease); }
+@keyframes siena-ring { 0%, 30% { box-shadow: 0 0 0 3px rgba(48, 209, 88, .7), 0 2px 4px rgba(0, 0, 0, .03), 0 12px 28px rgba(48, 209, 88, .22); } }
+.siena-card-added .siena-add:disabled { opacity: 1; background: #30d158; }
+.siena-card-added .siena-add:disabled::before { content: "\2713  "; white-space: pre; }
+.siena-card-foot { grid-column: 1 / -1; display: grid; grid-template-rows: 1fr; background: rgba(48, 209, 88, .09); border-top: 1px solid rgba(48, 209, 88, .22); }
+.siena-card-foot-in { overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 4px 12px; flex-wrap: wrap; padding: 11px 16px; font-size: 13px; }
+.siena-card-foot-t { display: flex; align-items: center; gap: 8px; font-weight: 600; color: var(--siena-fg); }
+.siena-card-foot-t::before { content: "\2713"; display: grid; place-items: center; flex: none; width: 18px; height: 18px; border-radius: 50%; background: #30d158; color: #fff; font-size: 11px; font-weight: 800; }
+.siena-card-foot-a { display: flex; gap: 8px; white-space: nowrap; }
+.siena-btn {
+  display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px;
+  background: #fff; color: var(--siena-fg) !important; font-size: 13px; font-weight: 650; text-decoration: none !important;
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .14); transition: transform .15s var(--siena-ease), box-shadow .15s ease;
+}
+.siena-btn:hover { transform: translateY(-1px); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, .28); }
+.siena-btn:active { transform: scale(.97); }
+.siena-btn-main { background: var(--siena-accent); color: #fff !important; box-shadow: none; }
+.siena-btn-main:hover { box-shadow: none; }
+.siena-note .siena-btn { margin-left: 6px; }
+.siena-pop { animation: siena-pop .5s var(--siena-ease); }
+.siena-pop .siena-card-foot { animation: siena-foot .45s var(--siena-ease) both; }
+.siena-pop .siena-card-foot-in { animation: siena-rise .35s var(--siena-ease) .12s both; }
+.siena-pop .siena-add::before { display: inline-block; animation: siena-check .4s var(--siena-ease) both; }
+@keyframes siena-pop { 35% { transform: scale(1.025); } }
+@keyframes siena-foot { from { grid-template-rows: 0fr; } }
+@keyframes siena-check { from { transform: scale(0); } }
+.siena-shake { animation: siena-shake .3s; }
+@keyframes siena-shake { 25% { transform: translateX(-3px); } 75% { transform: translateX(3px); } }
+
+.siena-divider { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-size: 12px; color: var(--siena-soft); text-align: center; }
+.siena-divider::before, .siena-divider::after { content: ""; flex: 1; border-top: 1px solid var(--siena-line); }
+.siena-held { align-self: flex-end; font-size: 11.5px; color: var(--siena-faint); margin-top: -8px; }
+.siena-note {
+  align-self: center; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; justify-content: center;
+  font-size: 13px; color: var(--siena-fg); background: rgba(255, 255, 255, .85); border: 1px solid var(--siena-line);
+  border-radius: 999px; padding: 8px 16px; text-align: center; box-shadow: 0 1px 2px rgba(0, 0, 0, .04);
+  animation: siena-rise .35s var(--siena-ease) both;
+}
+.siena-note::before { content: "\2713"; display: grid; place-items: center; width: 18px; height: 18px; border-radius: 50%; background: #30d158; color: #fff; font-size: 11px; font-weight: 800; }
+.siena-note a { color: var(--siena-fg); font-weight: 650; text-underline-offset: 2px; }
+
+/* Opener: one line beside the launcher (plan step 11c) */
+.siena-teaser {
+  position: absolute; right: 0; bottom: calc(100% + 12px); width: max-content; max-width: min(320px, calc(100vw - 40px));
+  display: flex; align-items: flex-start; gap: 2px; padding: 6px 6px 6px 0;
+  border-radius: 24px 24px 8px 24px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .05), 0 16px 40px rgba(0, 0, 0, .14);
+}
+.siena-teaser-text {
+  flex: 1; min-width: 0; display: flex; gap: 12px; align-items: flex-start; text-align: left; border: 0; background: none; cursor: pointer;
+  padding: 10px 4px 10px 16px; font-size: 14.5px; line-height: 1.45; font-weight: 500; letter-spacing: -.005em;
+}
+.siena-teaser-text .siena-mark { margin-top: 2px; animation: siena-turn 1.2s var(--siena-ease) .2s; }
+.siena-teaser-close { flex: none; width: 28px; height: 28px; border: 0; border-radius: 50%; background: none; color: var(--siena-faint) !important; cursor: pointer; font-size: 18px; line-height: 1; }
+.siena-teaser-close:hover { background: var(--siena-fill); color: var(--siena-fg) !important; }
+.siena-teaser-close:focus-visible, .siena-teaser-text:focus-visible { outline: 2px solid var(--siena-accent); outline-offset: 2px; border-radius: 12px; }
+@media (prefers-reduced-motion: no-preference) { .siena-teaser { animation: siena-teaser-in .4s var(--siena-ease); } }
+@keyframes siena-teaser-in { from { opacity: 0; transform: translateY(8px) scale(.97); } }
+
+@media (max-width: 480px) {
+  #siena-chat-root { right: 12px; bottom: 12px; --siena-pad: 20px; }
+  .siena-teaser { max-width: calc(100vw - 24px); }
+  .siena-panel { position: fixed; inset: 8px; width: auto !important; height: auto !important; max-width: none; max-height: none; border-radius: 28px; }
+  .siena-grip, .siena-expand { display: none !important; }
+  .siena-form textarea { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .siena-panel, .siena-msg, .siena-chips, .siena-cards, .siena-note, .siena-down, .siena-shake,
+  .siena-pop, .siena-pop *, .siena-pop .siena-add::before,
+  .siena-think, .siena-think .siena-mark, .siena-think-t, .siena-mark { animation: none !important; }
+  .siena-think-t { color: var(--siena-soft); background: none; }
+}
+
+/* Demo inbox: a simulated email notification at the top of the screen (widget showMail). */
+#siena-chat-root .siena-mail {
+  position: fixed; top: 12px; left: 50%; z-index: 5; width: min(380px, calc(100vw - 24px)); transform: translateX(-50%);
+  display: flex; flex-direction: column; align-items: stretch; gap: 1px; padding: 12px 14px; border: 0; border-radius: 22px; text-align: left; cursor: pointer;
+  background: rgba(246, 246, 248, .86); -webkit-backdrop-filter: blur(24px) saturate(1.6); backdrop-filter: blur(24px) saturate(1.6);
+  box-shadow: 0 0 0 .5px rgba(0, 0, 0, .08), 0 12px 40px rgba(0, 0, 0, .18); line-height: 1.3;
+  animation: siena-mail-in .45s var(--siena-ease);
+}
+#siena-chat-root .siena-mail-out { opacity: 0; transform: translate(-50%, -120%); transition: opacity .3s, transform .3s var(--siena-ease); }
+.siena-mail-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--siena-soft); margin-bottom: 2px; }
+.siena-mail-app { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.siena-mail-app::before { content: ""; width: 16px; height: 16px; border-radius: 4px; background: linear-gradient(#5ac8fa, #007aff); }
+.siena-mail-from { font-size: 15px; font-weight: 600; color: var(--siena-fg); }
+.siena-mail-subj { font-size: 15px; color: var(--siena-fg); }
+.siena-mail-to { font-size: 12px; color: var(--siena-soft); margin-top: 3px; }
+@keyframes siena-mail-in { from { opacity: 0; transform: translate(-50%, -120%); } }
+@media (prefers-reduced-motion: reduce) { #siena-chat-root .siena-mail { animation: none; } }
