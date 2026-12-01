@@ -44,8 +44,24 @@
       .then(function () { return post(cartRoot + '/cart/update.js', { attributes: { siena_dm_token: '' } }); })
       .catch(function () {});
     qs.delete('siena_reset');
+    // Then on to a simulated DM page (the demo panel's Act 4 start): only this widget host's /demo/ pages.
+    var goTo = qs.get('siena_go'); qs.delete('siena_go');
     try { window.history.replaceState(window.history.state, '', location.pathname + (qs.toString() ? '?' + qs : '') + location.hash); } catch (e) {}
+    var host = (root.dataset.host || 'https://siena.ferrisworks.dev').replace(/\/$/, '');
+    if (goTo && goTo.indexOf(host + '/demo/') === 0) { cartReady.then(function () { location.replace(goTo); }); return; }
   }
+
+  // ---------- demo panel ----------
+  // The demo guide's steps on the store (widget/siena-demo.js), only in demo mode: ?siena_demo=1 turns it on for this
+  // browser, ?siena_demo=0 or the panel's close button turns it off. The key isn't siena_*, so a reset keeps it.
+  try {
+    var dm = qs.get('siena_demo');
+    if (dm === '1' || (dm !== '0' && localStorage.getItem('sienademo_on') === '1')) {
+      var ds = document.createElement('script');
+      ds.src = (root.dataset.host || 'https://siena.ferrisworks.dev').replace(/\/$/, '') + '/widget/siena-demo.js';
+      document.body.appendChild(ds);
+    } else if (dm === '0') localStorage.removeItem('sienademo_on');
+  } catch (e) {}
 
   // ---------- DM token ----------
   var fresh = new URLSearchParams(location.search).get('siena');
@@ -187,6 +203,10 @@
   // History: [{ w: 'user'|'agent'|'note', t: text, c?: cards }]
   var history = [];
   try { history = JSON.parse(tab.get('siena_log') || '[]') || []; } catch (e) { history = []; }
+  // Just arrived from a DM link with an empty chat: show "Picking up from your DM" until the server's DM greeting comes
+  // back with the session, instead of flashing the default greeting first.
+  var dmWaiting = !!fresh && !history.length && !tab.get('siena_greet');
+  var waitStart = Date.now();
   var convId = tab.get('siena_conv');
   if (!convId) { convId = 'c' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); tab.set('siena_conv', convId); }
   function convos() { try { return JSON.parse(store.get('siena_convos') || '[]') || []; } catch (e) { return []; } }
@@ -209,10 +229,59 @@
 
   function held() { log.appendChild(el('div', 'siena-held', 'Sent to the team')); bottom(); }
 
+  // "View cart" opens the cart inside the chat (showCart); Checkout goes to the store's checkout.
+  function checkoutLink() { var pay = el('a', 'siena-btn siena-btn-main', 'Checkout'); pay.href = BASE + '/checkout'; return pay; }
   function cartLinks(n) {
-    var cart = el('a', 'siena-btn', 'View cart'); cart.href = BASE + '/cart';
-    var pay = el('a', 'siena-btn siena-btn-main', 'Checkout'); pay.href = BASE + '/checkout';
-    n.appendChild(cart); n.appendChild(pay);
+    var cart = el('button', 'siena-btn', 'View cart'); cart.type = 'button';
+    cart.addEventListener('click', showCart);
+    n.appendChild(cart); n.appendChild(checkoutLink());
+  }
+
+  // ---------- cart in the chat ----------
+  // The storefront's own /cart.js, drawn as a block at the end of the thread: each item with photo, size and price, the
+  // codes applied with what they took off, and the total. Not saved to the history: it's a look at the cart right now,
+  // so a newer look replaces it. Waits for a code still being applied (discountPending) so the total is the real one.
+  var discountPending = Promise.resolve();
+  function showCart() {
+    var old = log.querySelector('.siena-cartview'); if (old) old.remove();
+    var box = el('div', 'siena-cartview siena-cartview-loading');
+    box.appendChild(el('div', 'siena-cartview-h', 'Your cart'));
+    log.appendChild(box); bottom();
+    discountPending.then(function () { return fetch(BASE + '/cart.js', { credentials: 'same-origin' }); }).then(function (r) { return r.json(); }).then(function (c) {
+      box.classList.remove('siena-cartview-loading');
+      var cents = function (n) { return money((n || 0) / 100); };
+      if (!c || !c.items || !c.items.length) { box.appendChild(el('p', 'siena-cartview-empty', 'Your cart is empty.')); bottom(); return; }
+      c.items.forEach(function (it) {
+        var row = el('a', 'siena-cartview-item'); row.href = BASE + (it.url || '/cart');
+        if (it.image) { var img = el('img'); img.src = it.image + (it.image.indexOf('?') < 0 ? '?' : '&') + 'width=120'; img.alt = ''; img.onload = bottom; row.appendChild(img); }
+        var mid = el('span', 'siena-cartview-mid');
+        mid.appendChild(el('span', 'siena-cartview-t', it.product_title || it.title));
+        var sub = [it.variant_title && !/^Default Title$/i.test(it.variant_title) ? (/^(OS|One Size)$/i.test(it.variant_title) ? 'One size' : 'Size ' + it.variant_title) : null, it.quantity > 1 ? 'Qty ' + it.quantity : null].filter(Boolean).join(' · ');
+        if (sub) mid.appendChild(el('span', 'siena-cartview-s', sub));
+        row.appendChild(mid);
+        var pr = el('span', 'siena-cartview-p', cents(it.final_line_price));
+        if (it.original_line_price > it.final_line_price) { pr.appendChild(document.createTextNode(' ')); pr.appendChild(el('s', null, cents(it.original_line_price))); }
+        row.appendChild(pr);
+        box.appendChild(row);
+      });
+      var sums = el('div', 'siena-cartview-sums');
+      (c.cart_level_discount_applications || []).forEach(function (d) {
+        var line = el('div', 'siena-cartview-line siena-cartview-off');
+        line.appendChild(el('span', null, (d.title || 'Discount') + ' applied'));
+        line.appendChild(el('span', null, '−' + cents(d.total_allocated_amount)));
+        sums.appendChild(line);
+      });
+      var total = el('div', 'siena-cartview-line siena-cartview-total');
+      total.appendChild(el('span', null, 'Total'));
+      total.appendChild(el('span', null, cents(c.total_price)));
+      sums.appendChild(total);
+      box.appendChild(sums);
+      var foot = el('div', 'siena-cartview-foot');
+      foot.appendChild(el('span', 'siena-cartview-note', 'Shipping and taxes at checkout.'));
+      foot.appendChild(checkoutLink());
+      box.appendChild(foot);
+      bottom();
+    }).catch(function () { box.classList.remove('siena-cartview-loading'); box.appendChild(el('p', 'siena-cartview-empty', "Couldn't load your cart. Try again in a moment.")); });
   }
   // Add-to-cart confirmation. If the card is in the log, it goes in the card as a footer; otherwise a note line.
   function note(text, handle) {
@@ -258,6 +327,13 @@
   // Cart button in the top bar: shown once something is in the cart, with the count.
   var cartBtn = root.querySelector('.siena-cartbtn');
   cartBtn.href = BASE + '/cart';
+  // Opens the cart in the chat; a modified click (new tab) still goes to the cart page.
+  cartBtn.addEventListener('click', function (e) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    if (log.hidden) view('chat');
+    showCart();
+  });
   function cartCount() {
     cartReady.then(function () { return fetch(BASE + '/cart.js', { credentials: 'same-origin' }); }).then(function (r) { return r.json(); }).then(function (c) {
       var n = (c && c.item_count) || 0;
@@ -321,8 +397,12 @@
       if (c.selected && chosen && c.sizes.length > 1) link.appendChild(el('span', 'siena-badge', 'Your size: ' + chosen.size));
       var add = el('button', 'siena-add');
       add.type = 'button';
-      // The button names the size once one is chosen: "Add M to cart".
-      var label = function () { add.textContent = chosen && c.sizes.length > 1 ? 'Add ' + chosen.size + ' to cart' : 'Add to cart'; };
+      // The button names the size once one is chosen: "Add M to cart". A card from a DM greeting carries the DM's code
+      // (c.code): "Add M with BF25", and adding applies the code to the cart.
+      var label = function () {
+        var sz = chosen && c.sizes.length > 1 ? chosen.size + ' ' : '';
+        add.textContent = c.code ? 'Add ' + sz + 'with ' + c.code : sz ? 'Add ' + sz + 'to cart' : 'Add to cart';
+      };
       label();
       if (c.sizes.length > 1) {
         var row = el('div', 'siena-sizes');
@@ -347,13 +427,23 @@
         add.disabled = true; add.textContent = 'Adding…';
         post(BASE + '/cart/add.js', { items: [{ id: id, quantity: 1 }] }).then(function (r) {
           if (!r.ok) throw new Error('add_failed');
-          var msg = 'Added ' + (pick ? size + ' ' : '') + 'to your cart';
+          // Confirmed as soon as the item is in. The DM's code is applied after, in the background (Ajax cart discount
+          // field, the /discount/<code> link as a fallback); View cart waits for it so the total is right.
+          var msg = 'Added ' + (pick ? size + ' ' : '') + 'to your cart' + (c.code ? ' with ' + c.code : '');
           added(box, msg, true); remember({ w: 'note', t: msg, h: c.handle });
-          document.dispatchEvent(new CustomEvent('cart:refresh', { bubbles: true }));
           cartCount();
+          if (c.code) {
+            discountPending = discountPending.then(function () {
+              return post(BASE + '/cart/update.js', { discount: c.code }).then(function (r2) { if (!r2.ok) throw new Error('discount_failed'); })
+                .catch(function () { return fetch(BASE + '/discount/' + encodeURIComponent(c.code) + '?redirect=' + encodeURIComponent(BASE + '/cart.js'), { credentials: 'same-origin' }); })
+                .catch(function () {});
+            });
+          }
+          discountPending.then(function () { document.dispatchEvent(new CustomEvent('cart:refresh', { bubbles: true })); });
           // For the metrics: was a size preselected, and did the shopper keep it?
           // Tag the cart with this conversation so the order can be counted in the funnel. Once per conversation.
-          if (conv && store.get('siena_cart_conv') !== conv) post(BASE + '/cart/update.js', { attributes: { siena_conv: conv } }).then(function (r2) { if (r2.ok) store.set('siena_cart_conv', conv); }).catch(function () {});
+          // After the code, so the two cart updates don't overwrite each other.
+          if (conv && store.get('siena_cart_conv') !== conv) discountPending.then(function () { return post(BASE + '/cart/update.js', { attributes: { siena_conv: conv } }); }).then(function (r2) { if (r2 && r2.ok) store.set('siena_cart_conv', conv); }).catch(function () {});
           if (sessionId) api('POST', '/event', { sessionId: sessionId, type: 'add_to_cart', handle: c.handle, size: size, suggested: !!c.selected, kept: !!c.selected && id === c.selected }).catch(function () {});
         }).catch(function () { add.disabled = false; add.textContent = 'Try again'; setTimeout(label, 2500); });
       });
@@ -363,10 +453,10 @@
     return box;
   }
 
-  function addCards(cards, live) {
+  function addCards(cards, live, cls) {
     if (!cards || !cards.length) return;
     // One product: a wide card (photo left, details right) instead of a narrow card with empty space beside it.
-    var wrap = el('div', 'siena-cards' + (cards.length === 1 ? ' siena-cards-one' : ''));
+    var wrap = el('div', 'siena-cards' + (cards.length === 1 ? ' siena-cards-one' : '') + (cls ? ' ' + cls : ''));
     cards.forEach(function (c) { wrap.appendChild(card(c, live)); });
     log.appendChild(wrap);
     bottom();
@@ -438,15 +528,29 @@
     bottom();
   }
   // Draw a conversation into the log. readOnly: an earlier conversation, no chips and no composer.
-  function draw(items, readOnly) {
+  // arrive: the DM greeting landing now. Its line types in like a live reply, then its product card pops in.
+  function draw(items, readOnly, arrive) {
     log.innerHTML = ''; chips = null;
     var hero = el('div', 'siena-hero');
     hero.appendChild(el('div', 'siena-brand', brand));
     hero.appendChild(statusEl);
     log.appendChild(hero);
     // Opened from the opener bubble: its line is the greeting and its answers are the first chips.
+    // From a DM link (dm): the server's line plus the DM's product card, and no suggested questions.
     var greet = null; try { greet = JSON.parse(tab.get('siena_greet') || 'null'); } catch (e) {}
-    bubble('agent', (greet && greet.t) || root.dataset.greeting || 'Hi! How can I help?');
+    if (!readOnly && !items.length && !greet && dmWaiting) {
+      var wait = el('div', 'siena-think');
+      wait.innerHTML = MARK;
+      wait.appendChild(el('span', 'siena-think-t', 'Picking up from your DM'));
+      log.appendChild(wait);
+      return;
+    }
+    var first = bubble('agent', (greet && greet.t) || root.dataset.greeting || 'Hi! How can I help?');
+    if (greet && greet.dm && arrive && !items.length && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
+      typeIn(first, greet.t, function () { addCards(greet.c, true, 'siena-arrive'); });
+      return;
+    }
+    if (greet && greet.dm) addCards(greet.c);
     items.forEach(function (h) {
       if (h.w === 'note') return note(h.t, h.h);
       if (h.w === 'handoff') return divider();
@@ -456,7 +560,7 @@
     });
     if (readOnly) return;
     var last = items[items.length - 1];
-    showChips(!last ? (greet && greet.q && greet.q.length ? greet.q : page ? ['What size should I get?', 'Is it in stock?', 'Track or change my order'] : ['Help me find a gift', 'Track or change my order', 'Shipping and returns']) : last.w === 'agent' ? last.q : null, !last);
+    showChips(!last ? (greet && greet.dm ? null : greet && greet.q && greet.q.length ? greet.q : page ? ['What size should I get?', 'Is it in stock?', 'Track or change my order'] : ['Help me find a gift', 'Track or change my order', 'Shipping and returns']) : last.w === 'agent' ? last.q : null, !last);
   }
   draw(history);
 
@@ -529,17 +633,37 @@
       sessionId = r.sessionId;
       tab.set('siena_session', sessionId);
       if (r.conv) { conv = r.conv; tab.set('siena_conv_ref', conv); }
-      // Arrived from a DM link: the server's carry-over line replaces the default greeting while the chat is still empty.
+      // Arrived from a DM link: the server's line and the DM's product card replace the default greeting while the chat
+      // is still empty. Shown after the "Picking up" line has been up a moment, so it reads as a reply arriving.
+      var waited = dmWaiting; dmWaiting = false;
       if (r.greeting && r.greeting.text && !history.length) {
-        tab.set('siena_greet', JSON.stringify({ t: r.greeting.text, q: (r.greeting.chips || []).slice(0, 5) }));
-        if (!log.hidden) draw(history);
-      }
+        tab.set('siena_greet', JSON.stringify({ t: r.greeting.text, q: [], c: r.greeting.cards || [], dm: 1 }));
+        setTimeout(function () { if (!history.length && !log.hidden) draw(history, false, waited); }, waited ? Math.max(0, 900 - (Date.now() - waitStart)) : 0);
+      } else if (waited) endWait();
       // A new server session (restart, sign-in) isn't handed off, whatever this tab remembers.
       if (!r.handoff && handedOff) { handedOff = null; tab.set('siena_handoff', null); input.placeholder = 'Ask anything'; }
       meta(r);
       return sessionId;
     }, function (e) { starting = null; throw e; });
+    starting.catch(endWait);
     return starting;
+  }
+  // No DM greeting after all (server down, expired link): fall back to the normal greeting.
+  function endWait() {
+    if (!dmWaiting && !log.querySelector('.siena-hero + .siena-think')) return;
+    dmWaiting = false;
+    if (!history.length && !log.hidden) draw(history);
+  }
+  // Type a line into a bubble a few words at a time, like a streamed reply, then call done.
+  function typeIn(node, text, done) {
+    var words = String(text).split(/(\s+)/), i = 0;
+    node.textContent = '';
+    var t = setInterval(function () {
+      i = Math.min(words.length, i + 2);
+      render(node, words.slice(0, i).join(''));
+      bottom();
+      if (i >= words.length) { clearInterval(t); render(node, text); setTimeout(done, 120); }
+    }, 45);
   }
 
   // Thinking line under the pending reply: the mark turns and the label says what the agent is doing, in plain words.

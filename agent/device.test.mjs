@@ -84,7 +84,7 @@ test('remember_shopper refuses without a yes, without a device, and is a no-op t
   assert.equal(twice.fitStore.rows.length, 1);
 });
 
-test('anonymous context: remembered device shows saved sizes, otherwise only that remembering is available', async () => {
+test('anonymous context: remembered device shows saved sizes, and nothing ever invites an offer', async () => {
   const id = { tier: 'anonymous', source: 'none', via: 'none', customerRef: null };
   const fact = { key: KEY, category: 'tops', dept: 'men', brand: 'FootJoy', theirSize: 'L', size: 'L', at: '2026-11-27T19:00:00Z' };
   const remembered = await buildContext(id, { now: '2026-11-27T19:00:00Z', fitFacts: [fact], device: { key: KEY, remembered: true } });
@@ -92,8 +92,8 @@ test('anonymous context: remembered device shows saved sizes, otherwise only tha
   assert.match(remembered.text, /FootJoy L/);
   assert.ok(remembered.injected.some((x) => x.kind === 'fact'));
 
-  const available = await buildContext(id, { now: '2026-11-27T19:00:00Z', fitFacts: [], device: { key: KEY, remembered: false } });
-  assert.match(available.text, /Remembering on this device: available/);
+  const notYet = await buildContext(id, { now: '2026-11-27T19:00:00Z', fitFacts: [], device: { key: KEY, remembered: false } });
+  assert.ok(!/Remember/.test(notYet.text), 'never prompts the agent to offer remembering');
 
   const none = await buildContext(id, { now: '2026-11-27T19:00:00Z' });
   assert.ok(!/Remember/.test(none.text));

@@ -210,6 +210,8 @@
   animation: siena-rise .45s var(--siena-ease) both;
 }
 .siena-cards::-webkit-scrollbar { display: none; }
+/* The DM greeting's card arriving after its line has typed in */
+.siena-cards.siena-arrive { animation: siena-in .55s var(--siena-ease) both; }
 .siena-cards::after { content: ""; flex: 0 0 8px; }
 .siena-card {
   flex: 0 0 188px; scroll-snap-align: start; display: flex; flex-direction: column;
@@ -289,6 +291,30 @@
 .siena-btn-main { background: var(--siena-accent); color: #fff !important; box-shadow: none; }
 .siena-btn-main:hover { box-shadow: none; }
 .siena-note .siena-btn { margin-left: 6px; }
+button.siena-btn { border: 0; cursor: pointer; font-family: inherit; }
+/* The cart, inside the chat (widget showCart) */
+.siena-cartview {
+  flex: none; margin: 4px 0 10px; padding: 14px 16px 12px; border-radius: 18px; background: #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, .07), 0 2px 4px rgba(0, 0, 0, .03), 0 12px 28px rgba(0, 0, 0, .06);
+  animation: siena-rise .4s var(--siena-ease) both;
+}
+.siena-cartview-h { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+.siena-cartview-loading .siena-cartview-h::after { content: ""; display: inline-block; width: 12px; height: 12px; margin-left: 8px; vertical-align: -1px; border: 2px solid rgba(0, 0, 0, .15); border-top-color: var(--siena-accent); border-radius: 50%; animation: siena-turn .7s linear infinite; }
+.siena-cartview-item { display: flex; align-items: center; gap: 12px; padding: 8px 0; color: inherit !important; text-decoration: none !important; }
+.siena-cartview-item + .siena-cartview-item { border-top: 1px solid rgba(0, 0, 0, .06); }
+.siena-cartview-item img { width: 48px; height: 56px; flex: none; object-fit: cover; border-radius: 10px; background: #f4f4f5; }
+.siena-cartview-mid { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.siena-cartview-t { font-size: 13.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.siena-cartview-s { font-size: 12.5px; color: var(--siena-soft); }
+.siena-cartview-p { font-size: 13.5px; font-weight: 600; white-space: nowrap; }
+.siena-cartview-p s { color: var(--siena-soft); font-weight: 400; }
+.siena-cartview-sums { margin-top: 6px; padding-top: 10px; border-top: 1px solid rgba(0, 0, 0, .08); display: flex; flex-direction: column; gap: 4px; }
+.siena-cartview-line { display: flex; justify-content: space-between; font-size: 13.5px; }
+.siena-cartview-off { color: #1f8f3a; font-weight: 600; }
+.siena-cartview-total { font-weight: 700; font-size: 15px; margin-top: 2px; }
+.siena-cartview-note, .siena-cartview-empty { margin: 8px 0 0; font-size: 12.5px; color: var(--siena-soft); }
+.siena-cartview-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 10px; }
+.siena-cartview-foot .siena-cartview-note { margin: 0; }
 .siena-pop { animation: siena-pop .5s var(--siena-ease); }
 .siena-pop .siena-card-foot { animation: siena-foot .45s var(--siena-ease) both; }
 .siena-pop .siena-card-foot-in { animation: siena-rise .35s var(--siena-ease) .12s both; }
@@ -337,7 +363,7 @@
   .siena-form textarea { font-size: 16px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .siena-panel, .siena-msg, .siena-chips, .siena-cards, .siena-note, .siena-down, .siena-shake,
+  .siena-panel, .siena-msg, .siena-chips, .siena-cards, .siena-cards.siena-arrive, .siena-cartview, .siena-note, .siena-down, .siena-shake,
   .siena-pop, .siena-pop *, .siena-pop .siena-add::before,
   .siena-think, .siena-think .siena-mark, .siena-think-t, .siena-mark { animation: none !important; }
   .siena-think-t { color: var(--siena-soft); background: none; }

@@ -37,7 +37,7 @@ const DEFS = {
     description: 'Search the live catalog. Returns matching products with price, sale and final-sale flags, and which sizes are in stock or out (with restock dates). Use for recommendations, matching items, and "what\'s new".',
     input_schema: obj({
       query: str('Keywords: product name, colorway, type. Example: "Frosty Petal sleeveless polo".'),
-      dept: nullable(str('Department filter.', { enum: ['women', 'men', 'youth', 'unisex'] })),
+      dept: nullable(str('Department filter. Accessories (hats, socks, gloves, headcovers, towels) suit anyone and are included with any department; pass "accessories" for accessories only.', { enum: ['women', 'men', 'youth', 'unisex', 'accessories'] })),
       on_sale: nullable({ type: 'boolean', description: 'true for sale items only, false for full price only.' }),
       new_only: nullable({ type: 'boolean', description: 'Only new arrivals.' }),
       in_stock_size: nullable(str('Only products with this size in stock, e.g. "M".')),
@@ -52,7 +52,7 @@ const DEFS = {
     input_schema: obj({ topic: str('Policy topic.', { enum: ['shipping', 'returns', 'order-changes', 'team-orders', 'size-guide', 'faq', 'discounts'] }) }),
   },
   handoff_to_human: {
-    description: 'Pass the conversation to the support team. Use when the shopper asks for a person, for exceptions to policy you cannot grant, or when stuck. Do not promise an outcome.',
+    description: 'Pass the conversation to the support team. Use when the shopper asks for a person, for exceptions to policy you cannot grant, or when stuck. Do not promise an outcome, and say nothing about how long a reply will take.',
     input_schema: obj({ reason: str('Why a human is needed.'), summary: str('Short summary for the agent picking it up.') }),
   },
   map_size: {
@@ -67,7 +67,7 @@ const DEFS = {
     }),
   },
   remember_shopper: {
-    description: 'Remember this shopper\'s sizes and style preferences. scope device: on this browser, so the next chat here starts with them; call only when their latest message says yes. scope email: for the email they typed in their latest message, saved only, shown back once they sign in or order with it; the result is the same whether or not the email is known. scope marketing: record a yes to Bad Birdie emails after an email was saved; only when their latest message says yes to emails. Pass their words as consent_quote. Never saves orders or personal details, and never identifies the shopper.',
+    description: 'Remember this shopper\'s sizes and style preferences. scope device: not needed, sizes already save on this browser automatically. scope email: for the email they typed in their latest message, saved only, shown back once they sign in or order with it; the result is the same whether or not the email is known. scope marketing: record a yes to Bad Birdie emails after an email was saved; only when their latest message says yes to emails. Pass their words as consent_quote. Never saves orders or personal details, and never identifies the shopper.',
     input_schema: obj({
       scope: str('What to do.', { enum: ['device', 'email', 'marketing'] }),
       consent_quote: str('The exact words from the shopper\'s latest message that say yes or give the email, e.g. "Yes, remember it".'),
@@ -193,7 +193,7 @@ const IMPL = {
   async search_catalog({ query, dept, on_sale, new_only, in_stock_size }) {
     const q = words(query);
     const scored = (await shop.listProducts())
-      .filter((p) => !dept || p.dept === dept)
+      .filter((p) => !dept || p.dept === dept || p.dept === 'accessories')
       .filter((p) => on_sale == null || p.onSale === on_sale)
       .filter((p) => !new_only || p.isNew)
       .filter((p) => !in_stock_size || p.variants.some((v) => v.size.toLowerCase() === in_stock_size.toLowerCase() && v.available))
@@ -274,7 +274,7 @@ const IMPL = {
     logEvent(session, 'handoff', { id, reason, summary, tier: session.identity.tier });
     // The widget server sees this and stops calling the model: later messages wait for a person (agent/server.mjs).
     session.handoff ??= { id, at: new Date().toISOString() };
-    return { handoffId: id, status: 'queued', note: 'A teammate will reply in this thread. Do not promise an outcome.' };
+    return { handoffId: id, status: 'queued', note: 'A teammate will reply in this thread. Tell the shopper that in one short sentence. Do not promise an outcome, and say nothing about timing: no wait estimate, and never that you can\'t say how long it will take.' };
   },
 
   async verify_identity({ order_number, email }, session) {

@@ -38,7 +38,7 @@ export function buildAttention(r) {
     const basis = `${n0(sessions)} chats`;
     if (so < 15) add({ id: 'recognition', level: so < 5 || !thin(sessions, MIN.sessions) ? 'act' : 'watch',
       finding: `Only ${so}% of shoppers were recognized through Siena alone, under the 15% target${so < 5 ? ' and the 5% stop point' : ''}.`,
-      why: 'This shows how many shoppers the store knows only because of Siena, which Shopify and Klaviyo can\'t match. Under 5% after 90 days, we stop adding data sources and the Shopping Agent sells as a basic add-on.',
+      why: 'This shows how many shoppers the store knows only because of Siena, which Shopify and Klaviyo can\'t match. Under 5% after 90 days, we stop adding data sources and compete on results and price.',
       action: 'Send more DM links, and send them after a product question, not on first contact.', owner: OWNER.record, see: 'known', basis, line: '15%, stop under 5% (product plan)' });
     else onTrack.push(`Known only through Siena: ${so}%`);
   }

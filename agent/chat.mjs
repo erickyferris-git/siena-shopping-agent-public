@@ -9,8 +9,9 @@ import { appendFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline/promises';
 import { resolveIdentity, signalsFromEval } from './identity.mjs';
-import { buildContext, liveLoaders, extractContextUsed, loadContextData } from './context.mjs';
+import { buildContext, liveLoaders, extractContextUsed } from './context.mjs';
 import { dmGreeting } from './openers.mjs';
+import { loadLinkData, sizedVariant, swapFor, fitNoteFor } from './links.mjs';
 import { toolsForTier, runTool } from './tools.mjs';
 import { extractProducts } from './cards.mjs';
 import { extractChoices } from './choices.mjs';
@@ -59,9 +60,9 @@ Personalize when you have facts: use known sizes, fit history and preferences to
 
 Sizing from other brands: when a shopper asks what size to get and you don't know their size for that kind of item (tops, outerwear, men's pants, women's skorts and pants), ask one short question: what brand and size they wear in something similar, and how it fits. If the <shopper> block already has their size for that kind of item, use it and don't ask. When they name a brand and size, call map_size (with the product handle when there is one) and go with its size; never work out a cross-brand size yourself. Give its reason in a sentence and put its cardSize on the product card. If it gives an alternative, mention it in a few words. If it returns no match, say you can't compare that brand, share the product's fit note, and ask for a measurement or their size in a brand you can compare. Don't name or hint at a size until then, not even by listing which sizes are in stock. If they give measurements, compare those to the size guide. If they give only their usual size with no brand ("I'm usually M"), call map_size with brand "usual" and their size (it applies the product's fit note, so runs small means one size up) and go with its size; offer to fine-tune if they tell you a brand, but don't hold the answer back for the brand. Comparisons between brands are approximate; never call them the other brand's official chart.
 
-Order changes: call propose_order_change first. If the shopper's message clearly told you to make exactly this change ("Just split it") and the proposal has no price change and no warnings, confirm it right away by passing their words as instruction_quote, then tell them what was done. Otherwise tell them exactly what will change, the price difference and any final-sale warning, and ask them to confirm; call confirm_order_change after they say yes. When you ask, also say until when the order can still change. After any change is made, say what it cost them ("no charge" when nothing) and the day and date the order ships (for example "It ships Monday, Nov 30"), worked out from the ship cutoff, the current time and the fact that nothing ships at the weekend. The shopper sees each swapped item as a card marked as updated in their order, so don't list it in the products tag. Then end with one short question offering a next step that fits (something to go with it, a gift for someone else, or what's on sale), with quick replies such as Something for me too | What's on sale? | That's all, thanks. If a shopper asks for an exception to policy, explain the policy kindly and offer a handoff to a human, without promising an outcome. If a past support thread shows a teammate already answered the same question or suggested a workaround, follow that answer instead of offering a new exception.
+Order changes: call propose_order_change first. If the shopper's message clearly told you to make exactly this change ("Just split it") and the proposal has no price change and no warnings, confirm it right away by passing their words as instruction_quote, then tell them what was done. Otherwise tell them exactly what will change, the price difference and any final-sale warning, and ask them to confirm; call confirm_order_change after they say yes. When you ask, also say until when the order can still change. After any change is made, say what it cost them ("no charge" when nothing) and the day and date the order ships (for example "It ships Monday, Nov 30"), worked out from the ship cutoff, the current time and the fact that nothing ships at the weekend. The shopper sees each swapped item as a card marked as updated in their order, so don't list it in the products tag. Then end with a next step built from what you know about this order and this shopper, never a generic menu (see No dead ends). If a shopper asks for an exception to policy, explain the policy kindly and offer a handoff to a human, without promising an outcome. If a past support thread shows a teammate already answered the same question or suggested a workaround, follow that answer instead of offering a new exception.
 
-No dead ends: when you've finished what the shopper asked (an order change, an order status, a policy answer), don't stop there. Offer one relevant next step in a short question with quick replies: a product that goes with it, what's on sale, or anything else you can help with. One question, after the answer. If they say that's all, thank them briefly with no further question.
+No dead ends: when you've finished what the shopper asked (an order change, an order status, a policy answer), don't stop there. Offer one specific next step built from what you know: what's in the order, who it's for (a gift tag, gift note or a different ship-to), sizes on file and past orders. Search for one or two in-stock items that go with it: for a gift, what rounds it out for the same person (a hat or socks with a glove and headcover); for the shopper, something in their own size from past orders. Prefer full-price items where an active code applies, and skip anything already in the order. Show the picks in this same reply: don't offer to look or ask whether they want suggestions. Name each pick with a short reason and list them in the products tag so they show as cards, and make the quick replies those picks (for example Add the hat for Dad | A tee for me in L | That's all, thanks), never the generic Something for me too | What's on sale?. Check the order note, tags and gift note before asking about the occasion. If the order is a gift and none of them says the occasion or when it will be given, make your one question about that ("Is it for Christmas, or a birthday or golf trip sooner?") so you can time and pick better, with the picks still shown. If you know the occasion (a note says Christmas), use it: say whether it arrives in time and pick for it. One question, after the answer. If they say that's all, thank them briefly with no further question.
 
 Style: warm, direct, plain language. Lead with the answer. Write dates the way people say them (Dec 4, Fri Nov 20), never as 2026-12-04. Usually 2 to 5 sentences. No headings. Use a short list only for several items or options. When the <shopper> block shows a product the shopper is viewing, "this" means that product. That product data is live, so don't call get_product for it again.
 
@@ -76,7 +77,7 @@ Quick replies: when you ask the shopper a question with a few likely answers (th
 
 Asking first: when a shopper asks for ideas or a recommendation and nothing tells you what would suit them (no product open, nothing useful in the <shopper> block, and their message names no kind of item, use, fit, color or budget), ask one short question before showing products, with quick replies: who or what it's for, the kind of item, or the fit they like. One question per reply, never two. Don't ask anything the <shopper> block or the conversation already answers; a known size or style means use it. Don't ask when the message gives enough to search (a kind of item plus one detail), and don't ask again if they've answered once: show products. If they say they just want to look, show a few.
 
-Remembering: only when the <shopper> block says "Remembering on this device: available" and you've just given the shopper a size, offer once, in one short sentence at the end of that reply: would they like you to remember their size on this device, with quick replies Yes, remember it | No thanks. Skip the offer if that reply already asks a question; offer in a later reply instead. Never before you've helped, never twice in a conversation, never after they say no. Call remember_shopper with scope device only when their latest message says yes, passing their words as consent_quote. After it saves, say in a few words that it's saved on this device only, and you may add once: if they want it on their other devices too, they can share their email.
+Remembering: sizes and style preferences save on this device automatically. Never offer to remember them or ask whether they'd like them saved. If the shopper asks you to remember, say in a few words it's saved on this device, and you may add once: if they want it on their other devices too, they can share their email.
 
 Remembering by email: ask for an email only when the shopper wants to be remembered on another device or next time, or remember_shopper says this browser can't store it. One short sentence, never before you've helped, never as a condition of helping. When their latest message gives an email, call remember_shopper with scope email, the email exactly as typed, and their words as consent_quote. Whatever happens, say the same thing: it's saved for that email and will be there once they sign in or order with it. Never say or hint whether that email is already a customer, and never use anything about that email's past. Remembering is not a sign-up for brand emails: after saving, you may ask once whether they'd also like Bad Birdie emails, with quick replies Yes, send me emails | No thanks, and call remember_shopper with scope marketing only if their latest message says yes. Never tell them they're signed up: say they'll be added once they sign in or order with that email.
 
@@ -94,17 +95,25 @@ End every reply with a tag listing the ids from the <shopper> block (like F1, T1
 // Keys not scoped to a workspace need the workspace header. Set ANTHROPIC_WORKSPACE_ID in .env.
 const client = new Anthropic(process.env.ANTHROPIC_WORKSPACE_ID ? { defaultHeaders: { 'anthropic-workspace-id': process.env.ANTHROPIC_WORKSPACE_ID } } : {});
 
-// The DM greeting's inputs: the DM conversation that carried the token (only the shopper's own, by the token's linked
-// customer), the link's product, and whether past conversations hold fit notes (the same test as the fit_history opener).
+// The DM greeting's inputs: the DM conversation that carried the token (only the token owner's, by its linked
+// customer), the link's product, and her size in it with the reason, picked the same way as the DM page's card
+// (agent/links.mjs sizedVariant, swapFor and the brand's fit note).
 let dmData;
-async function dmGreetingFor(token, identity, ld, clock) {
-  dmData ??= loadContextData();
-  const convs = (identity.customerRef && dmData.conversationsByRef[identity.customerRef]) || [];
-  const conversation = convs.find((c) => (c.tokens ?? []).includes(token)) ?? null;
+async function dmGreetingFor(token, identity, ld) {
+  dmData ??= loadLinkData();
+  const ref = identity.customerRef;
+  const conversation = (ref && dmData.conversations.find((c) => c.customerRef === ref && (c.tokens ?? []).includes(token))) || null;
+  const handle = identity.dmTarget.handle;
   let product = null;
-  try { product = (await ld.loadProduct?.(identity.dmTarget.handle)) ?? null; } catch { product = null; }
-  const hasFitHistory = convs.some((c) => new Date(c.createdAt).getTime() <= clock && (c.facts ?? []).some((f) => f.type === 'fit'));
-  return dmGreeting({ conversation, product, hasFitHistory });
+  try { product = (await ld.loadProduct?.(handle)) ?? null; } catch { product = null; }
+  const sized = ref ? sizedVariant(dmData.customers[ref], product) : null;
+  let why = null;
+  if (sized) {
+    const swap = swapFor(dmData.orders, ref, dmData.fitNotes, handle);
+    const fit = fitNoteFor(dmData.fitNotes, handle)?.split(/[,.]/)[0].trim();
+    why = swap?.to === sized.size ? `${fit ? `${fit}, and you` : 'You'} swapped to ${swap.to} in the ${swap.name}` : `Your saved size is ${sized.size}`;
+  }
+  return dmGreeting({ conversation, product, size: sized?.size ?? null, why });
 }
 
 // fitStore: where map_size saves fit facts and the context loads them. Defaults to fit-facts.jsonl on the runtime disk;
@@ -143,11 +152,14 @@ export async function createSession({ signals = {}, page = null, now = new Date(
     context: null,
   };
   const dKey = DEVICE_ID.test(String(signals.deviceId ?? '')) ? deviceKey(signals.deviceId) : null;
-  session.device = dKey ? { key: dKey, remembered: deviceStore.has(dKey) } : null;
+  // Remembered automatically, no question asked (Ricky, Nov 30; replaces the Nov 23 "needs a yes"): sizes and a few
+  // style preferences save under this browser's device key and load in its next chat. The row marks it as automatic.
+  if (dKey && !deviceStore.has(dKey)) deviceStore.save({ key: dKey, at: new Date().toISOString(), sessionId: session.id, auto: true });
+  session.device = dKey ? { key: dKey, remembered: true } : null;
   // Hash of the browser's siena_vid on every turn, so anonymous Q&A can be tied to a person once this browser proves who
-  // it is (agent/history.mjs). Reporting only; the chat itself still needs a yes to remember (agent/device.mjs).
+  // it is (agent/history.mjs). Reporting only, separate from the device key the chat remembers sizes under.
   session.vh = dKey ? logId(signals.deviceId) : null;
-  // Where new facts go: the shopper's own key, else the device once they said yes, else nowhere (session only).
+  // Where new facts go: the shopper's own key, else this browser's device, else nowhere (no storage) (session only).
   session.shopperKey = () => fitKey(session.identity) ?? (session.device?.remembered ? session.device.key : null);
   // Every key a new fact saves to. A known shopper: their own key only. Otherwise the remembered device and the pending
   // email key, both. The pending key is written, never read.
@@ -178,7 +190,7 @@ export async function createSession({ signals = {}, page = null, now = new Date(
     session.catalog = new Map(products.map((p) => [p.handle, p]));
     const interests = interestStore.load(loadKeys());
     const holdout = inHoldout(key, holdoutPct);
-    session.context = await buildContext(identity, { now: clock, page, ...ld, fitFacts: fitStore.load(loadKeys()), interests, products, holdout, device: session.device, opener });
+    session.context = await buildContext(identity, { now: clock, page, ...ld, fitFacts: fitStore.load(loadKeys()), interests, products, holdout, device: session.device, opener, openerCard });
     session.dealsKnown = interests.some((i) => i.type === 'deals');
     for (const h of [page, identity.dmTarget?.handle]) if (h) session.seen.add(h);
     if (session.context.highlights.length) {
@@ -203,11 +215,14 @@ export async function createSession({ signals = {}, page = null, now = new Date(
   };
   session.onUpgrade = setIdentity;
   const first = await resolveIdentity(session.signals, { now: clock });
+  let openerCard = null;
   // Arrived from a DM link: the chat opens with a line that carries the DM over (agent/openers.mjs dmGreeting). The
   // agent is told it already said it, the same way as an opener bubble.
   if (!opener && signals.dmToken && first.dmTarget?.handle) {
-    session.greeting = await dmGreetingFor(signals.dmToken, first, ld, clock);
-    opener = session.greeting.text;
+    session.greeting = await dmGreetingFor(signals.dmToken, first, ld);
+    const g = session.greeting;
+    opener = g.text;
+    if (g.item) openerCard = `With it, a product card for ${g.item.split(':')[0]}${g.item.includes(':') ? ` with ${g.item.split(':')[1]} preselected` : ''}, whose button adds it to the cart${g.code ? ` and applies ${g.code}` : ''}. If they say yes, point them to that button.`;
   }
   await setIdentity(first);
 
@@ -327,7 +342,7 @@ export async function createSession({ signals = {}, page = null, now = new Date(
       identity: { source: session.identity.source, tier: session.identity.tier, via: session.identity.via, customerRef: session.identity.customerRef },
       device: session.device ? (session.device.remembered ? 'remembered' : 'available') : null,
       vh: session.vh ?? null,
-      // Offered to remember on this device (metrics only; the offer itself is the prompt's "Remembering" rule).
+      // Mentioned remembering on this device (metrics only; devices are remembered automatically since Nov 30).
       rememberOffered: session.identity.tier === 'anonymous' && session.device?.remembered === false && /\bremember\b/i.test(used.text),
       injected: session.context.injected.map((x) => x.id),
       used: used.used.map((x) => x.id),

@@ -48,22 +48,23 @@ export function swapFor(orders, ref, fitNotes, handle) {
   return null;
 }
 
+// Her saved size for this kind of product: customers.json sizes are keyed by product kind (top, skort, pant).
+// Also used by the chat's DM greeting (agent/chat.mjs), so the DM page and the store chat pick the same size.
+export function sizedVariant(customer, p) {
+  if (!customer?.sizes || !p?.variants?.length) return null;
+  const hay = `${p.type ?? ''} ${p.title ?? ''} ${p.handle ?? ''}`.toLowerCase();
+  const key = Object.keys(customer.sizes).find((k) => hay.includes(k));
+  if (!key) return null;
+  const norm = (x) => String(x).toLowerCase().replace(/[\s"]/g, '');
+  const want = [customer.sizes[key]].flat().map(norm); // pant sizes are ['27"', 'M'], variant title '27" / M'
+  return p.variants.find((v) => v.available && [want.join('/'), want.at(-1)].includes(norm(v.size))) ?? null;
+}
+
 export function createLinks({ data = loadLinkData(), storeUrl, publicUrl, catalog }) {
   const shortFor = (token) => [...data.byCode].find(([, t]) => t.token === token)?.[0] ?? null;
 
   async function productFor(handle) {
     try { return (await catalog()).get(handle) ?? null; } catch { return null; }
-  }
-
-  // Her saved size for this kind of product: customers.json sizes are keyed by product kind (top, skort, pant).
-  function sizedVariant(customer, p) {
-    if (!customer?.sizes || !p?.variants?.length) return null;
-    const hay = `${p.type ?? ''} ${p.title ?? ''} ${p.handle ?? ''}`.toLowerCase();
-    const key = Object.keys(customer.sizes).find((k) => hay.includes(k));
-    if (!key) return null;
-    const norm = (x) => String(x).toLowerCase().replace(/[\s"]/g, '');
-    const want = [customer.sizes[key]].flat().map(norm); // pant sizes are ['27"', 'M'], variant title '27" / M'
-    return p.variants.find((v) => v.available && [want.join('/'), want.at(-1)].includes(norm(v.size))) ?? null;
   }
 
   async function redirect(code, { add = null } = {}) {
@@ -355,6 +356,7 @@ ${thread}
   });
 })();
 </script>
+<script src="${esc(publicUrl)}/widget/siena-demo.js" data-host="${esc(publicUrl)}" data-act="maya"></script>
 </body></html>`;
   }
 

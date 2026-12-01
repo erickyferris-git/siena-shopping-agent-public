@@ -119,17 +119,21 @@ test('/opener/event accepts known types only', () => withOpenerApp(SHOWN, async 
 // ---------- DM greeting ----------
 const GIFT_DM = { campaign: { code: 'BF25', offer: '25% off full price, through Cyber Monday' } };
 
-test('DM greeting carries the campaign code and fit notes over, never a name or order', () => {
-  const g = dmGreeting({ conversation: GIFT_DM, product: SKORT, hasFitHistory: true });
+test('DM greeting offers the DM product in her size with the DM code, as a card, no chips, never a name', () => {
+  const g = dmGreeting({ conversation: GIFT_DM, product: SKORT, size: 'M', why: 'Runs small, and you swapped to M' });
   assert.equal(g.kind, 'dm_carryover');
-  assert.equal(g.text, 'Picking up from your DM. Your BF25 code is ready to use at checkout (25% off full price, through Cyber Monday). I have your fit notes, so I can pick your size in the Tour Skort.');
-  assert.deepEqual(g.chips, ['What size should I get?', 'What goes with it?', "Where's my order?"]);
+  assert.equal(g.text, 'Following up from your DM: want me to add the Tour Skort - Test in M to your cart with BF25? It comes to $112.50 with the code.');
+  assert.deepEqual([g.item, g.note, g.code, g.chips], ['tour-skort-test:M', 'Runs small, and you swapped to M', 'BF25', []]);
   assert.ok(!/maya|#\d/i.test(g.text));
 });
 
-test('DM greeting without a campaign or fit notes still names the product', () => {
-  const g = dmGreeting({ conversation: { campaign: null }, product: SKORT });
-  assert.equal(g.text, 'Picking up from your DM. Ask me anything about the Tour Skort.');
-  assert.equal(dmGreeting({ product: HAT }).chips[0], 'Tell me about this one');
-  assert.equal(dmGreeting({}).text, 'Picking up from your DM.');
+test('DM greeting: no size asks her to pick one; a sale item gets no code; no campaign, no code', () => {
+  const g = dmGreeting({ conversation: GIFT_DM, product: SKORT });
+  assert.equal(g.text, 'Following up from your DM: want me to add the Tour Skort - Test to your cart with BF25? It comes to $112.50 with the code. Pick your size below.');
+  assert.deepEqual([g.item, g.note], ['tour-skort-test', null]);
+  const sale = dmGreeting({ conversation: GIFT_DM, product: { ...SKORT, price: 99, compareAtPrice: 150 }, size: 'M' });
+  assert.equal(sale.code, null);
+  assert.equal(sale.text, 'Following up from your DM: want me to add the Tour Skort - Test in M to your cart?');
+  assert.equal(dmGreeting({ conversation: { campaign: null }, product: HAT }).text, 'Following up from your DM: want me to add the Rope Hat to your cart?');
+  assert.equal(dmGreeting({}).item, null);
 });

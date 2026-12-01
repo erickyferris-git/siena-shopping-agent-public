@@ -11,7 +11,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const TYPES = { js: 'text/javascript; charset=utf-8', css: 'text/css; charset=utf-8' };
-export const WIDGET_FILES = ['siena-chat.js', 'siena-chat.css'];
+export const WIDGET_FILES = ['siena-chat.js', 'siena-chat.css', 'siena-demo.js']; // siena-demo.js: the demo panel, demo mode only
 
 export function loadWidgetAssets(dir = fileURLToPath(new URL('../widget/', import.meta.url))) {
   const assets = new Map();

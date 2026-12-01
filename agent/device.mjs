@@ -2,10 +2,11 @@
 // and sends it with each new session. It never raises the tier: a device id is not an identity, only a place to keep
 // what this shopper chose to have remembered here.
 //
-// Only after the shopper says yes (tool remember_shopper) does the device get a key, device:<hash>. Fit facts and a few
+// Since Nov 30 every browser gets its key, device:<hash>, at its first chat, with no question (agent/chat.mjs createSession);
+// before that it needed the shopper's yes (tool remember_shopper, kept for older paths). Fit facts and a few
 // interest types are then saved under it and loaded in later sessions on the same browser. The raw id is never stored.
 //
-// devices.jsonl on the runtime disk holds one row per device that said yes: { key, at, sessionId }.
+// devices.jsonl on the runtime disk holds one row per device: { key, at, sessionId, auto } (auto: saved without a yes).
 import { appendFileSync, existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';

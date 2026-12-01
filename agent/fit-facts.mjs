@@ -6,7 +6,7 @@
 //   igsid:<id>       product tier through a DM token whose IG account isn't linked yet
 //   email:<email>    Klaviyo popup-only profile, no customer record (Ricky approved Nov 21)
 //   pending:<hash>   a typed email, save-only: never loaded, moved to a real key once proven (agent/pending.mjs)
-//   device:<hash>    anonymous, but said yes to "remember on this device" (agent/device.mjs). Chosen in chat.mjs, not here.
+//   device:<hash>    anonymous, remembered on this browser automatically (agent/device.mjs). Chosen in chat.mjs, not here.
 // Anonymous shoppers get no key: the map_size result stays in their session history only.
 //
 // One fact per (category, dept): a newer one replaces the older when loaded.

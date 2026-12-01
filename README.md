@@ -40,7 +40,7 @@ The embed loads a 1 KB loader. The widget itself comes from the widget server, s
 
 - **Cart count.** Add to cart uses `/cart/add.js` and fires `cart:refresh`. Themes that don't listen for it leave the header count and cart drawer stale until reload.
 - **Launcher collisions.** The launcher sits fixed at bottom right with the top z-index. That's where Shopify Inbox, cookie banners and other chat widgets sit too.
-- **Password-protected or headless stores.** The app proxy doesn't answer behind the storefront password, and Hydrogen and other headless storefronts have no theme to embed into.
+- **Password-protected or headless stores.** Behind a storefront password the agent only answers once the visitor has entered it (the demo store works this way), so a locked store hides it from shoppers. Hydrogen and other headless storefronts have no theme to embed into.
 - **Brand defaults.** The embed's default title is "Bad Birdie assistant", and `data-host` is fixed in the block. Both are fine for one store but wrong for the next one.
 
 ## Run it
@@ -53,6 +53,7 @@ node --env-file=.env agent/server.mjs           # widget server on :8787
 node --env-file=.env eval/run.mjs               # 61-prompt eval, then node eval/judge.mjs eval/out/<run>
 npm run chat -- --eval maya-01                  # CLI chat as an eval shopper
 node agent/metrics.mjs --demo --html /tmp/report.html   # brand report on synthetic logs
+# Agent of Record: http://localhost:8787/record/demo (synthetic store, no key)
 ```
 
 The widget in `widget/` is served as-is by the server at `/widget/siena-chat.js`, so a `git push` deploys it. The theme embed only ships a small loader.

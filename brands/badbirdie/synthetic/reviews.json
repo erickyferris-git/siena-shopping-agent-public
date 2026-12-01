@@ -1,0 +1,1822 @@
+[
+  {
+    "id": "rv-001",
+    "handle": "active-bad-hat-dark-navy-tender-touch",
+    "title": "Active Bad Hat - Navy/Pink",
+    "productType": "Hat",
+    "customerRef": "c056",
+    "orderName": "#1008",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2025-12-19T06:45:30Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Hannah! Glad the Active Bad Hat is earning its spot in the bag.",
+      "at": "2025-12-19T07:04:20Z"
+    }
+  },
+  {
+    "id": "rv-002",
+    "handle": "cactus-jungle-long-sleeve",
+    "title": "Cactus Jungle Long Sleeve",
+    "productType": "Women's Polo",
+    "customerRef": "c012",
+    "orderName": "#1009",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2025-12-29T00:56:41Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Cactus Jungle Long Sleeve is earning its spot in the bag.",
+      "at": "2025-12-29T01:03:36Z"
+    }
+  },
+  {
+    "id": "rv-003",
+    "handle": "sl-core-polo-legs-for-days-frosty-petal",
+    "title": "Legs For Days - Frosty Petal - Sleeveless",
+    "productType": "Women's Polo",
+    "customerRef": "c012",
+    "orderName": "#1009",
+    "size": "M",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2025-12-24T15:58:25Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Legs For Days is earning its spot in the bag.",
+      "at": "2025-12-24T16:05:37Z"
+    }
+  },
+  {
+    "id": "rv-004",
+    "handle": "ls-core-polo-breaklines-washed-sage",
+    "title": "Breaklines Long Sleeve - Washed Sage",
+    "productType": "Women's Polo",
+    "customerRef": "c007",
+    "orderName": "#1014",
+    "size": "L",
+    "rating": 2,
+    "fit": "true",
+    "themes": [
+      "quality"
+    ],
+    "headline": "Disappointed",
+    "text": "Stitching came loose at the hem after a month.",
+    "createdAt": "2026-01-10T15:45:30Z",
+    "verified": true,
+    "reply": {
+      "by": "ai_then_human",
+      "text": "Sorry about this, Sophia. A teammate has emailed you to make it right with an exchange or refund.",
+      "at": "2026-01-10T18:56:25Z"
+    }
+  },
+  {
+    "id": "rv-005",
+    "handle": "bad-elements-vapor-cooling-hoodie-baby-blue",
+    "title": "Vapor Cooling Hoodie - Baby Blue",
+    "productType": "Hoodie",
+    "customerRef": "c007",
+    "orderName": "#1014",
+    "size": "L",
+    "rating": 4,
+    "fit": "large",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Warm without being bulky, I can still swing in it. A little roomy, size down if you like it fitted.",
+    "createdAt": "2026-01-05T22:21:11Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Sophia! Glad the Vapor Cooling Hoodie is earning its spot in the bag.",
+      "at": "2026-01-05T22:39:25Z"
+    }
+  },
+  {
+    "id": "rv-006",
+    "handle": "ridge-performance-polo-linked-up-prairie-sunset",
+    "title": "Ridge Performance - Linked Up - Prairie Sunset",
+    "productType": "Men's Polo",
+    "customerRef": "c063",
+    "orderName": "#1016",
+    "size": "XL",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Best polo I own. Washes well and holds its shape.",
+    "createdAt": "2026-01-09T08:11:06Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Colin! Glad the Ridge Performance is earning its spot in the bag.",
+      "at": "2026-01-09T08:35:18Z"
+    }
+  },
+  {
+    "id": "rv-007",
+    "handle": "tour-skort-graystone",
+    "title": "Tour Skort - Graystone",
+    "productType": "Women's Skort",
+    "customerRef": "c040",
+    "orderName": "#1017",
+    "size": "S",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "The shorts underneath stay put. Cute and practical. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-01-22T05:27:15Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Nina! Agreed, the Tour Skort runs small, and the size note on the page says to size up.",
+      "at": "2026-01-22T05:50:20Z"
+    }
+  },
+  {
+    "id": "rv-008",
+    "handle": "cheetah-dove",
+    "title": "Cheetah - Dove",
+    "productType": "Women's Polo",
+    "customerRef": "c097",
+    "orderName": "#1022",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Best polo I own. Washes well and holds its shape.",
+    "createdAt": "2026-02-26T00:29:46Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Simone! Glad the Cheetah is earning its spot in the bag.",
+      "at": "2026-02-26T00:41:52Z"
+    }
+  },
+  {
+    "id": "rv-009",
+    "handle": "corp-velocity-quarterzip-classic-blue",
+    "title": "Velocity Quarterzip - Classic Blue",
+    "productType": "Men's Quarterzip",
+    "customerRef": "c025",
+    "orderName": "#1024",
+    "size": "M",
+    "rating": 4,
+    "fit": "large",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Looks great over a polo and packs small. A little roomy, size down if you like it fitted.",
+    "createdAt": "2026-03-01T13:30:51Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Ryan! Glad the Velocity Quarterzip is earning its spot in the bag.",
+      "at": "2026-03-01T13:33:52Z"
+    }
+  },
+  {
+    "id": "rv-010",
+    "handle": "script-twill-dad-hat-black",
+    "title": "Script Twill Dad Hat - Black",
+    "productType": "Hat",
+    "customerRef": "c033",
+    "orderName": "#1025",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Happy with it",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-03-10T06:19:51Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Tessa! Glad the Script Twill Dad Hat is earning its spot in the bag.",
+      "at": "2026-03-10T06:47:32Z"
+    }
+  },
+  {
+    "id": "rv-011",
+    "handle": "cactus-jungle-long-sleeve",
+    "title": "Cactus Jungle Long Sleeve",
+    "productType": "Women's Polo",
+    "customerRef": "c033",
+    "orderName": "#1025",
+    "size": "XL",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round.",
+    "createdAt": "2026-03-04T10:23:56Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Tessa! Glad the Cactus Jungle Long Sleeve is earning its spot in the bag.",
+      "at": "2026-03-04T10:41:48Z"
+    }
+  },
+  {
+    "id": "rv-012",
+    "handle": "cactus-jungle-long-sleeve",
+    "title": "Cactus Jungle Long Sleeve",
+    "productType": "Women's Polo",
+    "customerRef": "elena",
+    "orderName": "#1026",
+    "size": "M",
+    "rating": 3,
+    "fit": null,
+    "themes": [
+      "warmth"
+    ],
+    "headline": "Mixed feelings",
+    "text": "Well made, just too warm for where I live. Returned it unworn.",
+    "createdAt": "2026-03-03T18:40:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Elena. Sorry it was too warm for your weather. Our lighter polos might suit you better.",
+      "at": "2026-03-03T19:05:10Z"
+    }
+  },
+  {
+    "id": "rv-013",
+    "handle": "ridge-performance-polo-dark-navy",
+    "title": "Ridge Performance - Dark Navy",
+    "productType": "Men's Polo",
+    "customerRef": "marcus",
+    "orderName": "#1027",
+    "size": "XL",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-03-19T13:30:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Marcus! Agreed, the Ridge Performance runs small, and the size note on the page says to size up.",
+      "at": "2026-03-19T13:55:05Z"
+    }
+  },
+  {
+    "id": "rv-014",
+    "handle": "sl-core-polo-bad-crossroads-dark-navy",
+    "title": "SL Core Polo - Bad Crossroads - Dark Navy",
+    "productType": "Women's Polo",
+    "customerRef": "priya",
+    "orderName": "#1028",
+    "size": "S",
+    "rating": 4,
+    "fit": "large",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round. A little roomy, size down if you like it fitted.",
+    "createdAt": "2026-03-27T08:45:45Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Priya! Glad the SL Core Polo is earning its spot in the bag.",
+      "at": "2026-03-27T09:05:56Z"
+    }
+  },
+  {
+    "id": "rv-015",
+    "handle": "sl-core-polo-bad-crossroads-dark-navy",
+    "title": "SL Core Polo - Bad Crossroads - Dark Navy",
+    "productType": "Women's Polo",
+    "customerRef": "priya",
+    "orderName": "#1028",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Best polo I own. Washes well and holds its shape.",
+    "createdAt": "2026-03-22T09:31:57Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Priya! Glad the SL Core Polo is earning its spot in the bag.",
+      "at": "2026-03-22T09:50:46Z"
+    }
+  },
+  {
+    "id": "rv-016",
+    "handle": "performance-mock-neck-paint-splatter-3",
+    "title": "Performance Mock Neck - Paint Splatter 3",
+    "productType": "Men's T-Shirt",
+    "customerRef": "c058",
+    "orderName": "#1032",
+    "size": "M",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Exactly as pictured. Would buy again.",
+    "createdAt": "2026-03-29T11:59:38Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Reid! Glad the Performance Mock Neck is earning its spot in the bag.",
+      "at": "2026-03-29T12:19:46Z"
+    }
+  },
+  {
+    "id": "rv-017",
+    "handle": "script-dad-hat-graystone",
+    "title": "Script Dad Hat - Graystone",
+    "productType": "Hat",
+    "customerRef": "c008",
+    "orderName": "#1033",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-03-31T19:05:25Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Liam! Glad the Script Dad Hat is earning its spot in the bag.",
+      "at": "2026-03-31T19:17:28Z"
+    }
+  },
+  {
+    "id": "rv-018",
+    "handle": "at-ease-quarterzip-in-the-loop",
+    "title": "At Ease Quarterzip - In The Loop",
+    "productType": "Women's Quarterzip",
+    "customerRef": "c022",
+    "orderName": "#1034",
+    "size": "L",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Perfect layer for cool mornings, light enough to keep on.",
+    "createdAt": "2026-04-11T06:08:18Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Simone! Glad the At Ease Quarterzip is earning its spot in the bag.",
+      "at": "2026-04-11T06:18:41Z"
+    }
+  },
+  {
+    "id": "rv-019",
+    "handle": "active-bad-hat-black-light-yellow",
+    "title": "Active Bad Hat - Black - Light Yellow",
+    "productType": "Hat",
+    "customerRef": "c026",
+    "orderName": "#1035",
+    "size": "OS",
+    "rating": 3,
+    "fit": null,
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Mixed feelings",
+    "text": "Good shape, doesn't sit too high. The color is duller than the photos.",
+    "createdAt": "2026-04-08T09:36:11Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Paige. We've passed your note on the color to the product team.",
+      "at": "2026-04-08T09:43:03Z"
+    }
+  },
+  {
+    "id": "rv-020",
+    "handle": "tour-skort-frosty-petal",
+    "title": "Tour Skort - Frosty Petal",
+    "productType": "Women's Skort",
+    "customerRef": "c011",
+    "orderName": "#1036",
+    "size": "M",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Pockets that actually hold a ball. Comfortable for 18 holes. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-04-22T16:47:21Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Molly! Agreed, the Tour Skort runs small, and the size note on the page says to size up.",
+      "at": "2026-04-22T17:14:17Z"
+    }
+  },
+  {
+    "id": "rv-021",
+    "handle": "ridge-performance-polo-bad-habits-pale-blue",
+    "title": "Ridge Performance - Bad Habits - Pale Blue",
+    "productType": "Men's Polo",
+    "customerRef": "c019",
+    "orderName": "#1037",
+    "size": "S",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "Breathes well and still looks sharp after the 19th hole. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-04-18T09:44:34Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Mason! Agreed, the Ridge Performance runs small, and the size note on the page says to size up.",
+      "at": "2026-04-18T09:53:35Z"
+    }
+  },
+  {
+    "id": "rv-022",
+    "handle": "bbmb050-702-washed-sage-golf-short-washed-sage",
+    "title": "Golf Short - Washed Sage",
+    "productType": "Men's Shorts",
+    "customerRef": "c028",
+    "orderName": "#1039",
+    "size": "32",
+    "rating": 3,
+    "fit": "true",
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Mixed feelings",
+    "text": "Great quality and fun design. The color is duller than the photos.",
+    "createdAt": "2026-04-22T06:16:24Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Brett. We've passed your note on the color to the product team.",
+      "at": "2026-04-22T06:30:03Z"
+    }
+  },
+  {
+    "id": "rv-023",
+    "handle": "active-hat-asu-black",
+    "title": "Active Hat - Arizona State",
+    "productType": "Hat",
+    "customerRef": "c074",
+    "orderName": "#1045",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Happy with it",
+    "text": "Fits well and the design is a conversation starter.",
+    "createdAt": "2026-04-25T20:08:35Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Lauren! Glad the Active Hat is earning its spot in the bag.",
+      "at": "2026-04-25T20:13:32Z"
+    }
+  },
+  {
+    "id": "rv-024",
+    "handle": "active-bad-hat-black-light-yellow",
+    "title": "Active Bad Hat - Black - Light Yellow",
+    "productType": "Hat",
+    "customerRef": "c043",
+    "orderName": "#1046",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-05-03T08:59:40Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Derek! Glad the Active Bad Hat is earning its spot in the bag.",
+      "at": "2026-05-03T09:23:53Z"
+    }
+  },
+  {
+    "id": "rv-025",
+    "handle": "script-dad-hat-graystone",
+    "title": "Script Dad Hat - Graystone",
+    "productType": "Hat",
+    "customerRef": "c044",
+    "orderName": "#1048",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Fits well and the design is a conversation starter.",
+    "createdAt": "2026-05-03T22:11:55Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Blake! Glad the Script Dad Hat is earning its spot in the bag.",
+      "at": "2026-05-03T22:15:14Z"
+    }
+  },
+  {
+    "id": "rv-026",
+    "handle": "ss-core-polo-ringers-rule-baby-blue",
+    "title": "Ringers Rule - Baby Blue",
+    "productType": "Women's Polo",
+    "customerRef": "maya",
+    "orderName": "#1053",
+    "size": "S",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "Breathes well and still looks sharp after the 19th hole. Runs a bit small for a S. Size up if you're between sizes.",
+    "createdAt": "2026-05-11T09:42:16Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Maya! Agreed, the Ringers Rule runs small, and the size note on the page says to size up.",
+      "at": "2026-05-11T10:05:28Z"
+    }
+  },
+  {
+    "id": "rv-027",
+    "handle": "towel-dark-navy",
+    "title": "Towel - Dark Navy",
+    "productType": "Towel",
+    "customerRef": "c086",
+    "orderName": "#1055",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-05-10T20:25:12Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Ryan! Glad the Towel is earning its spot in the bag.",
+      "at": "2026-05-10T20:37:38Z"
+    }
+  },
+  {
+    "id": "rv-028",
+    "handle": "performance-mock-neck-paint-splatter-3-navy",
+    "title": "Performance  Mock Neck - Paint Splatter 3 - Navy",
+    "productType": "Men's T-Shirt",
+    "customerRef": "c013",
+    "orderName": "#1056",
+    "size": "XXL",
+    "rating": 3,
+    "fit": null,
+    "themes": [
+      "comfort",
+      "fabric"
+    ],
+    "headline": "Close",
+    "text": "Great quality and fun design. Wish the fabric was a bit thicker.",
+    "createdAt": "2026-05-21T13:22:20Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Jared. We've passed your note on the fabric to the product team.",
+      "at": "2026-05-21T13:35:29Z"
+    }
+  },
+  {
+    "id": "rv-029",
+    "handle": "velocity-quarterzip-mini-stripe",
+    "title": "Velocity Quarterzip - Double Stripe",
+    "productType": "Women's Quarterzip",
+    "customerRef": "c038",
+    "orderName": "#1057",
+    "size": "XS",
+    "rating": 2,
+    "fit": "small",
+    "themes": [
+      "fit"
+    ],
+    "headline": "Not for me",
+    "text": "Ran small through the chest and shoulders. I usually wear a XS and had to send it back. Would size up.",
+    "createdAt": "2026-05-09T21:37:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai_then_human",
+      "text": "Sorry about this, Sophia. A teammate has emailed you to make it right with an exchange or refund.",
+      "at": "2026-05-10T00:33:38Z"
+    }
+  },
+  {
+    "id": "rv-030",
+    "handle": "at-ease-quarterzip-arizona-blue",
+    "title": "At Ease Quarterzip - Arizona",
+    "productType": "Women's Quarterzip",
+    "customerRef": "c038",
+    "orderName": "#1057",
+    "size": "XS",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Looks great over a polo and packs small.",
+    "createdAt": "2026-05-22T10:58:03Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Sophia! Glad the At Ease Quarterzip is earning its spot in the bag.",
+      "at": "2026-05-22T11:21:50Z"
+    }
+  },
+  {
+    "id": "rv-031",
+    "handle": "cheetah-dove",
+    "title": "Cheetah - Dove",
+    "productType": "Women's Polo",
+    "customerRef": "c012",
+    "orderName": "#1059",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2026-05-18T03:52:50Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Cheetah is earning its spot in the bag.",
+      "at": "2026-05-18T04:18:01Z"
+    }
+  },
+  {
+    "id": "rv-032",
+    "handle": "hybrid-golf-jogger-graphite",
+    "title": "Hybrid Golf Jogger - Graphite",
+    "productType": "Men's Pants",
+    "customerRef": "c010",
+    "orderName": "#1060",
+    "size": "32",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Stretchy and doesn't wrinkle in the cart. Runs a bit small for a 32. Size up if you're between sizes.",
+    "createdAt": "2026-05-17T02:10:16Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Jared! Good to know it runs small. We've passed that to the product team.",
+      "at": "2026-05-17T02:32:38Z"
+    }
+  },
+  {
+    "id": "rv-033",
+    "handle": "ss-core-polo-ringers-rule-baby-blue",
+    "title": "Ringers Rule - Baby Blue",
+    "productType": "Women's Polo",
+    "customerRef": "c069",
+    "orderName": "#1061",
+    "size": "XS",
+    "rating": 3,
+    "fit": "true",
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Close",
+    "text": "Breathes well and still looks sharp after the 19th hole. The color is duller than the photos.",
+    "createdAt": "2026-05-27T19:32:08Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Jenna. We've passed your note on the color to the product team.",
+      "at": "2026-05-27T19:56:47Z"
+    }
+  },
+  {
+    "id": "rv-034",
+    "handle": "youth-polo-salt-shaker-pink-sleeveless",
+    "title": "Youth Polo - Salt Shaker - Pink Sleeveless",
+    "productType": "Youth Polo",
+    "customerRef": "c069",
+    "orderName": "#1061",
+    "size": "12/13",
+    "rating": 3,
+    "fit": "true",
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Good, not great",
+    "text": "Best polo I own. Washes well and holds its shape. The color is duller than the photos.",
+    "createdAt": "2026-05-19T17:36:18Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Jenna. We've passed your note on the color to the product team.",
+      "at": "2026-05-19T17:50:13Z"
+    }
+  },
+  {
+    "id": "rv-035",
+    "handle": "core-polo-hey-bartender-brilliant-white",
+    "title": "Hey Bartender - Brilliant White",
+    "productType": "Men's Polo",
+    "customerRef": "c008",
+    "orderName": "#1063",
+    "size": "M",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "Breathes well and still looks sharp after the 19th hole. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-05-22T04:55:36Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Liam! Agreed, the Hey Bartender runs small, and the size note on the page says to size up.",
+      "at": "2026-05-22T05:17:09Z"
+    }
+  },
+  {
+    "id": "rv-036",
+    "handle": "ss-core-polo-ringers-rule-baby-blue",
+    "title": "Ringers Rule - Baby Blue",
+    "productType": "Women's Polo",
+    "customerRef": "priya",
+    "orderName": "#1065",
+    "size": "S",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round.",
+    "createdAt": "2026-05-28T23:53:56Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Priya! Glad the Ringers Rule is earning its spot in the bag.",
+      "at": "2026-05-29T00:13:28Z"
+    }
+  },
+  {
+    "id": "rv-037",
+    "handle": "core-polo-cheetah-blue-mirage",
+    "title": "Cheetah - Blue Mirage",
+    "productType": "Men's Polo",
+    "customerRef": "c034",
+    "orderName": "#1067",
+    "size": "L",
+    "rating": 3,
+    "fit": "large",
+    "themes": [
+      "fit"
+    ],
+    "headline": "Good, not great",
+    "text": "Nice fabric but it runs big. My usual L was boxy, so I returned it.",
+    "createdAt": "2026-05-28T16:34:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Kenji. The Cheetah runs a little big, so sizing down usually fixes it. Exchanges are free within 30 days.",
+      "at": "2026-05-28T16:44:48Z"
+    }
+  },
+  {
+    "id": "rv-038",
+    "handle": "stay-bad-socks-dark-navy",
+    "title": "Stay Bad Quarter Socks - Dark Navy",
+    "productType": "Socks",
+    "customerRef": "marcus",
+    "orderName": "#1068",
+    "size": "L/XL",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Exactly as pictured. Would buy again.",
+    "createdAt": "2026-06-10T16:25:06Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Marcus! Glad the Stay Bad Quarter Socks is earning its spot in the bag.",
+      "at": "2026-06-10T16:28:59Z"
+    }
+  },
+  {
+    "id": "rv-039",
+    "handle": "core-polo-cheetah-blue-mirage",
+    "title": "Cheetah - Blue Mirage",
+    "productType": "Men's Polo",
+    "customerRef": "c090",
+    "orderName": "#1069",
+    "size": "M",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Best polo I own. Washes well and holds its shape. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-06-10T06:28:10Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Nate! Agreed, the Cheetah runs small, and the size note on the page says to size up.",
+      "at": "2026-06-10T06:40:00Z"
+    }
+  },
+  {
+    "id": "rv-040",
+    "handle": "golf-short-dark-navy",
+    "title": "Golf Short - Dark Navy",
+    "productType": "Men's Shorts",
+    "customerRef": "c031",
+    "orderName": "#1074",
+    "size": "34",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-06-18T19:53:23Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Nate! Glad the Golf Short is earning its spot in the bag.",
+      "at": "2026-06-18T20:08:07Z"
+    }
+  },
+  {
+    "id": "rv-041",
+    "handle": "hybrid-golf-jogger-plum-wine",
+    "title": "Hybrid Golf Jogger - Plum",
+    "productType": "Men's Pants",
+    "customerRef": "c076",
+    "orderName": "#1078",
+    "size": "30",
+    "rating": 2,
+    "fit": "true",
+    "themes": [
+      "quality"
+    ],
+    "headline": "Not for me",
+    "text": "The print started cracking after a few washes.",
+    "createdAt": "2026-06-25T21:45:54Z",
+    "verified": true,
+    "reply": {
+      "by": "ai_then_human",
+      "text": "Sorry about this, Wes. A teammate has emailed you to make it right with an exchange or refund.",
+      "at": "2026-06-25T23:14:49Z"
+    }
+  },
+  {
+    "id": "rv-042",
+    "handle": "script-twill-dad-hat-brilliant-white",
+    "title": "Script Twill Dad Hat - Brilliant White",
+    "productType": "Hat",
+    "customerRef": "c020",
+    "orderName": "#1081",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-06-26T19:22:36Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Jordan! Glad the Script Twill Dad Hat is earning its spot in the bag.",
+      "at": "2026-06-26T19:43:45Z"
+    }
+  },
+  {
+    "id": "rv-043",
+    "handle": "tour-skort-frosty-petal",
+    "title": "Tour Skort - Frosty Petal",
+    "productType": "Women's Skort",
+    "customerRef": "maya",
+    "orderName": "#1082",
+    "size": "S",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "fit",
+      "color"
+    ],
+    "headline": "Obsessed with the color",
+    "text": "The Frosty Petal color is perfect, but it runs small in the waist. I swapped my S for an M and it fits great now.",
+    "createdAt": "2026-06-30T22:12:57Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Maya! Agreed, the Tour Skort runs small, and the size note on the page says to size up.",
+      "at": "2026-06-30T22:25:11Z"
+    }
+  },
+  {
+    "id": "rv-044",
+    "handle": "sl-core-stripe-right-frosty-petal",
+    "title": "Stripe Right - Frosty Petal - Sleeveless",
+    "productType": "Women's Polo",
+    "customerRef": "maya",
+    "orderName": "#1082",
+    "size": "S",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Great, one note",
+    "text": "Best polo I own. Washes well and holds its shape. Runs a bit small for a S. Size up if you're between sizes.",
+    "createdAt": "2026-06-23T15:32:49Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Maya! Agreed, the Stripe Right runs small, and the size note on the page says to size up.",
+      "at": "2026-06-23T15:41:28Z"
+    }
+  },
+  {
+    "id": "rv-045",
+    "handle": "active-hat-asu-black",
+    "title": "Active Hat - Arizona State",
+    "productType": "Hat",
+    "customerRef": "c091",
+    "orderName": "#1089",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Fits well and the design is a conversation starter.",
+    "createdAt": "2026-07-15T16:00:49Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Brooke! Glad the Active Hat is earning its spot in the bag.",
+      "at": "2026-07-15T16:28:45Z"
+    }
+  },
+  {
+    "id": "rv-046",
+    "handle": "hybrid-golf-jogger-graphite",
+    "title": "Hybrid Golf Jogger - Graphite",
+    "productType": "Men's Pants",
+    "customerRef": "c065",
+    "orderName": "#1091",
+    "size": "36",
+    "rating": 3,
+    "fit": "true",
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Close",
+    "text": "Fit is clean and the waist has some give. The color is duller than the photos.",
+    "createdAt": "2026-07-05T22:11:02Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Austin. We've passed your note on the color to the product team.",
+      "at": "2026-07-05T22:32:41Z"
+    }
+  },
+  {
+    "id": "rv-047",
+    "handle": "ridge-performance-polo-wave-runner-black",
+    "title": "Ridge Performance - Wave Runner - Black",
+    "productType": "Men's Polo",
+    "customerRef": "c006",
+    "orderName": "#1093",
+    "size": "L",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Happy with it",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-07-16T18:13:09Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Reid! Agreed, the Ridge Performance runs small, and the size note on the page says to size up.",
+      "at": "2026-07-16T18:36:35Z"
+    }
+  },
+  {
+    "id": "rv-048",
+    "handle": "sl-core-polo-desert-club-needed",
+    "title": "Desert Club Needed - Sleeveless",
+    "productType": "Women's Polo",
+    "customerRef": "c064",
+    "orderName": "#1095",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2026-07-18T18:50:32Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Carmen! Glad the Desert Club Needed is earning its spot in the bag.",
+      "at": "2026-07-18T18:58:42Z"
+    }
+  },
+  {
+    "id": "rv-049",
+    "handle": "towel-dark-navy",
+    "title": "Towel - Dark Navy",
+    "productType": "Towel",
+    "customerRef": "c064",
+    "orderName": "#1095",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-07-14T22:38:41Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Carmen! Glad the Towel is earning its spot in the bag.",
+      "at": "2026-07-14T23:05:18Z"
+    }
+  },
+  {
+    "id": "rv-050",
+    "handle": "pique-performance-polo-dust-devil",
+    "title": "Pique Performance - Dust Devil",
+    "productType": "Men's Polo",
+    "customerRef": "marcus",
+    "orderName": "#1096",
+    "size": "XL",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Really good",
+    "text": "Best polo I own. Washes well and holds its shape. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-07-16T00:08:24Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Marcus! Agreed, the Pique Performance runs small, and the size note on the page says to size up.",
+      "at": "2026-07-16T00:34:04Z"
+    }
+  },
+  {
+    "id": "rv-051",
+    "handle": "birdie-block-hat-viper-white",
+    "title": "Birdie Block Hat - Viper - White",
+    "productType": "Hat",
+    "customerRef": "c079",
+    "orderName": "#1098",
+    "size": "OS",
+    "rating": 3,
+    "fit": "large",
+    "themes": [
+      "fit"
+    ],
+    "headline": "Good, not great",
+    "text": "Nice fabric but it sits loose, even on the tightest setting. Returned it.",
+    "createdAt": "2026-07-18T23:08:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Evan. The Birdie Block Hat runs a little big, so sizing down usually fixes it. Exchanges are free within 30 days.",
+      "at": "2026-07-18T23:24:48Z"
+    }
+  },
+  {
+    "id": "rv-052",
+    "handle": "at-ease-quarterzip-arizona-blue",
+    "title": "At Ease Quarterzip - Arizona",
+    "productType": "Women's Quarterzip",
+    "customerRef": "c088",
+    "orderName": "#1099",
+    "size": "L",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Perfect layer for cool mornings, light enough to keep on.",
+    "createdAt": "2026-07-28T09:10:58Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Imani! Glad the At Ease Quarterzip is earning its spot in the bag.",
+      "at": "2026-07-28T09:30:08Z"
+    }
+  },
+  {
+    "id": "rv-053",
+    "handle": "stay-bad-socks-dark-navy",
+    "title": "Stay Bad Quarter Socks - Dark Navy",
+    "productType": "Socks",
+    "customerRef": "c012",
+    "orderName": "#1101",
+    "size": "S/M",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-08-04T19:22:41Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Stay Bad Quarter Socks is earning its spot in the bag.",
+      "at": "2026-08-04T19:28:32Z"
+    }
+  },
+  {
+    "id": "rv-054",
+    "handle": "waffle-hoodie-black",
+    "title": "Waffle Hoodie - Black",
+    "productType": "Hoodie",
+    "customerRef": "c012",
+    "orderName": "#1101",
+    "size": "M",
+    "rating": 4,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Great, one note",
+    "text": "My go-to for early tee times. Runs a bit small for a M. Size up if you're between sizes.",
+    "createdAt": "2026-07-25T16:11:50Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Agreed, the Waffle Hoodie runs small, and the size note on the page says to size up.",
+      "at": "2026-07-25T16:17:05Z"
+    }
+  },
+  {
+    "id": "rv-055",
+    "handle": "bbmb050-067-black-golf-short-black",
+    "title": "Golf Short - Black",
+    "productType": "Men's Shorts",
+    "customerRef": "c087",
+    "orderName": "#1102",
+    "size": "36",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Great, one note",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-08-07T07:38:25Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Drew! Glad the Golf Short is earning its spot in the bag.",
+      "at": "2026-08-07T07:46:37Z"
+    }
+  },
+  {
+    "id": "rv-056",
+    "handle": "towel-dark-navy",
+    "title": "Towel - Dark Navy",
+    "productType": "Towel",
+    "customerRef": "c031",
+    "orderName": "#1103",
+    "size": "OS",
+    "rating": 3,
+    "fit": null,
+    "themes": [
+      "size"
+    ],
+    "headline": "Good, not great",
+    "text": "Smaller than it looks in the photos. Sent it back.",
+    "createdAt": "2026-07-29T16:30:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Nate. We've passed your note on the size to the product team.",
+      "at": "2026-07-29T16:45:43Z"
+    }
+  },
+  {
+    "id": "rv-057",
+    "handle": "ss-core-polo-ringers-rule-baby-blue",
+    "title": "Ringers Rule - Baby Blue",
+    "productType": "Women's Polo",
+    "customerRef": "c012",
+    "orderName": "#1105",
+    "size": "M",
+    "rating": 5,
+    "fit": "large",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Worth it",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round. A little roomy, size down if you like it fitted.",
+    "createdAt": "2026-08-12T17:14:14Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Ringers Rule is earning its spot in the bag.",
+      "at": "2026-08-12T17:24:35Z"
+    }
+  },
+  {
+    "id": "rv-058",
+    "handle": "golf-short-fig",
+    "title": "Golf Short - Fig",
+    "productType": "Men's Shorts",
+    "customerRef": "c073",
+    "orderName": "#1106",
+    "size": "32",
+    "rating": 2,
+    "fit": "small",
+    "themes": [
+      "fit"
+    ],
+    "headline": "Disappointed",
+    "text": "Ran small through the waist. I usually wear a 32 and had to send it back. Would size up.",
+    "createdAt": "2026-08-08T19:01:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai_then_human",
+      "text": "Sorry about this, Owen. A teammate has emailed you to make it right with an exchange or refund.",
+      "at": "2026-08-08T19:53:44Z"
+    }
+  },
+  {
+    "id": "rv-059",
+    "handle": "active-hat-asu-black",
+    "title": "Active Hat - Arizona State",
+    "productType": "Hat",
+    "customerRef": "c007",
+    "orderName": "#1108",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Great, one note",
+    "text": "Fits well and the design is a conversation starter.",
+    "createdAt": "2026-08-27T00:19:50Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Sophia! Glad the Active Hat is earning its spot in the bag.",
+      "at": "2026-08-27T00:41:15Z"
+    }
+  },
+  {
+    "id": "rv-060",
+    "handle": "birdie-snapback-dark-navy-tender-touch",
+    "title": "Birdie Snapback - Navy/Pink",
+    "productType": "Hat",
+    "customerRef": "c051",
+    "orderName": "#1110",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "New favorite",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-08-30T15:17:27Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Megan! Glad the Birdie Snapback is earning its spot in the bag.",
+      "at": "2026-08-30T15:38:52Z"
+    }
+  },
+  {
+    "id": "rv-061",
+    "handle": "birdie-snapback-dark-navy-tender-touch",
+    "title": "Birdie Snapback - Navy/Pink",
+    "productType": "Hat",
+    "customerRef": "c070",
+    "orderName": "#1111",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Fits well and the design is a conversation starter.",
+    "createdAt": "2026-09-01T04:04:57Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Wes! Glad the Birdie Snapback is earning its spot in the bag.",
+      "at": "2026-09-01T04:24:19Z"
+    }
+  },
+  {
+    "id": "rv-062",
+    "handle": "active-bad-hat-black-light-yellow",
+    "title": "Active Bad Hat - Black - Light Yellow",
+    "productType": "Hat",
+    "customerRef": "c012",
+    "orderName": "#1116",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Happy with it",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-09-11T07:14:49Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Morgan! Glad the Active Bad Hat is earning its spot in the bag.",
+      "at": "2026-09-11T07:37:42Z"
+    }
+  },
+  {
+    "id": "rv-063",
+    "handle": "towel-dark-navy",
+    "title": "Towel - Dark Navy",
+    "productType": "Towel",
+    "customerRef": "c007",
+    "orderName": "#1118",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Buying another color",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-09-08T11:03:02Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Sophia! Glad the Towel is earning its spot in the bag.",
+      "at": "2026-09-08T11:14:24Z"
+    }
+  },
+  {
+    "id": "rv-064",
+    "handle": "birdie-snapback-dark-navy-tender-touch",
+    "title": "Birdie Snapback - Navy/Pink",
+    "productType": "Hat",
+    "customerRef": "c046",
+    "orderName": "#1120",
+    "size": "OS",
+    "rating": 4,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Really good",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-09-12T19:45:14Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Andre! Glad the Birdie Snapback is earning its spot in the bag.",
+      "at": "2026-09-12T20:12:44Z"
+    }
+  },
+  {
+    "id": "rv-065",
+    "handle": "bbmb050-702-washed-sage-golf-short-washed-sage",
+    "title": "Golf Short - Washed Sage",
+    "productType": "Men's Shorts",
+    "customerRef": "c015",
+    "orderName": "#1123",
+    "size": "36",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Exactly as pictured. Would buy again.",
+    "createdAt": "2026-09-18T18:03:27Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Hector! Glad the Golf Short is earning its spot in the bag.",
+      "at": "2026-09-18T18:30:28Z"
+    }
+  },
+  {
+    "id": "rv-066",
+    "handle": "sl-core-polo-legs-for-days-frosty-petal",
+    "title": "Legs For Days - Frosty Petal - Sleeveless",
+    "productType": "Women's Polo",
+    "customerRef": "c092",
+    "orderName": "#1126",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2026-10-03T17:08:52Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Paige! Glad the Legs For Days is earning its spot in the bag.",
+      "at": "2026-10-03T17:18:47Z"
+    }
+  },
+  {
+    "id": "rv-067",
+    "handle": "birdie-rope-hat-bad-habits-never-die-black",
+    "title": "Birdie Rope Hat - Bad Habits Never Die",
+    "productType": "Hat",
+    "customerRef": "c092",
+    "orderName": "#1126",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-09-28T09:29:27Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Paige! Glad the Birdie Rope Hat is earning its spot in the bag.",
+      "at": "2026-09-28T09:33:05Z"
+    }
+  },
+  {
+    "id": "rv-068",
+    "handle": "core-polo-hey-bartender-baby-blue",
+    "title": "Hey Bartender - Baby Blue",
+    "productType": "Men's Polo",
+    "customerRef": "c025",
+    "orderName": "#1130",
+    "size": "M",
+    "rating": 2,
+    "fit": null,
+    "themes": [
+      "color"
+    ],
+    "headline": "Disappointed",
+    "text": "The color is much darker than the photos. Quality seems fine but I returned it.",
+    "createdAt": "2026-09-26T20:53:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai_then_human",
+      "text": "Sorry about this, Ryan. A teammate has emailed you to make it right with an exchange or refund.",
+      "at": "2026-09-26T22:41:23Z"
+    }
+  },
+  {
+    "id": "rv-069",
+    "handle": "script-twill-dad-hat-dark-navy",
+    "title": "Script Twill Dad Hat - Dark Navy",
+    "productType": "Hat",
+    "customerRef": "c089",
+    "orderName": "#1135",
+    "size": "OS",
+    "rating": 3,
+    "fit": "small",
+    "themes": [
+      "fit"
+    ],
+    "headline": "Close",
+    "text": "Sits too tight even on the loosest setting. Had to send it back.",
+    "createdAt": "2026-10-03T16:59:00Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Natalie. The Script Twill Dad Hat runs small, so sizing up one usually fixes it. Exchanges are free within 30 days.",
+      "at": "2026-10-03T17:08:13Z"
+    }
+  },
+  {
+    "id": "rv-070",
+    "handle": "script-twill-dad-hat-black",
+    "title": "Script Twill Dad Hat - Black",
+    "productType": "Hat",
+    "customerRef": "c021",
+    "orderName": "#1136",
+    "size": "OS",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Good shape, doesn't sit too high.",
+    "createdAt": "2026-10-06T13:24:33Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Leah! Glad the Script Twill Dad Hat is earning its spot in the bag.",
+      "at": "2026-10-06T13:50:56Z"
+    }
+  },
+  {
+    "id": "rv-071",
+    "handle": "cactus-jungle-long-sleeve",
+    "title": "Cactus Jungle Long Sleeve",
+    "productType": "Women's Polo",
+    "customerRef": "c021",
+    "orderName": "#1136",
+    "size": "S",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Happy with it",
+    "text": "Breathes well and still looks sharp after the 19th hole.",
+    "createdAt": "2026-10-16T23:52:41Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Leah! Glad the Cactus Jungle Long Sleeve is earning its spot in the bag.",
+      "at": "2026-10-17T00:00:04Z"
+    }
+  },
+  {
+    "id": "rv-072",
+    "handle": "core-polo-cheetah-blue-mirage",
+    "title": "Cheetah - Blue Mirage",
+    "productType": "Men's Polo",
+    "customerRef": "c029",
+    "orderName": "#1137",
+    "size": "L",
+    "rating": 3,
+    "fit": "true",
+    "themes": [
+      "comfort",
+      "color"
+    ],
+    "headline": "Close",
+    "text": "Breathes well and still looks sharp after the 19th hole. The color is duller than the photos.",
+    "createdAt": "2026-10-07T11:07:02Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Brett. We've passed your note on the color to the product team.",
+      "at": "2026-10-07T11:34:42Z"
+    }
+  },
+  {
+    "id": "rv-073",
+    "handle": "mid-crew-birdie-sock-dark-forest",
+    "title": "Mid Crew Birdie Sock - Dark Forest",
+    "productType": "Socks",
+    "customerRef": "c042",
+    "orderName": "#1142",
+    "size": "S/M",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Great quality and fun design.",
+    "createdAt": "2026-10-21T22:20:30Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Kayla! Glad the Mid Crew Birdie Sock is earning its spot in the bag.",
+      "at": "2026-10-21T22:43:42Z"
+    }
+  },
+  {
+    "id": "rv-074",
+    "handle": "golf-pant-30-inseam-iron",
+    "title": "Golf Pant - Iron",
+    "productType": "Men's Pants",
+    "customerRef": "c010",
+    "orderName": "#1144",
+    "size": "30\" / 32",
+    "rating": 4,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Great, one note",
+    "text": "Fit is clean and the waist has some give.",
+    "createdAt": "2026-11-02T11:01:57Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Jared! Glad the Golf Pant is earning its spot in the bag.",
+      "at": "2026-11-02T11:25:45Z"
+    }
+  },
+  {
+    "id": "rv-075",
+    "handle": "waffle-hoodie-black",
+    "title": "Waffle Hoodie - Black",
+    "productType": "Hoodie",
+    "customerRef": "c011",
+    "orderName": "#1146",
+    "size": "M",
+    "rating": 5,
+    "fit": "true",
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Love it",
+    "text": "Warm without being bulky, I can still swing in it.",
+    "createdAt": "2026-11-08T21:32:11Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Molly! Glad the Waffle Hoodie is earning its spot in the bag.",
+      "at": "2026-11-08T21:51:32Z"
+    }
+  },
+  {
+    "id": "rv-076",
+    "handle": "stay-bad-mid-crew-socks-white",
+    "title": "Script Mid Crew Socks - White",
+    "productType": "Socks",
+    "customerRef": "c023",
+    "orderName": "#1149",
+    "size": "S/M",
+    "rating": 5,
+    "fit": null,
+    "themes": [
+      "comfort"
+    ],
+    "headline": "Worth it",
+    "text": "Exactly as pictured. Would buy again.",
+    "createdAt": "2026-11-15T20:32:16Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Leah! Glad the Script Mid Crew Socks is earning its spot in the bag.",
+      "at": "2026-11-15T20:59:24Z"
+    }
+  },
+  {
+    "id": "rv-077",
+    "handle": "core-polo-poetic-justice-alexandrite",
+    "title": "Poetic Justice - Teal",
+    "productType": "Men's Polo",
+    "customerRef": "c010",
+    "orderName": "#1151",
+    "size": "XL",
+    "rating": 3,
+    "fit": "small",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Good, not great",
+    "text": "Soft, doesn't cling on hot days, and the print gets comments every round. Runs small, like the size note says. Size up one.",
+    "createdAt": "2026-11-09T02:44:59Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks for the honest review, Jared. The Poetic Justice runs small, so sizing up one usually fixes it. Exchanges are free within 30 days.",
+      "at": "2026-11-09T03:05:57Z"
+    }
+  },
+  {
+    "id": "rv-078",
+    "handle": "velocity-hoodie-light-clay",
+    "title": "Velocity Hoodie - Light Clay",
+    "productType": "Hoodie",
+    "customerRef": "c010",
+    "orderName": "#1151",
+    "size": "XL",
+    "rating": 5,
+    "fit": "large",
+    "themes": [
+      "comfort",
+      "fit"
+    ],
+    "headline": "Buying another color",
+    "text": "Warm without being bulky, I can still swing in it. A little roomy, size down if you like it fitted.",
+    "createdAt": "2026-11-15T21:26:56Z",
+    "verified": true,
+    "reply": {
+      "by": "ai",
+      "text": "Thanks, Jared! Glad the Velocity Hoodie is earning its spot in the bag.",
+      "at": "2026-11-15T21:44:02Z"
+    }
+  }
+]

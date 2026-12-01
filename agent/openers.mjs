@@ -59,20 +59,25 @@ export function pickOpener({ identity, product, fitFacts = [], hasFitHistory = f
   return { kind: 'size_help', text: "Not sure on size? Tell me what you wear in another brand and I'll pick yours.", chips: ['What size should I get?'] };
 }
 
-// The chat's first line when the shopper arrives from a DM link (the widget opens the panel straight away, so this
-// stands in for the default greeting). Plain code from the DM conversation the token came from: the campaign code and
-// offer it sent, and whether we hold her fit notes. Never a name or an order: a forwarded link gets the same line.
-// conversation: the DM conversation carrying the token (may be null); product: the link's product (may be null).
-export function dmGreeting({ conversation = null, product = null, hasFitHistory = false } = {}) {
+// The chat's first turn when the shopper arrives from a DM link (the widget opens the panel straight away, so this
+// stands in for the default greeting): an offer to add the DM's product to the cart with the DM's code, and that
+// product as a card with her size picked. Plain code, no model call. Never a name or an order: a forwarded link gets
+// the same line (the size is the token owner's, which is what the DM itself showed).
+// conversation: the DM conversation carrying the token (may be null); product: the link's product (may be null);
+// size: her size in it when known and in stock; why: the card's reason for that size.
+// -> { kind, text, item: 'handle:size' | 'handle' | null, note, code, chips: [] }
+export function dmGreeting({ conversation = null, product = null, size = null, why = null } = {}) {
   const camp = conversation?.campaign ?? null;
-  const sized = !!productCategory(product);
-  const line = (product?.title ?? '').split(' - ')[0];
-  const parts = ['Picking up from your DM.'];
-  if (camp?.code) parts.push(`Your ${camp.code} code is ready to use at checkout${camp.offer ? ` (${camp.offer})` : ''}.`);
-  if (sized && hasFitHistory) parts.push(`I have your fit notes, so I can pick your size in the ${line}.`);
-  else if (line) parts.push(`Ask me anything about the ${line}.`);
-  const chips = [sized ? 'What size should I get?' : product ? 'Tell me about this one' : null, product ? 'What goes with it?' : 'Help me find a gift', "Where's my order?"].filter(Boolean);
-  return { kind: 'dm_carryover', text: parts.join(' '), chips };
+  if (!product) return { kind: 'dm_carryover', text: 'Following up from your DM. How can I help?', item: null, note: null, code: null, chips: [] };
+  // A code only for full-price items: store codes don't apply to sale items.
+  const code = camp?.code && !(product.compareAtPrice > product.price) ? camp.code : null;
+  const pct = Number(String(camp?.offer ?? '').match(/(\d+)\s*%/)?.[1] ?? 0);
+  const money = (n) => `$${(Math.round(n * 100) / 100).toFixed(n % 1 ? 2 : 0)}`;
+  const what = `the ${product.title}${size ? ` in ${size}` : ''}`;
+  const parts = [`Following up from your DM: want me to add ${what} to your cart${code ? ` with ${code}` : ''}?`];
+  if (code && pct && product.price) parts.push(`It comes to ${money(product.price * (1 - pct / 100))} with the code.`);
+  if (!size && productCategory(product)) parts.push('Pick your size below.');
+  return { kind: 'dm_carryover', text: parts.join(' '), item: size ? `${product.handle}:${size}` : product.handle, note: size ? why : null, code, chips: [] };
 }
 
 export function openerHeldOut(deviceId, pct = OPENER_HOLDOUT_PCT) {

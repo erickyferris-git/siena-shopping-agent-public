@@ -31,6 +31,7 @@
 //                  chat, says which group placed it (agent/experiment.mjs).
 // Outside the proxy: GET /widget/siena-chat.js|css (the widget itself; the extension only ships a loader, see
 // agent/widget-assets.mjs), GET /p/<code> (DM short link) and GET /demo/<ref> (simulated DM page), see agent/links.mjs.
+// GET /demo-steps -> the demo guide's acts and steps for the store's demo panel (agent/demo-steps.mjs, widget/siena-demo.js).
 // GET /admin/metrics?key=&days=7|14|28&since=&until=&window=bf&data=demo&format=html  -> metrics read-out (agent/metrics.mjs). Needs SIENA_ADMIN_KEY;
 // days counts back from now (from the end of the demo data with data=demo); since/until override it. window=bf is
 // Black Friday to Cyber Monday (Nov 27 to Nov 30 ET) and overrides both. data=demo reads the synthetic logs from
@@ -47,7 +48,7 @@ import { verifyProxy } from './proxy-auth.mjs';
 import { buildCards, buildOrderCards } from './cards.mjs';
 import { serveWidgetAsset } from './widget-assets.mjs';
 import { convRef } from './runtime.mjs';
-import { BF_WINDOW } from './metrics.mjs';
+import { RANGES } from './record.mjs';
 import { DEVICE_ID } from './device.mjs';
 import { effectiveSettings, agentGroup } from './settings.mjs';
 import { logId } from './history.mjs';
@@ -76,8 +77,9 @@ export const keyMatches = (given, want) => !!want && !!given && timingSafeEqual(
 
 // deps: { secret, makeSession(opts) -> session, clock() -> Date, model?, log?, cardCatalog?() -> Map, links?, opener?(args) -> result,
 //         adminKey?, metrics?({ since, until }) -> report, metricsHtml?(report) -> string, widgetAssets? (loadWidgetAssets()),
-//         settings? (agent/settings.mjs store; without one nobody is held out), coverage? (plan coverage %, default 100) }
-export function createApp({ secret, makeSession, clock, model, log = () => {}, cardCatalog = async () => new Map(), links = null, adminKey = null, metrics = null, metricsHtml = null, widgetAssets = null, opener = null, settings = null, coverage = 100, outbox = null }) {
+//         settings? (agent/settings.mjs store; without one nobody is held out), coverage? (plan coverage %, default 100),
+//         demoSteps?() -> { acts } (agent/demo-steps.mjs) }
+export function createApp({ secret, makeSession, clock, model, log = () => {}, cardCatalog = async () => new Map(), links = null, adminKey = null, metrics = null, metricsHtml = null, record = null, ask = null, widgetAssets = null, opener = null, settings = null, coverage = 100, outbox = null, demoSteps = null }) {
   const current = () => (settings ? effectiveSettings(settings.get(), coverage) : { effectiveHoldoutPct: 0, openerHoldoutPct: 0 });
   const groupOf = (deviceId, dm) => agentGroup({ deviceId, dm, holdoutPct: current().effectiveHoldoutPct });
   const sessions = new Map(); // sessionId -> { session, customerId, createdAt, lastAt, turns: Map, busy }
@@ -87,6 +89,21 @@ export function createApp({ secret, makeSession, clock, model, log = () => {}, c
   const sweep = () => {
     const cut = Date.now() - LIMITS.sessionTtlMs;
     for (const [k, s] of sessions) if (s.lastAt < cut) sessions.delete(k);
+  };
+
+  // Ask Siena limits: 12 questions per visitor per 10 minutes, 400 a day across everyone.
+  const ASK_LIMIT = { perIp: 12, windowMs: 10 * 60 * 1000, perDay: 400 };
+  const askHits = new Map(); // ip -> [timestamps]
+  let askDay = { day: '', n: 0 };
+  const askAllowed = (ip) => {
+    const now = Date.now(), today = new Date(now).toISOString().slice(0, 10);
+    if (askDay.day !== today) askDay = { day: today, n: 0 };
+    if (askDay.n >= ASK_LIMIT.perDay) return false;
+    const recent = (askHits.get(ip) ?? []).filter((t) => now - t < ASK_LIMIT.windowMs);
+    if (recent.length >= ASK_LIMIT.perIp) { askHits.set(ip, recent); return false; }
+    recent.push(now); askHits.set(ip, recent); askDay.n++;
+    if (askHits.size > 5000) for (const [k, v] of askHits) if (!v.some((t) => now - t < ASK_LIMIT.windowMs)) askHits.delete(k);
+    return true;
   };
 
   const send = (res, status, body, headers = {}) => {
@@ -128,13 +145,38 @@ export function createApp({ secret, makeSession, clock, model, log = () => {}, c
       log({ event: 'dm_link_click', code: short[1], found: !!page, ...(add ? { add } : {}) });
       return page ? html(200, page) : html(404, 'Link not found');
     }
+    // The demo guide's steps for the store's demo panel. Public (the guide is public), readable from the store's origin.
+    if (req.method === 'GET' && url.pathname === '/demo-steps' && demoSteps) {
+      let body;
+      try { body = JSON.stringify(await demoSteps()); } catch (e) { log({ event: 'demo_steps_error', error: e.message }); return send(res, 502, { error: 'guide_unavailable' }); }
+      res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'public, max-age=60', 'Access-Control-Allow-Origin': '*' });
+      return res.end(body);
+    }
     const demo = req.method === 'GET' && links && url.pathname.match(/^\/demo\/([a-z0-9-]{1,40})$/);
     if (demo) {
       const page = await links.demo(demo[1]);
       return page ? html(200, page) : html(404, 'Demo not found');
     }
+    // GET /record/demo: the shared record (agent/record.mjs, agent/record-page.mjs) on the synthetic fixtures. No key:
+    // sample data only, no emails or addresses.
+    if (req.method === 'GET' && url.pathname === '/record/demo' && record) return html(200, await record(url.searchParams));
+    // POST /record/ask { question, page, range, history }: Ask Siena on the record's sample data (agent/record-ask.mjs).
+    // Public like the record, so it's capped per visitor and per day to bound model spend.
+    if (req.method === 'POST' && url.pathname === '/record/ask' && ask) {
+      const ip = String(req.headers['x-forwarded-for'] ?? req.socket?.remoteAddress ?? '').split(',')[0].trim() || 'unknown';
+      if (!askAllowed(ip)) return send(res, 429, { error: 'rate_limited', message: 'That is a lot of questions in a short time. Try again in a few minutes.' });
+      let body;
+      try { body = await readBody(req); } catch { return send(res, 400, { error: 'bad_request', message: 'Siena could not read that question.' }); }
+      try {
+        const out = await ask(body);
+        return send(res, out.status ?? 200, out.body);
+      } catch (e) {
+        log({ event: 'record_ask_error', error: e.message });
+        return send(res, 502, { error: 'ask_failed', message: 'Siena could not answer that right now. Try again in a moment.' });
+      }
+    }
     // GET /report/demo: the same page on the synthetic demo logs only, no key, for the public demo guide. It never reads
-    // live logs or settings. Same days and window=bf options.
+    // live logs or settings. Takes the record's ?range= (and the older days and window=bf options).
     const publicDemo = !!(req.method === 'GET' && url.pathname === '/report/demo' && metrics && metricsHtml);
     if (publicDemo || (req.method === 'GET' && url.pathname === '/admin/metrics' && adminKey && metrics)) {
       if (!publicDemo && !keyMatches(req.headers['x-admin-key'] ?? url.searchParams.get('key'), adminKey)) return send(res, 401, { error: 'unauthorized' });
@@ -142,20 +184,19 @@ export function createApp({ secret, makeSession, clock, model, log = () => {}, c
       const demo = publicDemo || url.searchParams.get('data') === 'demo';
       const days = [7, 14, 28].includes(Number(url.searchParams.get('days'))) ? Number(url.searchParams.get('days')) : null;
       const anchor = demo ? new Date(DEMO_END).getTime() : Date.now();
-      const bf = url.searchParams.get('window') === 'bf' ? BF_WINDOW : null; // Black Friday to Cyber Monday, ET
-      const since = bf?.since ?? when('since') ?? (days ? new Date(anchor - days * 864e5).toISOString() : null);
-      const report = { ...(await metrics({ since, until: bf?.until ?? when('until'), demo })), ...(settings && !publicDemo ? { settings: current() } : {}) };
-      if (publicDemo) {
-        const query = new URLSearchParams();
-        if (bf) query.set('window', 'bf');
-        return html(200, metricsHtml(report, { query, days, demo: true, publicDemo: true }));
-      }
+      // The record's date ranges (?range=bf|30d|90d|12m, midnight ET to midnight ET), so the report and the record show
+      // the same dates. ?window=bf is the old Black Friday link; ?days= and since/until still work for admin URLs.
+      const custom = days || when('since') || when('until');
+      const rk = RANGES[url.searchParams.get('range')] ? url.searchParams.get('range') : url.searchParams.get('window') === 'bf' ? 'bf' : custom ? null : '12m';
+      const win = rk ? { since: `${RANGES[rk].from}T05:00:00.000Z`, until: `${RANGES[rk].to}T05:00:00.000Z` } : null;
+      const since = win?.since ?? when('since') ?? (days ? new Date(anchor - days * 864e5).toISOString() : null);
+      const report = { ...(await metrics({ since, until: win?.until ?? when('until'), demo })), ...(settings && !publicDemo ? { settings: current() } : {}) };
+      if (publicDemo) return html(200, metricsHtml(report, { query: new URLSearchParams(), range: rk ?? '12m', days: null, demo: true, publicDemo: true }));
       if (url.searchParams.get('format') === 'html' && metricsHtml) {
         const query = new URLSearchParams();
         if (url.searchParams.get('key')) query.set('key', url.searchParams.get('key'));
         if (demo) query.set('data', 'demo');
-        if (bf) query.set('window', 'bf');
-        return html(200, metricsHtml(report, { query, days, demo }));
+        return html(200, metricsHtml(report, { query, range: rk, days, demo }));
       }
       return send(res, 200, report);
     }
@@ -211,8 +252,21 @@ export function createApp({ secret, makeSession, clock, model, log = () => {}, c
       const idn = session.identity;
       const vh = signals.deviceId ? hashId(signals.deviceId) : null;
       log({ event: 'session_start', sessionId, conv: convRef(sessionId), tier: idn.tier, via: idn.via, source: idn.source, signed: auth.valid, page, reasons: idn.reasons, device: session.device ? (session.device.remembered ? 'remembered' : 'available') : null, vh, group: groupOf(signals.deviceId, !!signals.dmToken) });
-      // greeting: arrived from a DM link, the chat's first line and chips (agent/openers.mjs dmGreeting).
-      return send(res, 200, { sessionId, conv: convRef(sessionId), tier: idn.tier, resumed: false, ...(session.greeting ? { greeting: session.greeting } : {}) });
+      // greeting: arrived from a DM link, the chat's first line and the DM's product as a card with her size picked
+      // (agent/openers.mjs dmGreeting). The card carries the DM's code, which its Add to cart applies to the cart.
+      let greeting = null;
+      if (session.greeting) {
+        const g = session.greeting;
+        let cards = [];
+        if (g.item) {
+          try {
+            const handle = g.item.split(':')[0];
+            cards = buildCards([g.item], await cardCatalog(), g.note ? { [handle]: g.note } : {}).map((c) => (g.code ? { ...c, code: g.code } : c));
+          } catch (e) { log({ event: 'cards_error', error: e.message }); }
+        }
+        greeting = { kind: g.kind, text: g.text, cards, chips: g.chips ?? [] };
+      }
+      return send(res, 200, { sessionId, conv: convRef(sessionId), tier: idn.tier, resumed: false, ...(greeting ? { greeting } : {}) });
     }
 
     if (req.method === 'POST' && route === '/message') {
@@ -371,8 +425,43 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const { createLinks } = await import('./links.mjs');
   const publicUrl = process.env.SIENA_PUBLIC_URL || 'https://siena.ferrisworks.dev';
   const links = createLinks({ storeUrl: `https://${process.env.SHOPIFY_STORE}`, publicUrl, catalog: liveCardCatalog });
+  const { createDemoSteps } = await import('./demo-steps.mjs');
+  const demoSteps = createDemoSteps({ url: process.env.SIENA_DEMO_GUIDE_URL || 'https://productos.ferrisworks.dev/shopping-agent-demo.html', storeUrl: `https://${process.env.SHOPIFY_STORE}`, publicUrl });
   const { buildMetrics, metricsHtml, DEMO_DIR, demoOrders, demoGroupOrders } = await import('./metrics.mjs');
   const adminKey = process.env.SIENA_ADMIN_KEY || null;
+  // The shared record page: fixtures don't change while the server runs, so join them once.
+  const { loadRecordData, buildRecord } = await import('./record.mjs');
+  const { recordHtml } = await import('./record-page.mjs');
+  // One joined record per date range, built on first use.
+  const { rangeKey } = await import('./record.mjs');
+  let recordRaw = null;
+  const records = new Map();
+  const recordFor = (k) => { if (!records.has(k)) records.set(k, buildRecord(recordRaw ??= loadRecordData(), RANGES[k])); return records.get(k); };
+  // The record tour (agent/record-tour.mjs): built once from the 12-month record and Black Friday's chats, shown on the
+  // record pages and the public Shopping Agent report.
+  const { buildTour } = await import('./record-tour.mjs');
+  let tourData = null;
+  const tour = () => {
+    try { return tourData ??= buildTour(recordFor('12m'), buildMetrics({ dir: DEMO_DIR, since: `${RANGES.bf.from}T05:00:00.000Z`, until: `${RANGES.bf.to}T05:00:00.000Z`, orders: demoOrders(), groupOrders: demoGroupOrders() })); } catch (e) { log({ event: 'tour_error', error: e.message }); return null; }
+  };
+  const record = async (query) => recordHtml(recordFor(rangeKey(query.get('range'))), { query, tour: tour() });
+  // Ask Siena (agent/record-ask.mjs): the record and the Shopping Agent report for the range as context, built once per
+  // range. Questions are not logged, only their length and the token usage.
+  const { askContext, askSiena, cleanAsk, refLinks } = await import('./record-ask.mjs');
+  const { PAGES } = await import('./record-shell.mjs');
+  const askContexts = new Map();
+  const ask = async (body) => {
+    const c = cleanAsk(body);
+    if (c.error) return { status: 400, body: { error: 'bad_question', message: c.error } };
+    const k = rangeKey(body.range), page = Object.hasOwn(PAGES, body.page ?? '') ? body.page : 'overview', r = recordFor(k);
+    if (!askContexts.has(k)) {
+      const shopping = await metrics({ demo: true, since: `${RANGES[k].from}T05:00:00.000Z`, until: `${RANGES[k].to}T05:00:00.000Z` });
+      askContexts.set(k, askContext(r, { range: k, shopping }));
+    }
+    const out = await askSiena({ question: c.question, history: c.history, context: askContexts.get(k), page });
+    log({ event: 'record_ask', range: k, page, chars: c.question.length, turns: c.history.length, model: out.model, input: out.usage?.input_tokens, cached: out.usage?.cache_read_input_tokens, output: out.usage?.output_tokens });
+    return { status: 200, body: { answer: out.answer, refs: refLinks(out.refs, r, k) } };
+  };
   const { loadWidgetAssets } = await import('./widget-assets.mjs');
   // Orders for the funnel come live from Shopify; if that fails the read-out still renders without the order step.
   const { chatOrders, groupOrders } = await import('./shop.mjs');
@@ -443,7 +532,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   setTimeout(promoteOrders, 30_000).unref?.();
   setInterval(promoteOrders, 15 * 60_000).unref?.();
   const mailer = await import('./mailer.mjs');
-  const { server } = createApp({ outbox: mailer.mailMode() === 'outbox' ? { read: mailer.readOutbox, html: mailer.outboxHtml } : null, secret, makeSession: createSession, clock, model, log, cardCatalog: liveCardCatalog, links, adminKey, metrics, metricsHtml, widgetAssets: loadWidgetAssets(), opener, settings, coverage: planCoverage() });
+  const { server } = createApp({ outbox: mailer.mailMode() === 'outbox' ? { read: mailer.readOutbox, html: mailer.outboxHtml } : null, secret, makeSession: createSession, clock, model, log, cardCatalog: liveCardCatalog, links, adminKey, metrics, metricsHtml: (rep, o = {}) => metricsHtml(rep, o.publicDemo ? { ...o, tour: tour() } : o), record, ask, widgetAssets: loadWidgetAssets(), opener, settings, coverage: planCoverage(), demoSteps });
   const port = Number(process.env.PORT || 8787);
   server.listen(port, () => console.log(`widget server on :${port}, clock ${clock().toISOString()}${process.env.SIENA_CLOCK ? '' : ' (eval anchor)'}, model ${model}, logs ${RUNTIME}${adminKey ? ', /admin/metrics on' : ''}`));
 }

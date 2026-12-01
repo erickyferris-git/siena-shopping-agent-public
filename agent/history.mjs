@@ -11,8 +11,8 @@
 // A device with no proven link is the anonymous bucket.
 //
 // This is the brand's record and reporting, not the agent's memory: the agent never sees a shopper's anonymous
-// history in a chat unless they said yes to "remember on this device" (agent/device.mjs). A shared computer can hold
-// someone else's questions, which is why the chat itself keeps that consent rule.
+// question history in a chat. Since Nov 30 a browser brings back only its sizes and style preferences
+// (agent/device.mjs). A shared computer can hold someone else's questions, which is why they stay out of the chat.
 //
 // CLI: node agent/history.mjs --customer maya [--dir brands/badbirdie/runtime]   (one person's Q&A, all devices)
 //      node agent/history.mjs --anonymous                                          (the anonymous bucket, counts)
