@@ -107,7 +107,7 @@ test('Black Friday calls: act when a line is crossed, no data when empty', () =>
   assert.equal(calls['Cost per turn'].status, 'hold');
   const empty = buildMetrics({ dir, since: '2030-01-01T00:00:00.000Z' });
   assert.ok(empty.blackFriday.calls.every((c) => c.status === 'no data'));
-  assert.match(metricsHtml(r), /Needs attention/);
+  assert.match(metricsHtml(r), /What to act on/);
 });
 
 test('topic: Black Friday questions group on their own', () => {

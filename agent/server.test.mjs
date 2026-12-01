@@ -70,7 +70,7 @@ async function withApp(fn) {
     const s = {
       opts, turn: 0,
       identity: { tier: opts.signals.shopifyCustomerId ? 'full' : opts.signals.dmToken ? 'product' : 'anonymous', via: 'x', source: 'x', reasons: [] },
-      greeting: opts.signals.dmToken ? { kind: 'dm_carryover', text: 'Picking up from your DM.', chips: ['What size should I get?'] } : undefined,
+      greeting: opts.signals.dmToken ? { kind: 'dm_carryover', text: 'Following up from your DM.', item: 'real-one', note: null, code: 'BF25', chips: [] } : undefined,
       send: async (text, { onText }) => { s.turn++; onText('Hel'); onText('lo'); return { text: 'Hello', products: ['real-one', 'made-up'] }; },
     };
     made.push(s);
@@ -115,7 +115,9 @@ test('dm token and page pass through only when well-formed', () => withApp(async
 
 test('a DM session returns its carry-over greeting; others get none', () => withApp(async ({ call }) => {
   const dm = await call('POST', '/proxy/session', { body: { dmToken: 'dmt_Lx9kmaya1127', page: 'tour-skort-lush-out' } });
-  assert.deepEqual(dm.body.greeting, { kind: 'dm_carryover', text: 'Picking up from your DM.', chips: ['What size should I get?'] });
+  const g = dm.body.greeting;
+  assert.deepEqual([g.kind, g.text, g.chips], ['dm_carryover', 'Following up from your DM.', []]);
+  assert.deepEqual(g.cards.map((c) => [c.handle, c.code]), [['real-one', 'BF25']]);
   const plain = await call('POST', '/proxy/session', { body: { page: 'tour-skort-lush-out' } });
   assert.equal(plain.body.greeting, undefined);
 }));

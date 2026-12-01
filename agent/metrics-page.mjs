@@ -1,10 +1,12 @@
-// The /admin/metrics page. Server-rendered HTML from a buildMetrics report: no client framework, inline SVG charts,
-// one small script for chart tooltips. Siena's light palette and type on every device, like siena.cx and Product OS.
+// The /admin/metrics page (and /report/demo). Server-rendered HTML from a buildMetrics report: no client framework, inline
+// SVG charts, one small script for chart tooltips. It sits in the Siena Record app shell (agent/record-shell.mjs): same
+// sidebar, header bar and date range, Ask Siena, KPI tiles and finding cards, with Agents > Shopping Agent selected.
 // Chart series are Siena sky, peach and violet (validated); Siena coral is the accent for single-series charts.
 //
 // metricsHtml(report, { query, days, demo }):
-//   query  URLSearchParams to keep on range links (key, data), without days
-//   days   the selected range (7, 14, 28 or null for all)
+//   query  URLSearchParams to keep on range links (key, data)
+//   range  the record's date range key (bf, 30d, 90d, 12m), or null when ?days= or since/until picked the dates
+//   days   7, 14 or 28 when ?days= picked the dates (admin URLs)
 //   demo   true when the report reads the synthetic demo logs; the page says so at the top
 const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const n0 = (v) => (v == null ? '–' : Number(v).toLocaleString('en-US'));
@@ -28,6 +30,10 @@ const name = (k) => NAMES[k] ?? sentence(k);
 // "ss-core-polo-the-blooming-back-nine XL" -> "Ss core polo the blooming back nine, XL"
 const handleLabel = (s) => { const [h, size] = String(s).split(' '); return `${sentence(h.replace(/-/g, ' '))}${size ? `, ${size}` : ''}`; };
 const shortDay = (iso) => new Date(`${iso}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'UTC' });
+// The Record's shell, so this report sits in the same app as the record and the other agents.
+import { icon, sidebar, headerBar, askPanel, pageHref, SHELL_CSS, ASK_JS } from './record-shell.mjs';
+import { tourPanel, TOUR_CSS } from './record-tour.mjs';
+import { RANGES } from './record.mjs';
 const niceMax = (v) => { if (v <= 0) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 2, 2.5, 5, 10].map((m) => m * p).find((m) => m >= v); };
 
 // ---------- charts ----------
@@ -82,7 +88,7 @@ function bars(items, { color = 'var(--s1)', fmt = n0, max = null, empty = 'Nothi
 const entries = (o, n = 8) => Object.entries(o ?? {}).sort((a, b) => b[1] - a[1]).slice(0, n).map(([k, v]) => ({ label: k, value: v }));
 
 function kpi(name, value, { sub = '', trend = null, color } = {}) {
-  return `<div class="kpi"><div class="kl">${esc(name)}</div><div class="kv">${value}</div>${trend ? spark(trend, { color }) : ''}<div class="ks">${sub}</div></div>`;
+  return `<div class="tile"><span class="tl">${esc(name)}</span><span class="tv">${value}</span><span class="ts">${sub}</span>${trend ? spark(trend, { color }) : ''}</div>`;
 }
 
 const STEP_NAMES = { chats: 'Opened chat', wrote: 'Sent a message', saw_products: 'Saw products', added_to_cart: 'Added to cart', ordered: 'Ordered' };
@@ -217,15 +223,14 @@ function askingBlocks(o, a) {
     : '<p class="empty">No quick-reply questions yet.</p>';
   const r = a.remember, e = a.email;
   const scopes = Object.entries(r.byScope).map(([k, v]) => `${n0(v)} ${k === 'device' ? 'on this device' : k === 'email' ? 'by email' : 'brand emails'}`).join(' · ') || 'none yet';
-  const remember = `<div class="lift"><span class="big">${pc(r.deviceAcceptPct)}</span><span>said yes when offered to remember their size on this device</span></div>
-    <p class="sub">Offered in ${n0(r.offeredSessions)} chats. Yeses: ${esc(scopes)}.</p>
-    <ul class="kv-list"><li><span>Came back on a remembered device</span><b>${n0(a.returning.rememberedDeviceSessions)}</b></li>
+  const remember = `<ul class="kv-list"><li><span>Came back on a remembered device</span><b>${n0(a.returning.rememberedDeviceSessions)}</b></li>
     <li><span>Chats that used a saved size</span><b>${n0(a.returning.sessionsUsingSavedSize)}</b></li>
     <li><span>Typed emails proven later</span><b>${n0(e.stitches)}</b></li>
     <li><span>Sent to Klaviyo</span><b>${n0(e.klaviyoSent)}${e.klaviyoFailed ? ` <span class="pill bad">${n0(e.klaviyoFailed)} failed</span>` : ''}</b></li></ul>
     ${a.links ? `<p class="note">Anonymous questions: ${n0(a.links.anonymousTurns)} from ${n0(a.links.anonymousDevices)} browsers. ${n0(a.links.linkedDevices)} of those browsers (${pc(a.links.linkedPct)}) later proved who they are, so their questions now sit on that person's record; ${n0(a.links.stillAnonymousDevices)} are still anonymous${a.links.waitingOnEmailProof ? `, ${n0(a.links.waitingOnEmailProof)} waiting on a typed email to be proven` : ''}.</p>` : ''}
-    <p class="note">Recognized by a remembered device: ${n0(a.recognition.device)} chats; by a typed email proven later: ${n0(a.recognition.chatEmail)}. Neither counts toward "Known only through Siena".</p>`;
-  return `<div class="grid3"><div class="panel"><h3>Openers</h3><p class="sub">The line beside the chat button on product pages. Some shoppers are held back so the difference shows.</p>${openers}</div><div class="panel"><h3>Questions the agent asked</h3><p class="sub">The agent asks before it guesses: usual size, fit, what it's for.</p>${questions}</div><div class="panel"><h3>Remembering</h3><p class="sub">Only with the shopper's yes.</p>${remember}</div></div>`;
+    <p class="note">Recognized by a remembered device: ${n0(a.recognition.device)} chats; by a typed email proven later: ${n0(a.recognition.chatEmail)}. Neither counts toward "Known only through Siena".</p>
+    ${r.offeredSessions ? `<p class="note">Before Nov 30 the agent asked first: ${pc(r.deviceAcceptPct)} said yes in ${n0(r.offeredSessions)} chats (${esc(scopes)}).</p>` : ''}`;
+  return `<div class="grid3"><div class="panel"><h3>Openers</h3><p class="sub">The line beside the chat button on product pages. Some shoppers are held back so the difference shows.</p>${openers}</div><div class="panel"><h3>Questions the agent asked</h3><p class="sub">The agent asks before it guesses: usual size, fit, what it's for.</p>${questions}</div><div class="panel"><h3>Remembering</h3><p class="sub">Every browser from its first chat: sizes and style preferences. Nothing personal until the shopper proves who they are.</p>${remember}</div></div>`;
 }
 const OPENER_NAMES = { size_help: 'Size help', runs_small: 'Runs small', runs_large: 'Runs big', saved_size: 'Saved size', fit_history: 'Fit notes', highlight: 'Back in stock or cheaper' };
 
@@ -247,46 +252,51 @@ function themesBlock(th) {
 }
 
 // ---------- page ----------
-// The brief at the top: what to do, most urgent first (agent/attention.mjs).
+// The brief at the top: what to do, most urgent first (agent/attention.mjs). Finding cards in the Record's style:
+// owner and rank on top, the finding, why it matters, the next step, and a link to the detail.
 function attentionBlock(att, bfOn) {
   const acts = att.items.filter((i) => i.level === 'act'), watches = att.items.filter((i) => i.level !== 'act');
   const count = [acts.length && `${acts.length} to act on`, watches.length && `${watches.length} to watch`].filter(Boolean).join(', ');
-  const see = (i) => (i.see ? ` · <a href="#${esc(i.see)}">See the detail</a>` : '');
-  // Watch items: one compact row each, so the act cards and the KPIs stay near the top.
-  const row = (i) => `<li><span class="lvl">Watch</span><div><p class="att-find">${esc(i.finding)}</p><p class="att-do"><b>Do this:</b> ${esc(i.action)}</p><p class="att-meta">${esc(i.owner)} · Based on ${esc(i.basis)} · Target: ${esc(i.line)}${see(i)}</p></div></li>`;
-  const card = (i) => `<li class="${i.level}">
-      <div class="att-head"><span class="lvl ${i.level}">${i.level === 'act' ? 'Act now' : 'Watch'}</span><span class="att-owner">${esc(i.owner)}</span></div>
-      <p class="att-find">${esc(i.finding)}</p>
-      <p class="att-why">${esc(i.why)}</p>
-      <p class="att-do"><b>Do this:</b> ${esc(i.action)}</p>
-      <p class="att-meta">Based on ${esc(i.basis)} · Target: ${esc(i.line)}${see(i)}</p>
-    </li>`;
-  return `<section id="attention" class="attention">
-    <h2>Needs attention${bfOn ? ' this Black Friday' : ''}${count ? `<span class="att-count">${count}</span>` : ''}</h2>
-    <p class="lede">What the numbers in this date range say to do, most urgent first. Act now: a number missed its target, and there's enough data to trust it. Watch: worth a look, but not a decision yet. Targets come from the product plan; ones marked new were added for this report.</p>
-    ${acts.length ? `<ol class="att">${acts.map(card).join('')}</ol>` : ''}
-    ${watches.length ? `<h3 class="att-sub">Worth a look</h3><ul class="att-watch">${watches.map(row).join('')}</ul>` : ''}
-    ${att.items.length ? '' : '<p class="att-none">Nothing needs attention in this range.</p>'}
-    ${att.onTrack.length ? `<p class="att-foot"><b>On track</b>${att.onTrack.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</p>` : ''}
-    ${att.tooThin.length ? `<p class="att-foot"><b>Not enough data yet</b>${att.tooThin.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</p>` : ''}
-  </section>`;
+  const card = (i, n) => `<article class="ins ${i.level === 'act' ? 'act' : 'watch'}">
+<div class="ins-top"><span class="team">${esc(i.owner)}</span><span class="ins-lvl"><span class="lvl ${i.level === 'act' ? 'act' : ''}">${i.level === 'act' ? 'Act now' : 'Watch'}</span><span class="rank">${n + 1}</span></span></div>
+<h3>${esc(i.finding)}</h3>${i.level === 'act' && i.why ? `<p>${esc(i.why)}</p>` : ''}
+<p class="do"><b>Do this:</b> ${esc(i.action)}</p>
+<p class="att-meta">Based on ${esc(i.basis)} · Target: ${esc(i.line)}</p>
+${i.see ? `<a class="go" href="#${esc(i.see)}">See the detail${icon('arrow', 14)}</a>` : ''}</article>`;
+  return `<section id="attention">
+<div class="sec-head"><h2>What to act on${count ? `<span class="att-count">${count}</span>` : ''}</h2>
+<p>What the chats in this date range say to do, most urgent first. Act now: a number missed its target and there's enough data to trust it. Watch: worth a look, not a decision yet. Targets come from the product plan; ones marked new were added for this report.</p></div>
+${acts.length ? `<div class="ins-grid">${acts.map(card).join('')}</div>` : ''}
+${watches.length ? `<h3 class="att-sub">Worth a look</h3><div class="ins-grid">${watches.map((i, n) => card(i, acts.length + n)).join('')}</div>` : ''}
+${att.items.length ? '' : '<p class="att-none">Nothing needs attention in this range.</p>'}
+${att.onTrack.length ? `<p class="att-foot"><b>On track</b>${att.onTrack.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</p>` : ''}
+${att.tooThin.length ? `<p class="att-foot"><b>Not enough data yet</b>${att.tooThin.map((t) => `<span class="chip">${esc(t)}</span>`).join('')}</p>` : ''}
+</section>`;
 }
 
-export function metricsHtml(r, { query = new URLSearchParams(), days = null, demo = false, publicDemo = false } = {}) {
+export function metricsHtml(r, { query = new URLSearchParams(), range = null, days = null, demo = false, publicDemo = false, tour = null } = {}) {
   const d = r.trends?.byDay ?? [];
   const series = (k) => d.map((x) => x[k] ?? 0);
   const f = r.funnel;
   const io = r.interestsOffers;
   const ordered = f.steps.find((s) => s.step === 'ordered');
   const carted = f.steps.find((s) => s.step === 'added_to_cart');
-  const bfOn = query.get('window') === 'bf';
-  const range = (n, text) => { const q = new URLSearchParams(query); q.delete('window'); if (n) q.set('days', n); else q.delete('days'); q.set('format', 'html'); return `<a href="?${esc(q.toString())}" class="${!bfOn && (days ?? null) === n ? 'on' : ''}">${text}</a>`; };
-  const bfRange = () => { const q = new URLSearchParams(query); q.delete('days'); q.set('window', 'bf'); q.set('format', 'html'); return `<a href="?${esc(q.toString())}" class="${bfOn ? 'on' : ''}">Black Friday</a>`; };
+  const rng = range && RANGES[range] ? RANGES[range] : null;
+  const bfOn = rng?.key === 'bf' || query.get('window') === 'bf';
+  // The same ranges as the rest of the record. Public: /report/demo?range=; admin keeps its key and data switch.
+  const rangeHref = (k) => {
+    if (publicDemo) return pageHref('shopping', { range: k });
+    const q = new URLSearchParams(query); for (const x of ['days', 'window', 'since', 'until']) q.delete(x); q.set('range', k); q.set('format', 'html');
+    return `?${q.toString()}`;
+  };
   const att = r.attention ?? { items: [], onTrack: [], tooThin: [] };
   // Live / Demo switch: same key and range, with or without data=demo.
-  const source = (wantDemo, text) => { const q = new URLSearchParams(query); if (wantDemo) q.set('data', 'demo'); else q.delete('data'); if (days) q.set('days', days); q.set('format', 'html'); return `<a href="?${esc(q.toString())}" class="${wantDemo === demo ? 'on' : ''}">${text}</a>`; };
+  const source = (wantDemo, text) => { const q = new URLSearchParams(query); if (wantDemo) q.set('data', 'demo'); else q.delete('data'); if (days) q.set('days', days); if (rng) q.set('range', rng.key); q.set('format', 'html'); return `<a href="?${esc(q.toString())}" class="${wantDemo === demo ? 'on' : ''}">${text}</a>`; };
   const jsonQ = new URLSearchParams(query); if (days) jsonQ.set('days', days); jsonQ.delete('format');
-  const span = d.length ? `${shortDay(d[0].day)} to ${shortDay(d.at(-1).day)}, 2026` : 'No data yet';
+  const span = !d.length ? 'No data yet' : d[0].day === d.at(-1).day ? `${shortDay(d[0].day)}, 2026` : `${shortDay(d[0].day)} to ${shortDay(d.at(-1).day)}, 2026`;
+  const firstAct = att.items.find((i) => i.level === 'act');
+  const lc = (t) => t.charAt(0).toLowerCase() + t.slice(1);
+  const summary = `${n0(f.steps[0]?.sessions)} chats ${rng ? rng.phrase : days ? `in the last ${days} days` : 'in this range'}, ${pc(carted?.pctOfChats)} added an item to the cart${f.ordersAvailable ? `, and ${usd(f.assistedRevenue)} in orders came from chat` : ''}. ${pc(r.recognition.sienaOnlyPct)} of shoppers were known only through Siena.${firstAct ? ` First to act on: ${lc(firstAct.finding)}` : ''}`;
   const dealsLast = d.slice(-7).reduce((t, x) => t + (x.dealAsks ?? 0), 0);
   const turnsLast = d.slice(-7).reduce((t, x) => t + (x.turns ?? 0), 0);
 
@@ -306,12 +316,8 @@ export function metricsHtml(r, { query = new URLSearchParams(), days = null, dem
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 var(--sans);font-variant-numeric:tabular-nums}
 a{color:inherit}
-.wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-header{background:var(--paper);border-bottom:1px solid var(--line)}
-.top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-block:14px}
-.brand{display:flex;align-items:baseline;gap:10px;margin-right:auto}
-.brand b{font-family:var(--display);font-weight:400;font-size:26px;letter-spacing:-.01em}
-.mono,.brand span,.kl,.eyebrow,th,.tick{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.summary{font-size:17px;line-height:1.5;margin:0 0 18px;max-width:80ch;color:var(--ink2)}
+.mono,.team,.tl,.eyebrow,th,.tick{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
 .ranges{display:flex;gap:2px;background:var(--sand);border-radius:999px;padding:3px}
 .ranges a{text-decoration:none;padding:4px 12px;border-radius:999px;color:var(--muted);font-weight:500;font-size:13px}
 .ranges a:hover{color:var(--ink)}
@@ -320,24 +326,22 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .ranges.source a.on{background:${demo ? 'var(--demo)' : 'var(--ink)'}}
 .badge{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--good-soft);color:var(--good)}
 .badge.demo{background:var(--demo-soft);color:var(--demo)}
-.hero{padding-block:28px 8px;display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 24px}
-h1{font-family:var(--display);font-weight:400;font-size:clamp(36px,6vw,52px);line-height:1.02;letter-spacing:-.02em;margin:0;text-wrap:balance}
-.hero p{margin:0 0 6px;color:var(--muted)}
-.demo-note{margin:14px 0 0;padding:10px 14px;border-radius:8px;background:var(--demo-soft);color:var(--ink2);font-size:13px}
-.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-block:22px 8px}
-.kpi{background:var(--surface);padding:14px 16px 12px;display:flex;flex-direction:column;gap:4px;min-width:0}
-.kv .pill{font-family:var(--mono);font-size:10px;vertical-align:middle;margin-left:4px;position:relative;top:-6px}
+.demo-note{margin:0 0 16px;padding:10px 14px;border-radius:8px;background:var(--demo-soft);color:var(--ink2);font-size:13px;max-width:80ch}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.tile{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:3px;min-width:0}
+.tv{font-family:var(--display);font-size:36px;line-height:1.05}
+.ts{color:var(--muted);font-size:12px}
+.ts .pill{margin-right:4px}
 .x{font-weight:600;padding:1px 7px;border-radius:999px;background:var(--sand)}
 .x.up{background:var(--good-soft);color:var(--good)}
 table.tiers tbody th{font-family:var(--sans);font-size:13px;letter-spacing:0;text-transform:none;color:var(--ink);white-space:normal;font-weight:500}
 table.tiers tbody tr.sep th{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--faint);font-weight:500}
 tr.sep th{padding-top:14px;color:var(--faint);border-bottom:1px solid var(--line)}
-.kv{font-family:var(--display);font-size:38px;line-height:1;letter-spacing:-.01em}
-.ks{color:var(--muted);font-size:12px;min-height:18px}
-.spark{display:block;margin-top:2px;max-width:100%}
-section{padding-block:30px 6px}
-h2{font-family:var(--display);font-weight:400;font-size:30px;line-height:1.1;margin:0 0 4px;text-wrap:balance}
-.lede{color:var(--muted);margin:0 0 16px;max-width:68ch}
+.spark{display:block;margin-top:6px;max-width:100%}
+section{margin-top:34px}
+h2{font-family:var(--display);font-weight:400;font-size:28px;line-height:1.1;margin:0 0 4px;text-wrap:balance}
+.lede,.sec-head p{color:var(--muted);margin:0 0 14px;max-width:80ch}
+.sec-head{margin-bottom:14px}.sec-head p{margin:4px 0 0}
 .grid2{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:16px}
 .grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
 @media (max-width:900px){.grid2,.grid3{grid-template-columns:minmax(0,1fr)}}
@@ -426,29 +430,24 @@ td.q{min-width:220px}
 .t-order{background:color-mix(in srgb,var(--s2) 18%,transparent)}
 .t-discounts{background:var(--accent-soft)}
 .t-product{background:color-mix(in srgb,var(--s3) 18%,transparent)}
-/* Needs attention: the brief at the top. Act cards carry the coral edge, watch cards amber. */
-.attention{padding-block:26px 4px}
+/* What to act on: finding cards, the same as the rest of the record. */
 .att-count{font-family:var(--sans);font-size:15px;color:var(--muted);margin-left:8px}
-.att{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-@media (max-width:900px){.att{grid-template-columns:minmax(0,1fr)}}
-.att li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:10px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;min-width:0}
-.att li.act{border-left-color:var(--accent)}
-.att-head{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.lvl{font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn)}
+.ins-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:12px}
+.ins{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.ins-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ins-lvl{display:flex;gap:8px;align-items:center}
+.rank{font-family:var(--mono);font-size:11px;color:var(--faint)}
+.ins h3{font-size:15px;font-weight:600;line-height:1.35;margin:2px 0 0}
+.ins p{margin:0;color:var(--ink2)}
+.ins .do b{font-weight:600}
+.lvl{font-family:var(--mono);font-size:10px;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn)}
 .lvl.act{background:var(--bad-soft);color:var(--bad)}
-.att-owner{font-size:12px;color:var(--muted);margin-left:auto}
-.att-find{margin:0;font-size:16px;font-weight:600;line-height:1.35;color:var(--ink)}
-.att-why{margin:0;color:var(--muted);font-size:13px}
-.att-do{margin:0;font-size:14px}.att-do b{font-weight:600}
-.att-meta{margin:2px 0 0;font-size:12px;color:var(--faint)}
-.att-meta a{color:var(--muted)}
+.ins .att-meta{margin:0;font-size:12px;color:var(--faint)}
+.go{margin-top:auto;padding-top:8px;display:inline-flex;gap:6px;align-items:center;font-weight:600;text-decoration:none;color:var(--ink)}
+.go:hover{color:var(--s1)}
 .att-foot{margin:12px 0 0;font-size:13px;color:var(--muted);display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .att-foot b{color:var(--ink);font-weight:600;margin-right:4px}
 .att-sub{font-size:14px;font-weight:600;margin:20px 0 8px}
-.att-watch{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:10px}
-.att-watch li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:start;padding:12px 16px;border-top:1px solid var(--line)}
-.att-watch li:first-child{border-top:0}
-.att-watch .att-find{font-size:14px}.att-watch .att-do{font-size:13px}
 .att-none{background:var(--good-soft);color:var(--good);border-radius:10px;padding:12px 16px;margin:0}
 .xt{width:100%;border-collapse:collapse;font-size:13px}
 .xt th{font-weight:500;color:var(--muted);font-size:12px;text-align:left;padding:6px 8px;border-bottom:1px solid var(--line)}
@@ -473,22 +472,20 @@ td.q{min-width:220px}
 @media (max-width:700px){.themes{grid-template-columns:minmax(0,1fr)}}
 .kv-list{list-style:none;margin:12px 0 0;padding:0;font-size:13px}
 .kv-list li{display:flex;justify-content:space-between;gap:12px;padding:6px 0;border-top:1px solid var(--line)}
-footer{color:var(--faint);font-size:12px;padding-block:28px 40px;margin-top:28px;border-top:1px solid var(--line)}
+footer{color:var(--faint);font-size:12px;padding-top:24px;margin-top:34px;border-top:1px solid var(--line)}
 footer p{margin:0 0 6px;max-width:90ch}
+@media (max-width:820px){.ins-grid{grid-template-columns:minmax(0,1fr)}}
+${SHELL_CSS}${TOUR_CSS}
 @media (prefers-reduced-motion:no-preference){.ff,.bf{transition:width .4s ease}}
 </style></head><body>
-<header><div class="wrap top">
-  <div class="brand"><b>Siena</b><span>Shopping Agent report</span></div>
-  <nav class="ranges" aria-label="Date range">${range(7, '7 days')}${range(14, '14 days')}${range(28, '28 days')}${range(null, 'All')}${bfRange()}</nav>
-  ${publicDemo ? '<nav class="ranges source" aria-label="Data"><a class="on">Demo data</a></nav>' : `<nav class="ranges source" aria-label="Data">${source(false, 'Live')}${source(true, 'Demo data')}</nav>`}
-</div></header>
-<main class="wrap">
-  <div class="hero"><h1>Conversations</h1><p>${esc(span)} · ${n0(r.counts.turns)} shopper messages · Bad Birdie store</p></div>
-  ${demo ? '<p class="demo-note"><b>Made-up data.</b> Four weeks of sample chats, ending on Black Friday at 2 pm ET when the demo is set, to show how the report reads and what the weekend tells you to do. ' + (publicDemo ? 'This public copy only shows sample data.' : 'Switch to Live at the top for real chats.') + '</p>' : (f.steps[0]?.sessions ?? 0) < 50 ? '<p class="demo-note">Live traffic is still light, so most charts are sparse. Switch to Demo data at the top to see the report with four weeks of synthetic traffic.</p>' : ''}
-
-  ${attentionBlock(att, bfOn)}
-
-  <div class="kpis">
+<div class="app">
+${sidebar('shopping', { range: rng?.key ?? '12m', foot: demo ? 'Sample workspace. Synthetic customers, orders, tickets and chats on a dev store.' : 'Live chats from the Bad Birdie dev store.' })}
+<div class="main">
+${headerBar({ title: 'Shopping Agent', sub: 'What shoppers ask the agent on the store, what it sells, and what to change next.', range: rng?.key ?? null, rangeHref, dates: rng ? rng.label : span, note: `${n0(r.counts.turns)} shopper messages`, extra: publicDemo ? '' : `<nav class="seg" aria-label="Data">${source(false, 'Live')}${source(true, 'Demo data')}</nav>` })}
+<main class="content">
+  ${!demo && (f.steps[0]?.sessions ?? 0) < 50 ? '<p class="demo-note">Live traffic is still light, so most charts are sparse. Switch to Demo data at the top to see the report with four weeks of synthetic traffic.</p>' : ''}
+  <p class="summary">${esc(summary)}</p>
+  <div class="tiles">
     ${kpi('Opened chat', n0(f.steps[0]?.sessions), { sub: `${f.openedPct != null ? `${pc(f.openedPct)} of visitors. ` : ''}${pc(f.steps[1]?.pctOfChats)} sent a message`, trend: series('chats') })}
     ${kpi('Known only through Siena', pc(r.recognition.sienaOnlyPct), { sub: `${soPill(r.recognition.sienaOnlyPct)} ${pc(r.recognition.recognizedAtStartPct)} recognized at all`, trend: series('sienaOnlyPct'), color: 'var(--s1)' })}
     ${kpi('Chat to cart', pc(carted?.pctOfChats), { sub: `${n0(carted?.sessions)} chats added an item`, trend: series('addToCart'), color: 'var(--s1)' })}
@@ -496,6 +493,9 @@ footer p{margin:0 0 6px;max-width:90ch}
     ${kpi('Revenue from chat', f.ordersAvailable ? usd(f.assistedRevenue) : '–', { sub: f.averageOrder != null ? `${usd(f.averageOrder)} average order` : '' })}
     ${kpi('Model fees per reply', usd(r.perf.costPerTurn, 3), { sub: `Typical reply in ${secs(r.perf.p50ms)}, 9 in 10 under ${secs(r.perf.p90ms)}` })}
   </div>
+
+  ${attentionBlock(att, bfOn)}
+
 
   <section id="difference">
     <h2>Does Siena make a difference?</h2>
@@ -508,7 +508,7 @@ footer p{margin:0 0 6px;max-width:90ch}
 
   <section id="asking">
     <h2>Asking and remembering</h2>
-    <p class="lede">What the agent does before the shopper asks: the opener, its questions, and offers to remember their size.</p>
+    <p class="lede">What the agent does before the shopper asks: the opener, its questions, and the sizes and style it remembers.</p>
     ${askingBlocks(r.openers, { ...r.asking, links: r.links })}
   </section>
 
@@ -574,12 +574,13 @@ footer p{margin:0 0 6px;max-width:90ch}
     <p class="lede">The most recent shopper messages and the agent's answers, newest first, anonymous shoppers included. When an anonymous browser later proves who it is, its questions join that person's record here. The agent never uses anonymous history in a chat. Topics are a rough guess from keywords.</p>
     <div class="panel"><div class="tw"><table><thead><tr><th>When (ET)</th><th>Topic</th><th>Message</th><th>Shopper</th></tr></thead><tbody>${(r.questions.recent ?? []).slice(0, 25).map(qrow).join('') || '<tr><td colspan="4" class="empty">No messages yet.</td></tr>'}</tbody></table></div></div>
   </section>
-</main>
-<footer><div class="wrap">
+<footer>
   <p>Generated ${esc(new Date(r.generatedAt).toLocaleString('en-US', { timeZone: 'America/New_York', dateStyle: 'medium', timeStyle: 'short' }))} ET. Dates use real time, not the demo store clock.</p>
   <p>Alerts are held back from 1 in 10 known shoppers, always the same ones, so the two groups can be compared. With few shoppers held back, a gap can be chance.</p>
   <p><a href="?${esc(jsonQ.toString())}">Download the data (JSON)</a></p>
-</div></footer>
+</footer>
+</main>
+</div></div>
 <script>
 document.querySelectorAll('.chart').forEach(function (c) {
   var tip = c.querySelector('.tip'), svg = c.querySelector('svg'), cross = c.querySelector('.cross');
@@ -599,5 +600,8 @@ document.querySelectorAll('.chart').forEach(function (c) {
   c.addEventListener('pointerleave', function () { tip.hidden = true; cross.setAttribute('hidden', ''); });
 });
 </script>
+${askPanel({ page: 'shopping', range: rng?.key ?? '12m', suggestions: ['Why are replies slow, and what should we do?', 'Does knowing the shopper lead to more orders?', 'What are shoppers asking about Black Friday?'] })}
+<script>${ASK_JS}</script>
+${tourPanel(tour)}
 </body></html>`;
 }

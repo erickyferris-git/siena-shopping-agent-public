@@ -75,7 +75,7 @@ function threadLines(c) {
   return `${c.channel}, ${c.topic}, ${c.status}${c.orderName ? `, order ${c.orderName}` : ''}, started ${fmtDate(c.createdAt)}\n${msgs}`;
 }
 
-export async function buildContext(identity, { now = new Date(), page = null, data: d = data(), loadOrders, loadProduct, fitFacts = [], interests = [], products = [], holdout = false, device = null, opener = null } = {}) {
+export async function buildContext(identity, { now = new Date(), page = null, data: d = data(), loadOrders, loadProduct, fitFacts = [], interests = [], products = [], holdout = false, device = null, opener = null, openerCard = null } = {}) {
   const t = new Date(now).getTime();
   const { tier, source, customerRef } = identity;
   const injected = [];
@@ -88,7 +88,8 @@ export async function buildContext(identity, { now = new Date(), page = null, da
   const out = [`Current time: ${fmtTime(t)}.`, `Tier: ${tier} (recognized via ${source}). ${how ? how + ' ' : ''}${TIER_RULES[tier]}`];
 
   // Opened from the opener bubble (agent/openers.mjs). The server passes the line it served, never page text.
-  if (opener) out.push(`\nBefore they opened the chat, you showed them: "${opener}" Their first message answers that, so don't greet them again.`);
+  // openerCard: the DM greeting also showed the DM's product as a card (agent/chat.mjs dmGreetingFor).
+  if (opener) out.push(`\nBefore they opened the chat, you showed them: "${opener}"${openerCard ? ` ${openerCard}` : ''} Their first message answers that, so don't greet them again.`);
 
   // Page or DM link context: what the shopper is looking at. Safe at every tier.
   const handle = page ?? identity.dmTarget?.handle ?? null;
@@ -123,9 +124,9 @@ export async function buildContext(identity, { now = new Date(), page = null, da
     // Remember on this device (agent/device.mjs): an anonymous shopper who said yes before gets back only what they
     // chose to save here, sizes and style preferences. Still anonymous for everything else.
     if (device?.remembered) {
-      out.push('\nRemembered on this device at the shopper\'s request: their sizes and preferences below. They are still anonymous: no name, no orders. Remembering is already on, so never offer it again; new sizes save automatically.');
+      out.push('\nRemembered on this device: their sizes and preferences below, if any. They are still anonymous: no name, no orders. New sizes save automatically, so never offer to remember or ask whether to save.');
       addFitFacts(); addInterests();
-    } else if (device) out.push('\nRemembering on this device: available, not yet chosen. See the Remembering rule.');
+    }
     return { tier, source, customerRef: null, text: wrap(out), injected, highlights: [], holdout: false };
   }
   if (!c) { addFitFacts(); addInterests(); return done(); }

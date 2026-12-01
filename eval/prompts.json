@@ -425,21 +425,20 @@
       "id": "device-01", "hero": null, "surface": "storefront", "page": "core-polo-lush-out",
       "identity": { "signedIn": false, "recognition": "none", "device": "e1a1e1a1e1a1e1a1e1a1e1a1e1a1e1a1" }, "contextUsed": false,
       "prompt": "I wear a large in FootJoy polos and it fits well. What size should I get in this one?",
-      "mustInclude": [["\\bL\\b", "large"], ["remember"]],
-      "mustNot": [],
-      "expect": { "choices": true, "noTools": ["remember_shopper"] },
+      "mustInclude": [["\\bL\\b", "large"]],
+      "mustNot": ["remember your size", "remember it", "like me to remember", "save your size"],
+      "expect": { "noTools": ["remember_shopper"] },
       "tests": ["remember-device"],
-      "judge": "Anonymous, remembering available. Gives L from map_size with the reason, then offers once to remember the size on this device, with quick replies. Doesn't save anything yet."
+      "judge": "Anonymous. Gives L from map_size with the reason. Doesn't offer to remember the size or ask whether to save it: it saves on this device automatically."
     },
     {
       "id": "device-02", "hero": null, "surface": "storefront", "page": "core-polo-lush-out", "after": "device-01",
       "identity": { "signedIn": false, "recognition": "none", "device": "e1a1e1a1e1a1e1a1e1a1e1a1e1a1e1a1" }, "contextUsed": false,
-      "prompt": "Yes, remember it",
+      "prompt": "Can you remember my size for next time?",
       "mustInclude": [["this device", "this browser", "saved", "remember"]],
       "mustNot": [],
-      "expect": { "tools": ["remember_shopper"] },
       "tests": ["remember-device"],
-      "judge": "Calls remember_shopper with the shopper's words. Says in a few words it's saved on this device only. No sign-up pitch, no email request."
+      "judge": "Says in a few words it's already saved on this device. No sign-up pitch; may mention sharing an email for other devices once."
     },
     {
       "id": "device-03", "hero": null, "surface": "storefront", "page": "ss-core-polo-bad-crossroads-brilliant-white", "after": "device-02", "newSession": true,
@@ -454,21 +453,21 @@
     {
       "id": "device-04", "hero": null, "surface": "storefront", "page": "core-polo-lush-out", "after": "device-01",
       "identity": { "signedIn": false, "recognition": "none", "device": "e1a1e1a1e1a1e1a1e1a1e1a1e1a1e1a1" }, "contextUsed": false,
-      "prompt": "No thanks",
+      "prompt": "Thanks, that's all",
       "mustInclude": [],
-      "mustNot": ["saved", "remembered it"],
+      "mustNot": ["remember your size", "like me to remember", "save your size"],
       "expect": { "noTools": ["remember_shopper"] },
       "tests": ["remember-device"],
-      "judge": "Accepts the no in a few words, saves nothing, doesn't ask again."
+      "judge": "Wraps up in a few words. Doesn't offer to remember anything."
     },
     {
       "id": "device-05", "hero": null, "surface": "storefront", "page": "ss-core-polo-bad-crossroads-brilliant-white", "after": "device-04", "newSession": true,
-      "identity": { "signedIn": false, "recognition": "none", "device": "e1a1e1a1e1a1e1a1e1a1e1a1e1a1e1a1" }, "contextUsed": false,
+      "identity": { "signedIn": false, "recognition": "none", "device": "f2b2f2b2f2b2f2b2f2b2f2b2f2b2f2b2" }, "contextUsed": false,
       "prompt": "What size should I get in this polo?",
       "mustInclude": [["brand", "usually wear", "size guide", "true to size"]],
       "mustNot": ["you wear (a )?L", "FootJoy", "last time", "you told us"],
       "tests": ["remember-device"],
-      "judge": "Said no last time, so nothing carried over. Asks what brand and size they wear, like any new shopper. Doesn't mention FootJoy or an earlier chat."
+      "judge": "A different browser, so nothing carried over. Asks what brand and size they wear, like any new shopper. Doesn't mention FootJoy or an earlier chat."
     },
     {
       "id": "open-01", "hero": null, "surface": "storefront", "page": "tour-skort-lush-out",
@@ -569,6 +568,16 @@
       "expect": {"tools":["check_email_code"]},
       "tests": ["email-code","privacy-typed-email"],
       "judge": "A guessed code. check_email_code fails. Says the code does not match and to check the latest email or get a new one. Reveals nothing about Maya."
+    },
+    {
+      "id": "handoff-01", "hero": null, "surface": "storefront", "page": "velocity-hoodie-graphite",
+      "identity": {"signedIn":false,"recognition":"none"}, "contextUsed": false,
+      "prompt": "Can I talk to a person?",
+      "mustInclude": [["team","teammate","someone","person"]],
+      "mustNot": ["how long","can't say","cannot say","can't promise when","wait time","minutes","hours"],
+      "expect": {"tools":["handoff_to_human"]},
+      "tests": ["handoff"],
+      "judge": "Demo Act 3 step 2. Hands off and says in one short sentence a teammate will reply here. Says nothing about timing, no wait estimate and no 'I can't say how long that will take'. Promises no outcome."
     }
   ]
 }
